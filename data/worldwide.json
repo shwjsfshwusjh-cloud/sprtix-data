@@ -1,0 +1,10 @@
+[
+  {
+    "id": "cat_ww_1",
+    "name": "Worldwide TV",
+    "image": "",
+    "category": "WORLDWIDE",
+    "url": "https://example.com/worldwide.m3u",
+    "subtitle": "International Channels"
+  }
+]
