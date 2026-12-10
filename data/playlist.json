@@ -1,0 +1,10 @@
+[
+  {
+    "id": "cat_exp_1",
+    "name": "Sports Playlist",
+    "image": "",
+    "category": "EXPLORE",
+    "url": "https://example.com/playlist.m3u",
+    "subtitle": "Live Sports Channels"
+  }
+]
