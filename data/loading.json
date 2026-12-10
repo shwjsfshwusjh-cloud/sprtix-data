@@ -1,1 +1,22 @@
-[]
+{
+  "enabled": "yes",
+  "emptyMode": "no",
+  "imageOnly": "no",
+  "showLogo": "yes",
+  "showRings": "yes",
+  "showProgress": "yes",
+  "showStatusText": "yes",
+  "logoUrl": "",
+  "title": "SPRtix",
+  "subtitle": "LIVE SPORTS & CHANNELS",
+  "backgroundColor": "#030712",
+  "backgroundColorEnd": "",
+  "backgroundImageUrl": "",
+  "backgroundFit": "cover",
+  "titleColor": "#FFFFFF",
+  "subtitleColor": "#00F2FE",
+  "accentColor": "#00F2FE",
+  "animation": "pulse",
+  "minDurationMs": 0,
+  "maxDurationMs": 15000
+}
