@@ -1,5 +1,5 @@
 {
-  "enabled": "no",
+  "enabled": "yes",
   "emptyMode": "no",
   "imageOnly": "no",
   "showLogo": "yes",
@@ -15,7 +15,7 @@
   "titleColor": "#FFFFFF",
   "subtitleColor": "#00F2FE",
   "accentColor": "#00F2FE",
-  "animation": "pulse",
+  "animation": "rotate",
   "minDurationMs": 0,
   "maxDurationMs": 15000
 }
