@@ -12,5 +12,7 @@
   "mainRepoName": "sprtix-data",
   "mainRepoBranch": "main",
   "mainRepoFolder": "data",
-  "updateUrl": "https:\/\/github.com\/shwjsfshwusjh-cloud\/sprtix-latest-version\/releases\/download\/v5.0.1-build31-1\/SPRtix.apk"
+  "latestVersion": "5.0.3",
+  "updateUrl": "https:\/\/github.com\/shwjsfshwusjh-cloud\/sprtix-latest-version\/releases\/download\/v5.0.1-build31-1\/SPRtix.apk",
+  "updateMessage": "Please 🥺 App KO Update Kro"
 }
