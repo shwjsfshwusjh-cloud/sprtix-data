@@ -12,7 +12,35 @@
     "duration": 3444.8532,
     "status": "auto",
     "hot": false,
-    "channels": []
+    "channels": [
+      {
+        "id": "ch_mxj50vd2",
+        "name": "WILLOW FHD",
+        "url": "https:\/\/otte.live.fly.ww.aiv-cdn.net\/iad-nitro\/live\/clients\/dash\/enc\/ufqkf1fksj\/out\/v1\/25aa8d25edeb42b7bb6f7cdf12e656e3\/cenc.mpd",
+        "type": "auto",
+        "headers": {},
+        "drm": {
+          "scheme": "clearkey",
+          "licenseUrl": "",
+          "clearKey": "5d2a32cc5f3879736fff1ff3010b548e:58f4a41ef23f36b63d9c2899c14a0b4d",
+          "licenseHeaders": {}
+        }
+      },
+      {
+        "id": "ch_mxj52hix",
+        "name": "SKY CRICKET FHD",
+        "url": "https:\/\/bl.rutube.ru\/livestream\/7c13a51576b9ff2601f08f5d57dd5169\/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
+        "type": "auto",
+        "headers": {
+          "User-Agent": "Mozilla"
+        },
+        "drm": {
+          "scheme": "none",
+          "licenseUrl": "",
+          "licenseHeaders": {}
+        }
+      }
+    ]
   },
   {
     "id": "ev_mxhi8195_0",
