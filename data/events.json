@@ -39,6 +39,19 @@
           "licenseUrl": "",
           "licenseHeaders": {}
         }
+      },
+      {
+        "id": "ch_mxj53bbn",
+        "name": "WILLOW ALT",
+        "url": "https:\/\/abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net\/iad-nitro\/live\/clients\/dash\/enc\/ufqkf1fksj\/out\/v1\/25aa8d25edeb42b7bb6f7cdf12e656e3\/cenc.mpd",
+        "type": "auto",
+        "headers": {},
+        "drm": {
+          "scheme": "clearkey",
+          "licenseUrl": "",
+          "clearKey": "5d2a32cc5f3879736fff1ff3010b548e:58f4a41ef23f36b63d9c2899c14a0b4d",
+          "licenseHeaders": {}
+        }
       }
     ]
   },
