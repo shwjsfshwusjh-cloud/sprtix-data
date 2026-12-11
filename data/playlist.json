@@ -4,7 +4,15 @@
     "name": "Sports Playlist",
     "image": "",
     "category": "EXPLORE",
-    "url": "https://example.com/playlist.m3u",
+    "url": "https:\/\/example.com\/playlist.m3u",
+    "subtitle": "Live Sports Channels"
+  },
+  {
+    "id": "cat_mxiel81m",
+    "name": "Sports Edit",
+    "image": "",
+    "category": "EXPLORE",
+    "url": "https:\/\/example.com\/playlist.m3u",
     "subtitle": "Live Sports Channels"
   }
 ]
