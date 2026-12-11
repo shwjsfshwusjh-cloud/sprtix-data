@@ -1,5 +1,5 @@
 {
-  "enabled": "yes",
+  "enabled": "no",
   "emptyMode": "no",
   "imageOnly": "no",
   "showLogo": "yes",
@@ -10,7 +10,6 @@
   "title": "SPRtix",
   "subtitle": "LIVE SPORTS & CHANNELS",
   "backgroundColor": "#030712",
-  "backgroundColorEnd": "",
   "backgroundImageUrl": "",
   "backgroundFit": "cover",
   "titleColor": "#FFFFFF",
