@@ -1,5 +1,5 @@
 {
-  "masterEnabled": "no",
+  "masterEnabled": "yes",
   "admavenEnabled": "yes",
   "admavenKey": "1736709",
   "testMode": "no",
