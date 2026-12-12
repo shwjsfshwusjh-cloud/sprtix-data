@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "id": "exp_mxkih13e",
+    "name": "News Channels",
+    "image": "https:\/\/raw.githubusercontent.com\/shwjsfshwusjh-cloud\/sprtix-data\/main\/data\/images\/img_mxkihnr6.jpg",
+    "category": "News",
+    "url": "https:\/\/www.free-codecs.com\/app\/iptv-finder\/data\/ready\/news.m3u"
+  },
+  {
+    "id": "exp_mxkig3j6",
+    "name": "Sports Channels",
+    "image": "https:\/\/raw.githubusercontent.com\/shwjsfshwusjh-cloud\/sprtix-data\/main\/data\/images\/img_mxkigu5m.jpg",
+    "category": "EXPLORE",
+    "url": "https:\/\/www.free-codecs.com\/app\/iptv-finder\/data\/ready\/sports.m3u"
+  }
+]
