@@ -1,5 +1,47 @@
 [
   {
+    "id": "exp_mxlvsa9t",
+    "name": "Comedy",
+    "image": "https:\/\/raw.githubusercontent.com\/shwjsfshwusjh-cloud\/sprtix-data\/main\/data\/images\/img_mxlvsy5m.jpg",
+    "category": "EXPLORE",
+    "url": "https:\/\/www.free-codecs.com\/app\/iptv-finder\/data\/ready\/comedy.m3u"
+  },
+  {
+    "id": "exp_mxlvr6iy",
+    "name": "Travel",
+    "image": "https:\/\/raw.githubusercontent.com\/shwjsfshwusjh-cloud\/sprtix-data\/main\/data\/images\/img_mxlvrof3.jpg",
+    "category": "EXPLORE",
+    "url": "https:\/\/www.free-codecs.com\/app\/iptv-finder\/data\/ready\/travel.m3u"
+  },
+  {
+    "id": "exp_mxlvppzl",
+    "name": "Business",
+    "image": "https:\/\/raw.githubusercontent.com\/shwjsfshwusjh-cloud\/sprtix-data\/main\/data\/images\/img_mxlvqbcg.jpg",
+    "category": "EXPLORE",
+    "url": "https:\/\/www.free-codecs.com\/app\/iptv-finder\/data\/ready\/business.m3u"
+  },
+  {
+    "id": "exp_mxlvnj6c",
+    "name": "Documentary",
+    "image": "https:\/\/raw.githubusercontent.com\/shwjsfshwusjh-cloud\/sprtix-data\/main\/data\/images\/img_mxlvodjf.jpg",
+    "category": "EXPLORE",
+    "url": "https:\/\/www.free-codecs.com\/app\/iptv-finder\/data\/ready\/documentary.m3u"
+  },
+  {
+    "id": "exp_mxlvlu98",
+    "name": "Kids",
+    "image": "https:\/\/raw.githubusercontent.com\/shwjsfshwusjh-cloud\/sprtix-data\/main\/data\/images\/img_mxlvmvae.jpg",
+    "category": "EXPLORE",
+    "url": "https:\/\/www.free-codecs.com\/app\/iptv-finder\/data\/ready\/kids.m3u"
+  },
+  {
+    "id": "exp_mxlvjdab",
+    "name": "Movies",
+    "image": "https:\/\/raw.githubusercontent.com\/shwjsfshwusjh-cloud\/sprtix-data\/main\/data\/images\/img_mxlvl34w.jpg",
+    "category": "EXPLORE",
+    "url": "https:\/\/www.free-codecs.com\/app\/iptv-finder\/data\/ready\/movies.m3u"
+  },
+  {
     "id": "exp_mxlol79o",
     "name": "Music",
     "image": "https:\/\/raw.githubusercontent.com\/shwjsfshwusjh-cloud\/sprtix-data\/main\/data\/images\/img_mxloln0z.jpg",
