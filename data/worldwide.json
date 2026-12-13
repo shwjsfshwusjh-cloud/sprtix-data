@@ -1,10 +1,9 @@
 [
   {
-    "id": "cat_ww_1",
-    "name": "Worldwide TV",
-    "image": "",
+    "id": "ww_mxlwwvxi",
+    "name": "United States",
+    "image": "https:\/\/raw.githubusercontent.com\/shwjsfshwusjh-cloud\/sprtix-data\/main\/data\/images\/img_mxlwxjk2.png",
     "category": "WORLDWIDE",
-    "url": "https://example.com/worldwide.m3u",
-    "subtitle": "International Channels"
+    "url": "https:\/\/www.free-codecs.com\/app\/iptv-finder\/playlist\/?c=us"
   }
 ]
