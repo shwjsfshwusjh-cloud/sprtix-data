@@ -1,5 +1,33 @@
 [
   {
+    "id": "exp_mxkig3j6",
+    "name": "Sports Channels",
+    "image": "https:\/\/raw.githubusercontent.com\/shwjsfshwusjh-cloud\/sprtix-data\/main\/data\/images\/img_mxkigu5m.jpg",
+    "category": "EXPLORE",
+    "url": "https:\/\/www.free-codecs.com\/app\/iptv-finder\/data\/ready\/sports.m3u"
+  },
+  {
+    "id": "exp_mxkih13e",
+    "name": "News Channels",
+    "image": "https:\/\/raw.githubusercontent.com\/shwjsfshwusjh-cloud\/sprtix-data\/main\/data\/images\/img_mxkihnr6.jpg",
+    "category": "Explore",
+    "url": "https:\/\/www.free-codecs.com\/app\/iptv-finder\/data\/ready\/news.m3u"
+  },
+  {
+    "id": "exp_mxlvjdab",
+    "name": "Movies",
+    "image": "https:\/\/raw.githubusercontent.com\/shwjsfshwusjh-cloud\/sprtix-data\/main\/data\/images\/img_mxlvl34w.jpg",
+    "category": "EXPLORE",
+    "url": "https:\/\/www.free-codecs.com\/app\/iptv-finder\/data\/ready\/movies.m3u"
+  },
+  {
+    "id": "exp_mxlol79o",
+    "name": "Music",
+    "image": "https:\/\/raw.githubusercontent.com\/shwjsfshwusjh-cloud\/sprtix-data\/main\/data\/images\/img_mxloln0z.jpg",
+    "category": "EXPLORE",
+    "url": "https:\/\/www.free-codecs.com\/app\/iptv-finder\/data\/ready\/music.m3u"
+  },
+  {
     "id": "exp_mxlvsa9t",
     "name": "Comedy",
     "image": "https:\/\/raw.githubusercontent.com\/shwjsfshwusjh-cloud\/sprtix-data\/main\/data\/images\/img_mxlvsy5m.jpg",
@@ -33,33 +61,5 @@
     "image": "https:\/\/raw.githubusercontent.com\/shwjsfshwusjh-cloud\/sprtix-data\/main\/data\/images\/img_mxlvmvae.jpg",
     "category": "EXPLORE",
     "url": "https:\/\/www.free-codecs.com\/app\/iptv-finder\/data\/ready\/kids.m3u"
-  },
-  {
-    "id": "exp_mxlvjdab",
-    "name": "Movies",
-    "image": "https:\/\/raw.githubusercontent.com\/shwjsfshwusjh-cloud\/sprtix-data\/main\/data\/images\/img_mxlvl34w.jpg",
-    "category": "EXPLORE",
-    "url": "https:\/\/www.free-codecs.com\/app\/iptv-finder\/data\/ready\/movies.m3u"
-  },
-  {
-    "id": "exp_mxlol79o",
-    "name": "Music",
-    "image": "https:\/\/raw.githubusercontent.com\/shwjsfshwusjh-cloud\/sprtix-data\/main\/data\/images\/img_mxloln0z.jpg",
-    "category": "EXPLORE",
-    "url": "https:\/\/www.free-codecs.com\/app\/iptv-finder\/data\/ready\/music.m3u"
-  },
-  {
-    "id": "exp_mxkig3j6",
-    "name": "Sports Channels",
-    "image": "https:\/\/raw.githubusercontent.com\/shwjsfshwusjh-cloud\/sprtix-data\/main\/data\/images\/img_mxkigu5m.jpg",
-    "category": "EXPLORE",
-    "url": "https:\/\/www.free-codecs.com\/app\/iptv-finder\/data\/ready\/sports.m3u"
-  },
-  {
-    "id": "exp_mxkih13e",
-    "name": "News Channels",
-    "image": "https:\/\/raw.githubusercontent.com\/shwjsfshwusjh-cloud\/sprtix-data\/main\/data\/images\/img_mxkihnr6.jpg",
-    "category": "Explore",
-    "url": "https:\/\/www.free-codecs.com\/app\/iptv-finder\/data\/ready\/news.m3u"
   }
 ]
