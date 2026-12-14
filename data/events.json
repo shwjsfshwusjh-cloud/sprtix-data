@@ -16,7 +16,7 @@
     "order": 0,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhko4p0yqv/out/v1/dc84292187214ddc926d71c646a7c265/cenc.mpd | ClearKey=9306915bab41f18535fe2f98863609e8:848c28eb429de04795f59657b3cbe89e",
-      "TNT SPORTS FHD | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd | User-Agent=user-agent%3DMozilla%2F5.0+%28Windows+NT+10.0%3B+Win64%3B+x64%29+AppleWebKit%2F537.36+%28KHTML%2C+like+Gecko%29+Chrome%2F149.0.0.0+Safari%2F537.36&ClearKey=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408"
+      "TNT SPORTS FHD | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd | User-Agent=user-agent%3DMozilla%2F5.0%2B%28Windows%2BNT%2B10.0%3B%2BWin64%3B%2Bx64%29%2BAppleWebKit%2F537.36%2B%28KHTML%2C%2Blike%2BGecko%29%2BChrome%2F149.0.0.0%2BSafari%2F537.36&ClearKey=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408"
     ]
   },
   {
@@ -35,7 +35,58 @@
     "hide": "no",
     "order": 1,
     "channels": [
-      "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhko4p0yqv/out/v1/dc84292187214ddc926d71c646a7c265/cenc.mpd | User-Agent=:&ClearKey=9306915bab41f18535fe2f98863609e8:848c28eb429de04795f59657b3cbe89e"
+      "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhko4p0yqv/out/v1/dc84292187214ddc926d71c646a7c265/cenc.mpd | ClearKey=9306915bab41f18535fe2f98863609e8:848c28eb429de04795f59657b3cbe89e"
     ]
+  },
+  {
+    "id": "mp_sofascore_16516437",
+    "sport": "cricket",
+    "league": "Big Bash League",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11162/image",
+    "team1": "Brisbane Heat",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/187736/image",
+    "team2": "Sydney Sixers",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/187764/image",
+    "start": "2026-12-15T08:15:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 2,
+    "channels": []
+  },
+  {
+    "id": "mp_sofascore_16516438",
+    "sport": "cricket",
+    "league": "Big Bash League",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11162/image",
+    "team1": "Sydney Thunder",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/187758/image",
+    "team2": "Adelaide Strikers",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/187763/image",
+    "start": "2026-12-16T08:15:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 3,
+    "channels": []
+  },
+  {
+    "id": "mp_sofascore_15884183",
+    "sport": "cricket",
+    "league": "Sri Lanka in India, 3 ODI Series",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11190/image",
+    "team1": "India",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/187765/image",
+    "team2": "Sri Lanka",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/187756/image",
+    "start": "2026-12-16T08:30:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 4,
+    "channels": []
   }
 ]
