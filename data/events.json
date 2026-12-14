@@ -11,8 +11,8 @@
     "start": "2026-12-14T11:48:00Z",
     "duration": 120,
     "status": "auto",
-    "hot": false,
-    "hidden": false,
+    "hot": "no",
+    "hide": "yes",
     "order": 0,
     "channels": []
   }
