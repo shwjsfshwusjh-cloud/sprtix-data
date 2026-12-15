@@ -341,5 +341,22 @@
       "T SPORTS HD | https://spchx.bondsplive.site/167590/logosp.webp?&e=.m3u8",
       "T SPORTS HD | http://103.209.196.22:84/feed1001/index.m3u8"
     ]
+  },
+  {
+    "id": "mp_sofascore_16516439",
+    "sport": "cricket",
+    "league": "Big Bash League",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11162/image",
+    "team1": "Hobart Hurricanes",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/187759/image",
+    "team2": "Brisbane Heat",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/187736/image",
+    "start": "2026-12-17T08:15:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 15,
+    "channels": []
   }
 ]
