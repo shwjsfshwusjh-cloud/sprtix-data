@@ -283,7 +283,9 @@
     "hot": "no",
     "hide": "no",
     "order": 13,
-    "channels": []
+    "channels": [
+      "FANCODE FHD | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&ClearKey=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
+    ]
   },
   {
     "id": "mp_sofascore_15836323",
