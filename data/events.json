@@ -87,5 +87,22 @@
       "SS SPORTS HD [IND] | https://jiotvpllive.cdn.jio.com/bpk-tv/StarSportsHD2Hin_BTS/WDVLive/index.mpd? | DrmScheme=clearkey%26drmLicense%3D8e48435ba038548299ee73fef998535d%3Ab89d18e54ad2b5576c27c3259db19a3e%2C5b50f11a09a15275b5742ef2d6e001e0%3A9b9ce35c8d91340939031aba5e433991&Cookie=__hdnea__%3Dst%3D1797146736%7Eexp%3D1797168336%7Eacl%3D%2Fbpk-tv%2FStarSportsHD2Hin_BTS%2FWDVLive%2F*%7Ehmac%3D9c2a805ff21e33eee916fdc81a9e1b7009033fec77bb6737578d5927698cbf96",
       "FANCODE (IND) | https://in-mc-vod.fancode.com/mumbai/4251161_english_hls_fdc063b21b37783_1ta-di_h264/index.m3u8"
     ]
+  },
+  {
+    "id": "mp_sofascore_15606739",
+    "sport": "cricket",
+    "league": "Basil D'Oliveira Trophy",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/18699/image",
+    "team1": "South Africa",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/187747/image",
+    "team2": "England",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/187757/image",
+    "start": "2026-12-17T08:00:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 4,
+    "channels": []
   }
 ]
