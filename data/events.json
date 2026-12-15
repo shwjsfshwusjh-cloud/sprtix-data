@@ -120,6 +120,8 @@
     "hot": "no",
     "hide": "no",
     "order": 5,
-    "channels": []
+    "channels": [
+      "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/63zkowywac/out/v1/ac4b041175cf47a395e65598a9c8b2b3/cenc.mpd | ClearKey=2ac9be49f23b9852faec01d7cfb2ca8f:8aff3a6c7dea7c0ad9c7f5ced99d9064"
+    ]
   }
 ]
