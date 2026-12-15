@@ -1,8 +1,8 @@
 {
-  "masterEnabled": "no",
-  "admavenEnabled": "no",
-  "bannerEnabled": "no",
-  "interstitialEnabled": "no",
+  "masterEnabled": "yes",
+  "admavenEnabled": "yes",
+  "bannerEnabled": "yes",
+  "interstitialEnabled": "yes",
   "rewardedEnabled": "no",
   "testMode": "no",
   "admavenKey": "1736709",
