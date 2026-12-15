@@ -176,7 +176,8 @@
     "hide": "no",
     "order": 7,
     "channels": [
-      "SKY GOLF FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/out/v1/e7aec5bb76ba477b8c5a59213af465ad/cenc.mpd | ClearKey=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a"
+      "SKY GOLF FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/out/v1/e7aec5bb76ba477b8c5a59213af465ad/cenc.mpd | ClearKey=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a",
+      "SKY GOLF ALT | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/out/v1/369f8b2194004b5192c0c8e6a22822bf/cenc.mpd | ClearKey=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a"
     ]
   }
 ]
