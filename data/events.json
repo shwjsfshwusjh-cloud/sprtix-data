@@ -160,5 +160,21 @@
       "T SPORTS HD | https://spchx.bondsplive.site/167590/logosp.webp?&e=.m3u8",
       "T SPORTS HD | http://103.209.196.22:84/feed1001/index.m3u8"
     ]
+  },
+  {
+    "id": "evt_6a95546e",
+    "sport": "golf",
+    "league": "GOLF EVENTOS",
+    "leagueLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
+    "team1": "GOLF EVENTOS",
+    "team1Logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
+    "team2": "GOLF EVENTOS",
+    "team2Logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
+    "start": "",
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 7,
+    "channels": []
   }
 ]
