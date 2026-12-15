@@ -358,5 +358,22 @@
     "hide": "no",
     "order": 15,
     "channels": []
+  },
+  {
+    "id": "mp_sofascore_16516440",
+    "sport": "cricket",
+    "league": "Big Bash League",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11162/image",
+    "team1": "Melbourne Stars",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/187762/image",
+    "team2": "Adelaide Strikers",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/187763/image",
+    "start": "2026-12-18T08:15:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 16,
+    "channels": []
   }
 ]
