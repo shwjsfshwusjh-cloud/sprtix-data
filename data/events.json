@@ -426,5 +426,22 @@
     "hide": "no",
     "order": 19,
     "channels": []
+  },
+  {
+    "id": "mp_sofascore_16518167",
+    "sport": "cricket",
+    "league": "Big Bash League",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11162/image",
+    "team1": "Sydney Sixers",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/187764/image",
+    "team2": "Melbourne Renegades",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/187761/image",
+    "start": "2026-12-22T08:15:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 20,
+    "channels": []
   }
 ]
