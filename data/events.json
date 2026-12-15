@@ -180,5 +180,22 @@
       "SKY GOLF ALT | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/out/v1/369f8b2194004b5192c0c8e6a22822bf/cenc.mpd | ClearKey=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a",
       "SD SERVER | http://193.47.62.59/hls/UUUU.m3u8 | Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
     ]
+  },
+  {
+    "id": "mp_sofascore_16541538",
+    "sport": "football",
+    "league": "A-League Men",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/136/image",
+    "team1": "Adelaide United",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/2946/image",
+    "team2": "Brisbane Roar",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/5968/image",
+    "start": "2026-12-15T08:30:00Z",
+    "duration": 207,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 8,
+    "channels": []
   }
 ]
