@@ -9,7 +9,7 @@
   "matchNotifyLeadMin": 20,
   "matchWatchKeywords": "",
   "matchTeamLogos": "",
-  "eventSort": "manual",
+  "eventSort": "time",
   "proxyUrl": "https://sprtix.i67785970.workers.dev",
   "shareMessage": "Download SPRtix App now https://github.com/shwjsfshwusjh-cloud/sprtix-latest-version/releases/download/v5.0.1-build31-1/SPRtix.apk",
   "latestVersion": "",
