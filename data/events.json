@@ -300,7 +300,7 @@
     "team2Logo": "https://api.sofascore.app/api/v1/team/187808/image",
     "start": "2026-12-15T18:00:00Z",
     "duration": 480,
-    "status": "auto",
+    "status": "finished",
     "hot": "no",
     "hide": "no",
     "order": 13,
