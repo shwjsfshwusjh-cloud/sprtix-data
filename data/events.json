@@ -489,5 +489,26 @@
       "WILLOW ALT | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ojholmdknq/out/v1/67249d64ee874420a913931d0114d163/cenc.mpd | ClearKey=7d7f1f94591670b59de6a0450bcd1366:824546cdf89b3c3da695de6ebeb6af28",
       "TAPMAD FHD | https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
     ]
+  },
+  {
+    "id": "evt_799dee44",
+    "sport": "boxing",
+    "league": "WWE NXT",
+    "leagueLogo": "https://i.ibb.co/4R6j8XK0/WWE-Logo-svg.png",
+    "team1": "WWE NXT",
+    "team1Logo": "https://i.ibb.co/jPMHTs55/20260310-202452.png",
+    "team2": "WWE NXT",
+    "team2Logo": "https://i.ibb.co/jPMHTs55/20260310-202452.png",
+    "start": "2026-12-16T00:00:00Z",
+    "duration": 240,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 22,
+    "channels": [
+      "WWE NXT HD | https://admin2.formaturamaxi.com.br/wwe.m3u8",
+      "WWE NXT ALT | https://admin2.formaturamaxi.com.br/wwealt.m3u8",
+      "Server 3 | https://admin2.formaturamaxi.com.br/wwealt.m3u8"
+    ]
   }
 ]
