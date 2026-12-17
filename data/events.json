@@ -126,7 +126,7 @@
     "hide": "no",
     "order": 5,
     "channels": [
-      "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/63zkowywac/out/v1/ac4b041175cf47a395e65598a9c8b2b3/cenc.mpd | ClearKey=2ac9be49f23b9852faec01d7cfb2ca8f:8aff3a6c7dea7c0ad9c7f5ced99d9064",
+      "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc.mpd | ClearKey=25b957428b76a2ad2bc5f9c88a41c4d0:96b58bd4cb84a6fa4b750a5837012c8e",
       "TNT SPORTS FHD | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&ClearKey=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca"
     ]
   },
