@@ -554,5 +554,24 @@
       "SKY GOLF ALT | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/out/v1/369f8b2194004b5192c0c8e6a22822bf/cenc.mpd | ClearKey=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a",
       "SD SERVER | http://193.47.62.59/hls/UUUU.m3u8 | Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
     ]
+  },
+  {
+    "id": "evt_e164134a",
+    "sport": "boxing",
+    "league": "One Friday Fights",
+    "leagueLogo": "https://iili.io/FDjaT1R.md.png",
+    "team1": "One Friday Fights",
+    "team1Logo": "One Friday Fights",
+    "team2": "One Friday Fights",
+    "team2Logo": "One Friday Fights",
+    "start": "2026-12-18T12:00:00Z",
+    "duration": 360,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 25,
+    "channels": [
+      "One Fight FHD | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd | ClearKey=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d"
+    ]
   }
 ]
