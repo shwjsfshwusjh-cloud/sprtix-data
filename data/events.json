@@ -374,7 +374,9 @@
     "hot": "no",
     "hide": "no",
     "order": 16,
-    "channels": []
+    "channels": [
+      "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0zhunlyffm/out/v1/39f3dcf3783f482cbcc95a2d395915a1/cenc.mpd | ClearKey=c8b0d490b13aa90e5f317e74fcdd6c74:e570f606b1839bf1e4a746d729114c74"
+    ]
   },
   {
     "id": "mp_sofascore_16518164",
