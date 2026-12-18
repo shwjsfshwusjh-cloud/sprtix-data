@@ -1,5 +1,5 @@
 {
-  "ticker": "All live matches are broadcast on the Live Events section, while other channels such as News, Music, Movies, and more are available in the Explore Worldwide section.",
+  "ticker": "Our official website is sprtix.com. You can visit this website for the latest version.",
   "showApiMatches": "yes",
   "apiKey": "c29e3f67-36cc-4c1a-b5e3-021198a616f4",
   "matchApiEnabled": "yes",
@@ -11,7 +11,7 @@
   "matchTeamLogos": "",
   "eventSort": "time",
   "proxyUrl": "https://sprtix.i67785970.workers.dev",
-  "shareMessage": "Download SPRtix App now https://github.com/shwjsfshwusjh-cloud/sprtix-latest-version/releases/download/v5.0.1-build31-1/SPRtix.apk",
+  "shareMessage": "https://www.sprtix.com",
   "latestVersion": "",
   "updateUrl": "https://github.com/shwjsfshwusjh-cloud/sprtix-latest-version/releases/download/v5.0.1-build31-1/SPRtix.apk",
   "updateMessage": "Please 🥺 App KO Update Kro",
