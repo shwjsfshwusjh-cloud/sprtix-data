@@ -491,5 +491,22 @@
       "WWE NXT ALT | https://admin2.formaturamaxi.com.br/wwealt.m3u8",
       "Server 3 | https://admin2.formaturamaxi.com.br/wwealt.m3u8"
     ]
+  },
+  {
+    "id": "mp_sofascore_15606739",
+    "sport": "cricket",
+    "league": "Basil D'Oliveira Trophy",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/18699/image",
+    "team1": "South Africa",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/187747/image",
+    "team2": "England",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/187757/image",
+    "start": "2026-12-17T08:00:00Z",
+    "duration": 1601,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 22,
+    "channels": []
   }
 ]
