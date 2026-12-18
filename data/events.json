@@ -507,6 +507,9 @@
     "hot": "no",
     "hide": "no",
     "order": 22,
-    "channels": []
+    "channels": [
+      "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/k0cafa7po6/out/v1/732fe86e60214e54b891ca5324456980/cenc.mpd | ClearKey=395a6f6fb9f960cb2c0f0babbd375dbb:76cdecdf29a942163bdc5b7e1c403966",
+      "WILLOW ALT | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/k0cafa7po6/out/v1/732fe86e60214e54b891ca5324456980/cenc.mpd | ClearKey=395a6f6fb9f960cb2c0f0babbd375dbb:76cdecdf29a942163bdc5b7e1c403966"
+    ]
   }
 ]
