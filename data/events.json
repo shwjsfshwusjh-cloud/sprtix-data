@@ -515,5 +515,22 @@
       "TAPMAD FHD | https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
       "SD SERVER | http://193.47.62.44/hls/KKKKA.m3u8 | Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
     ]
+  },
+  {
+    "id": "mp_sofascore_17185890",
+    "sport": "cricket",
+    "league": "Australia Women in Sri Lanka, 3 ODI Series",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11221/image",
+    "team1": "Sri Lanka Women",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/187806/image",
+    "team2": "Australia Women",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/213117/image",
+    "start": "2026-12-18T04:30:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 23,
+    "channels": []
   }
 ]
