@@ -602,5 +602,39 @@
     "channels": [
       "TSN SPORTS FHD | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&ClearKey=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
     ]
+  },
+  {
+    "id": "mp_sofascore_17791309",
+    "sport": "cricket",
+    "league": "National T20 Silver League, Group B",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/41201/image",
+    "team1": "Hyderabad Hawks Pakistan",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/1326865/image",
+    "team2": "Quetta Bears",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/187783/image",
+    "start": "2026-12-21T06:30:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 27,
+    "channels": []
+  },
+  {
+    "id": "mp_sofascore_17626345",
+    "sport": "cricket",
+    "league": "Pakistan Women in West Indies, 3 ODI Series",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/18793/image",
+    "team1": "West Indies Women",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/213120/image",
+    "team2": "Pakistan Women",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/187808/image",
+    "start": "2026-12-20T18:00:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 28,
+    "channels": []
   }
 ]
