@@ -738,5 +738,22 @@
     "hide": "no",
     "order": 34,
     "channels": []
+  },
+  {
+    "id": "mp_sofascore_15884187",
+    "sport": "cricket",
+    "league": "Sri Lanka in India, 3 T20I Series",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11191/image",
+    "team1": "India",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/187765/image",
+    "team2": "Sri Lanka",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/187756/image",
+    "start": "2026-12-24T13:30:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 35,
+    "channels": []
   }
 ]
