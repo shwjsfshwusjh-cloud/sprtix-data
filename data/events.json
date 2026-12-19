@@ -42,7 +42,8 @@
     "order": 1,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8rydhbhfya/out/v1/c441658d13684294b45ccaf534830e75/cenc.mpd | ClearKey=4e021b785b5ffa48561069c0e68b7892:22d074d52403c3671788c9bb6bb9f473",
-      "WILLOW ALT | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/8rydhbhfya/out/v1/c441658d13684294b45ccaf534830e75/cenc.mpd | ClearKey=4e021b785b5ffa48561069c0e68b7892:22d074d52403c3671788c9bb6bb9f473"
+      "WILLOW ALT | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/8rydhbhfya/out/v1/c441658d13684294b45ccaf534830e75/cenc.mpd | ClearKey=4e021b785b5ffa48561069c0e68b7892:22d074d52403c3671788c9bb6bb9f473",
+      "PTV SPORTS HD | https://live.msnetworks.net/ptv-sports/master.m3u8"
     ]
   },
   {
