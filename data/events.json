@@ -559,20 +559,22 @@
   {
     "id": "evt_e164134a",
     "sport": "boxing",
-    "league": "One Friday Fights",
-    "leagueLogo": "https://iili.io/FDjaT1R.md.png",
-    "team1": "One Friday Fights",
-    "team1Logo": "One Friday Fights",
-    "team2": "One Friday Fights",
-    "team2Logo": "One Friday Fights",
-    "start": "2026-12-18T12:00:00Z",
-    "duration": 360,
+    "league": "Friday Night SmackDown",
+    "leagueLogo": "https://www.wwe.com/f/styles/wwe_show_logo_l/public/all/2024/09/Smackdown_LOGO--c8e0b09904cb1356d309a8ea2acb0422.png",
+    "team1": "SmackDown",
+    "team1Logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
+    "team2": "SmackDown",
+    "team2Logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
+    "start": "2026-12-19T00:00:00Z",
+    "duration": 960,
     "status": "auto",
     "hot": "no",
     "hide": "no",
     "order": 25,
     "channels": [
-      "One Fight FHD | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd | ClearKey=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d"
+      "USA TV FHD | https://vi-cache01.atnicdn.com/live/edsche/viya_usa_hd/dash/viya_usa_hd.mpd | ClearKey=66aa6165514229672eab79ab362334ef:7450daee7d7344e9fc7bcdb9b551298f",
+      "SMACK HD | https://chatgpt.hereisman.net/playlist/61171/load-playlist?&.m3u8 | Referer=https://gooz.aapmains.net",
+      "SD SERVER | http://193.47.62.44/hls/kyyyA.m3u8 | Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
     ]
   }
 ]
