@@ -51,29 +51,6 @@
     ]
   },
   {
-    "id": "mp_sofascore_16516438",
-    "sport": "cricket",
-    "league": "Big Bash League",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11162/image",
-    "team1": "Sydney Thunder",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/187758/image",
-    "team2": "Adelaide Strikers",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/187763/image",
-    "start": "2026-12-16T08:15:00Z",
-    "duration": 480,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 2,
-    "channels": [
-      "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ojholmdknq/out/v1/67249d64ee874420a913931d0114d163/cenc.mpd | ClearKey=7d7f1f94591670b59de6a0450bcd1366:824546cdf89b3c3da695de6ebeb6af28",
-      "SKY SPORT NZ FHD | https://dice-live-oc.akamaized.net/hdntl=exp=1797151045~acl=%2fdash%2flive%2f2093790%2f219028-341187%2f*~id=6bb6c3e8-323d-4e74-b08b-8cf3e68e66f9~data=hdntl,aXA9MTgwLjE0OS4yMzEuNCZleHA9MTc5NzA2NDY3MiZzcmM9ZHZlLXBsYXllciZlaWQ9MTA2ODEzNyZvaWQ9MTE1JnR5cGU9Vk9EJnVpZD03cmpLZ0R8ZTgzZTk0MzgtZGJhNS00YThlLTkyMDEtYjg2NTU0ZTQzY2U1JmNpZD1kY2Uuc2t5bnomcHQ9bnVsbCZkYXA9MA~hmac=98a5270fe108a8555fc46b19e0f5f04f4ae4a7141bfda374bfc979d352717b88/dash/live/2093790/219028-341187/manifest-d.mpd | ClearKey=f9d42f40ac894c85a66542dccad4086f:79d1d21a37194862bb992638ca4f3981",
-      "SKY CRICKET FHD | https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https | User-Agent=Mozilla",
-      "WILLOW ALT | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ojholmdknq/out/v1/67249d64ee874420a913931d0114d163/cenc.mpd | ClearKey=7d7f1f94591670b59de6a0450bcd1366:824546cdf89b3c3da695de6ebeb6af28",
-      "TAPMAD FHD | https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
-    ]
-  },
-  {
     "id": "mp_sofascore_15884183",
     "sport": "cricket",
     "league": "Sri Lanka in India, 3 ODI Series",
@@ -87,7 +64,7 @@
     "status": "auto",
     "hot": "yes",
     "hide": "no",
-    "order": 3,
+    "order": 2,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f4pm4mh8bt/out/v1/1816160ed1f84e608959b848490b5e2e/cenc.mpd | ClearKey=ea624855d71fa25142c38707f3c84f6a:3949dce507866d6f6a90884828b3092f",
       "TNT SPORTS 2 | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd | User-Agent=Mozilla/5.0&ClearKey=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
@@ -96,6 +73,29 @@
       "SS SPORTS HD [IND] | https://jiotvpllive.cdn.jio.com/bpk-tv/StarSportsHD2Hin_BTS/WDVLive/index.mpd? | DrmScheme=clearkey%26drmLicense%3D8e48435ba038548299ee73fef998535d%3Ab89d18e54ad2b5576c27c3259db19a3e%2C5b50f11a09a15275b5742ef2d6e001e0%3A9b9ce35c8d91340939031aba5e433991&Cookie=__hdnea__%3Dst%3D1797146736%7Eexp%3D1797168336%7Eacl%3D%2Fbpk-tv%2FStarSportsHD2Hin_BTS%2FWDVLive%2F*%7Ehmac%3D9c2a805ff21e33eee916fdc81a9e1b7009033fec77bb6737578d5927698cbf96",
       "FANCODE (IND) | https://in-mc-vod.fancode.com/mumbai/4251161_english_hls_fdc063b21b37783_1ta-di_h264/index.m3u8",
       "WILLOW ALT | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/f4pm4mh8bt/out/v1/1816160ed1f84e608959b848490b5e2e/cenc.mpd | ClearKey=ea624855d71fa25142c38707f3c84f6a:3949dce507866d6f6a90884828b3092f"
+    ]
+  },
+  {
+    "id": "mp_sofascore_16516438",
+    "sport": "cricket",
+    "league": "Big Bash League",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11162/image",
+    "team1": "Sydney Thunder",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/187758/image",
+    "team2": "Adelaide Strikers",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/187763/image",
+    "start": "2026-12-16T08:15:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 3,
+    "channels": [
+      "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ojholmdknq/out/v1/67249d64ee874420a913931d0114d163/cenc.mpd | ClearKey=7d7f1f94591670b59de6a0450bcd1366:824546cdf89b3c3da695de6ebeb6af28",
+      "SKY SPORT NZ FHD | https://dice-live-oc.akamaized.net/hdntl=exp=1797151045~acl=%2fdash%2flive%2f2093790%2f219028-341187%2f*~id=6bb6c3e8-323d-4e74-b08b-8cf3e68e66f9~data=hdntl,aXA9MTgwLjE0OS4yMzEuNCZleHA9MTc5NzA2NDY3MiZzcmM9ZHZlLXBsYXllciZlaWQ9MTA2ODEzNyZvaWQ9MTE1JnR5cGU9Vk9EJnVpZD03cmpLZ0R8ZTgzZTk0MzgtZGJhNS00YThlLTkyMDEtYjg2NTU0ZTQzY2U1JmNpZD1kY2Uuc2t5bnomcHQ9bnVsbCZkYXA9MA~hmac=98a5270fe108a8555fc46b19e0f5f04f4ae4a7141bfda374bfc979d352717b88/dash/live/2093790/219028-341187/manifest-d.mpd | ClearKey=f9d42f40ac894c85a66542dccad4086f:79d1d21a37194862bb992638ca4f3981",
+      "SKY CRICKET FHD | https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https | User-Agent=Mozilla",
+      "WILLOW ALT | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ojholmdknq/out/v1/67249d64ee874420a913931d0114d163/cenc.mpd | ClearKey=7d7f1f94591670b59de6a0450bcd1366:824546cdf89b3c3da695de6ebeb6af28",
+      "TAPMAD FHD | https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
     ]
   },
   {
