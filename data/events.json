@@ -687,5 +687,22 @@
     "hide": "no",
     "order": 31,
     "channels": []
+  },
+  {
+    "id": "mp_sofascore_15836324",
+    "sport": "cricket",
+    "league": "India Women in South Africa, 3 ODI Series",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/18793/image",
+    "team1": "South Africa Women",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/213118/image",
+    "team2": "India Women",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/213119/image",
+    "start": "2026-12-19T12:00:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 32,
+    "channels": []
   }
 ]
