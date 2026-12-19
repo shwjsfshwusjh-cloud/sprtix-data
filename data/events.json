@@ -670,5 +670,22 @@
     "hide": "no",
     "order": 30,
     "channels": []
+  },
+  {
+    "id": "mp_sofascore_17792597",
+    "sport": "cricket",
+    "league": "National T20 Silver League, Group B",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/41201/image",
+    "team1": "Hyderabad Hawks Pakistan",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/1326865/image",
+    "team2": "Peshawar Markhors",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/1326866/image",
+    "start": "2026-12-24T06:30:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 31,
+    "channels": []
   }
 ]
