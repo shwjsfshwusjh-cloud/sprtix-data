@@ -548,7 +548,7 @@
     "start": "2026-12-18T08:52:00Z",
     "status": "auto",
     "hot": "no",
-    "hide": "no",
+    "hide": "yes",
     "order": 24,
     "channels": [
       "SKY GOLF FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/out/v1/e7aec5bb76ba477b8c5a59213af465ad/cenc.mpd | ClearKey=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a",
