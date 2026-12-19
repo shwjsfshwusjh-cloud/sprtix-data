@@ -77,21 +77,17 @@
     "start": "2026-12-19T08:30:00Z",
     "duration": 570,
     "status": "auto",
-    "hot": "no",
+    "hot": "yes",
     "hide": "no",
     "order": 3,
     "channels": [
-      "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ossytny5ts/out/v1/d59b4d7fa39d4952b045486fdc1ead73/cenc.mpd | ClearKey=4722382c52d4e27c56a0c59583d71573:90174c2428c052854108140800fb7db0",
-      "TNT SPORTS 2 | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd | User-Agent=Mozilla/5.0&ClearKey=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
-      "TAPMAD FHD | https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-      "WILLOW2 FHD | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/wjrgh2e8g0/out/v1/0e0d283b028843aea7b583883bb12b41/cenc.mpd | ClearKey=ba1aa5b1269c8917f23e4bd6686f93ec:292335548370995d4a0644cbf0b8511b",
-      "HOTSTAR ENG [IND] | https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd? | Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&ClearKey=14d0c8ee09944c32bafea44a987d0000:74d35f4034b14854bd3ca83dd3aa2fb1&Cookie=hdntl%3Dexp%3D1797235748%7Eacl%3D%2F*%7Eid%3Dfdf31febdb0717736323f8f0b542aab3%7Edata%3Dhdntl%7Ehmac%3D6bad9bd9fe7fe2ff78793ebf445aaf2c243d39565d9dc4735c4f5c8e39354c49",
-      "HOTSTAR ENG [IND] | https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd? | Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169SportsLovers(Android/15)&DrmScheme=clearkey%26drmLicense%3D14d0c8ee09944c32bafea44a987d0000%3A74d35f4034b14854bd3ca83dd3aa2fb1&Cookie=hdntl%3Dexp%3D1797235748%7Eacl%3D%2F*%7Eid%3Dfdf31febdb0717736323f8f0b542aab3%7Edata%3Dhdntl%7Ehmac%3D6bad9bd9fe7fe2ff78793ebf445aaf2c243d39565d9dc4735c4f5c8e39354c49",
-      "HOTSTAR HIN [IND] | https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd? | Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169SportsLovers(Android/15)&ClearKey=effcadcbcc634296a6cf65e231f10000:569c794c69ea496e9ad1887f557ea4dc&Cookie=hdntl%3Dexp%3D1797235748%7Eacl%3D%2F*%7Eid%3Dfdf31febdb0717736323f8f0b542aab3%7Edata%3Dhdntl%7Ehmac%3D6bad9bd9fe7fe2ff78793ebf445aaf2c243d39565d9dc4735c4f5c8e39354c49",
-      "HOTSTAR HIN [IND] | https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd? | Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169SportsLovers(Android/15)&DrmScheme=clearkey%26drmLicense%3Deffcadcbcc634296a6cf65e231f10000%3A569c794c69ea496e9ad1887f557ea4dc&Cookie=hdntl%3Dexp%3D1797235748%7Eacl%3D%2F*%7Eid%3Dfdf31febdb0717736323f8f0b542aab3%7Edata%3Dhdntl%7Ehmac%3D6bad9bd9fe7fe2ff78793ebf445aaf2c243d39565d9dc4735c4f5c8e39354c49",
-      "HOTSTAR HIN [IND] | https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd? | Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169SportsLovers(Android/15)&DrmScheme=clearkey%26drmLicense%3Deffcadcbcc634296a6cf65e231f10000%3A569c794c69ea496e9ad1887f557ea4dc&Cookie=hdntl%3Dexp%3D1797235748%7Eacl%3D%2F*%7Eid%3Dfdf31febdb0717736323f8f0b542aab3%7Edata%3Dhdntl%7Ehmac%3D6bad9bd9fe7fe2ff78793ebf445aaf2c243d39565d9dc4735c4f5c8e39354c49",
+      "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f4pm4mh8bt/out/v1/1816160ed1f84e608959b848490b5e2e/cenc.mpd | ClearKey=ea624855d71fa25142c38707f3c84f6a:3949dce507866d6f6a90884828b3092f",
+      "TNT SPORTS 2 | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd | User-Agent=Mozilla/5.0&ClearKey=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
+      "TAPMAD FHD | https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
+      "WILLOW2 FHD | https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8",
       "SS SPORTS HD [IND] | https://jiotvpllive.cdn.jio.com/bpk-tv/StarSportsHD2Hin_BTS/WDVLive/index.mpd? | DrmScheme=clearkey%26drmLicense%3D8e48435ba038548299ee73fef998535d%3Ab89d18e54ad2b5576c27c3259db19a3e%2C5b50f11a09a15275b5742ef2d6e001e0%3A9b9ce35c8d91340939031aba5e433991&Cookie=__hdnea__%3Dst%3D1797146736%7Eexp%3D1797168336%7Eacl%3D%2Fbpk-tv%2FStarSportsHD2Hin_BTS%2FWDVLive%2F*%7Ehmac%3D9c2a805ff21e33eee916fdc81a9e1b7009033fec77bb6737578d5927698cbf96",
-      "FANCODE (IND) | https://in-mc-vod.fancode.com/mumbai/4251161_english_hls_fdc063b21b37783_1ta-di_h264/index.m3u8"
+      "FANCODE (IND) | https://in-mc-vod.fancode.com/mumbai/4251161_english_hls_fdc063b21b37783_1ta-di_h264/index.m3u8",
+      "WILLOW ALT | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/f4pm4mh8bt/out/v1/1816160ed1f84e608959b848490b5e2e/cenc.mpd | ClearKey=ea624855d71fa25142c38707f3c84f6a:3949dce507866d6f6a90884828b3092f"
     ]
   },
   {
