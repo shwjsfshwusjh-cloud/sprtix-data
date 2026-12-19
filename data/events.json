@@ -868,5 +868,22 @@
     "hide": "no",
     "order": 42,
     "channels": []
+  },
+  {
+    "id": "mp_sofascore_16518174",
+    "sport": "cricket",
+    "league": "Big Bash League",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11162/image",
+    "team1": "Hobart Hurricanes",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/187759/image",
+    "team2": "Melbourne Stars",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/187762/image",
+    "start": "2026-12-29T08:15:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 43,
+    "channels": []
   }
 ]
