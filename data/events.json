@@ -919,5 +919,39 @@
     "hide": "no",
     "order": 45,
     "channels": []
+  },
+  {
+    "id": "mp_sofascore_16518177",
+    "sport": "cricket",
+    "league": "Big Bash League",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11162/image",
+    "team1": "Melbourne Renegades",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/187761/image",
+    "team2": "Sydney Sixers",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/187764/image",
+    "start": "2027-01-01T05:00:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 46,
+    "channels": []
+  },
+  {
+    "id": "mp_sofascore_16518178",
+    "sport": "cricket",
+    "league": "Big Bash League",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11162/image",
+    "team1": "Brisbane Heat",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/187736/image",
+    "team2": "Hobart Hurricanes",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/187759/image",
+    "start": "2027-01-01T08:15:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 47,
+    "channels": []
   }
 ]
