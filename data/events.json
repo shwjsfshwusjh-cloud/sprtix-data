@@ -576,5 +576,24 @@
       "SMACK HD | https://chatgpt.hereisman.net/playlist/61171/load-playlist?&.m3u8 | Referer=https://gooz.aapmains.net",
       "SD SERVER | http://193.47.62.44/hls/kyyyA.m3u8 | Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
     ]
+  },
+  {
+    "id": "evt_825e97e7",
+    "sport": "football",
+    "league": "NCAA Division FBS",
+    "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+    "team1": "BYU",
+    "team1Logo": "https://img.sofascore.com/api/v1/team/4330/image",
+    "team2": "Indiana",
+    "team2Logo": "https://img.sofascore.com/api/v1/team/4375/image",
+    "start": "2026-12-19T01:00:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 26,
+    "channels": [
+      "TSN SPORTS FHD | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&ClearKey=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
+    ]
   }
 ]
