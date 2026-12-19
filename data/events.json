@@ -885,5 +885,22 @@
     "hide": "no",
     "order": 43,
     "channels": []
+  },
+  {
+    "id": "mp_sofascore_16518175",
+    "sport": "cricket",
+    "league": "Big Bash League",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11162/image",
+    "team1": "Perth Scorchers",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/187735/image",
+    "team2": "Sydney Thunder",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/187758/image",
+    "start": "2026-12-30T08:15:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 44,
+    "channels": []
   }
 ]
