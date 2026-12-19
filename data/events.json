@@ -408,23 +408,6 @@
     ]
   },
   {
-    "id": "mp_sofascore_16518166",
-    "sport": "cricket",
-    "league": "Big Bash League",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11162/image",
-    "team1": "Melbourne Stars",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/187762/image",
-    "team2": "Brisbane Heat",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/187736/image",
-    "start": "2026-12-21T08:15:00Z",
-    "duration": 480,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 18,
-    "channels": []
-  },
-  {
     "id": "mp_sofascore_15606739",
     "sport": "cricket",
     "league": "Basil D'Oliveira Trophy",
@@ -438,7 +421,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 19,
+    "order": 18,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/essdrccgsp/out/v1/ec34f31e848043da9b5ab4c48cbdf89f/cenc.mpd | ClearKey=764f0b6d1ca4f33451b5643147ab7dac:a0306cb521bdc21cf420326b8b005985",
       "WILLOW ALT | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/essdrccgsp/out/v1/ec34f31e848043da9b5ab4c48cbdf89f/cenc.mpd | ClearKey=764f0b6d1ca4f33451b5643147ab7dac:a0306cb521bdc21cf420326b8b005985",
@@ -448,6 +431,23 @@
       "SD SERVER | http://193.47.62.44/hls/KKKKA.m3u8 | Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36",
       "A SPORTS HD | https://live.msnetworks.net/a-sports/master.m3u8"
     ]
+  },
+  {
+    "id": "mp_sofascore_16518166",
+    "sport": "cricket",
+    "league": "Big Bash League",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11162/image",
+    "team1": "Melbourne Stars",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/187762/image",
+    "team2": "Brisbane Heat",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/187736/image",
+    "start": "2026-12-21T08:15:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 19,
+    "channels": []
   },
   {
     "id": "mp_sofascore_16518167",
