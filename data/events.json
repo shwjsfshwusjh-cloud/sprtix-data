@@ -653,5 +653,22 @@
     "hide": "no",
     "order": 29,
     "channels": []
+  },
+  {
+    "id": "mp_sofascore_17792592",
+    "sport": "cricket",
+    "league": "National T20 Silver League, Group B",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/41201/image",
+    "team1": "Dera Murad Jamali Region",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/499677/image",
+    "team2": "Hyderabad Hawks Pakistan",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/1326865/image",
+    "start": "2026-12-23T06:30:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 30,
+    "channels": []
   }
 ]
