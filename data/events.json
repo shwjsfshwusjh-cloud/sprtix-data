@@ -481,6 +481,28 @@
     "channels": []
   },
   {
+    "id": "evt_799dee44",
+    "sport": "boxing",
+    "league": "WWE NXT",
+    "leagueLogo": "https://i.ibb.co/4R6j8XK0/WWE-Logo-svg.png",
+    "team1": "WWE NXT",
+    "team1Logo": "https://i.ibb.co/jPMHTs55/20260310-202452.png",
+    "team2": "WWE NXT",
+    "team2Logo": "https://i.ibb.co/jPMHTs55/20260310-202452.png",
+    "start": "2026-12-20T16:00:00Z",
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 26,
+    "channels": [
+      "WWE NXT HD | https://admin2.formaturamaxi.com.br/wwe.m3u8",
+      "WWE NXT ALT | https://admin2.formaturamaxi.com.br/wwealt.m3u8",
+      "Server 3 | https://admin2.formaturamaxi.com.br/wwealt.m3u8",
+      "Fight box | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Fight box | https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8"
+    ]
+  },
+  {
     "id": "mp_sofascore_15884183",
     "sport": "cricket",
     "league": "Women's U19 Asia Cup",
@@ -494,7 +516,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 26,
+    "order": 27,
     "channels": [
       "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd | ClearKey=9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1",
       "Server 2 | https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd | ClearKey=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9",
@@ -517,7 +539,7 @@
     "status": "finished",
     "hot": "no",
     "hide": "no",
-    "order": 27,
+    "order": 28,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8rydhbhfya/out/v1/c441658d13684294b45ccaf534830e75/cenc.mpd | ClearKey=4e021b785b5ffa48561069c0e68b7892:22d074d52403c3671788c9bb6bb9f473",
       "WILLOW ALT | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/8rydhbhfya/out/v1/c441658d13684294b45ccaf534830e75/cenc.mpd | ClearKey=4e021b785b5ffa48561069c0e68b7892:22d074d52403c3671788c9bb6bb9f473",
@@ -542,7 +564,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 28,
+    "order": 29,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ojholmdknq/out/v1/67249d64ee874420a913931d0114d163/cenc.mpd | ClearKey=7d7f1f94591670b59de6a0450bcd1366:824546cdf89b3c3da695de6ebeb6af28",
       "SKY SPORT NZ FHD | https://dice-live-oc.akamaized.net/hdntl=exp=1797151045~acl=%2fdash%2flive%2f2093790%2f219028-341187%2f*~id=6bb6c3e8-323d-4e74-b08b-8cf3e68e66f9~data=hdntl,aXA9MTgwLjE0OS4yMzEuNCZleHA9MTc5NzA2NDY3MiZzcmM9ZHZlLXBsYXllciZlaWQ9MTA2ODEzNyZvaWQ9MTE1JnR5cGU9Vk9EJnVpZD03cmpLZ0R8ZTgzZTk0MzgtZGJhNS00YThlLTkyMDEtYjg2NTU0ZTQzY2U1JmNpZD1kY2Uuc2t5bnomcHQ9bnVsbCZkYXA9MA~hmac=98a5270fe108a8555fc46b19e0f5f04f4ae4a7141bfda374bfc979d352717b88/dash/live/2093790/219028-341187/manifest-d.mpd | ClearKey=f9d42f40ac894c85a66542dccad4086f:79d1d21a37194862bb992638ca4f3981",
@@ -565,7 +587,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 29,
+    "order": 30,
     "channels": [
       "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l866ziqbm3/out/v1/cf010bf655644cd3a7dd99607027f861/cenc.mpd | ClearKey=dd6b7c95942660017a3526f38b51bc37:f7078d656d33eeecd320352259966ebc",
       "Server 2 | https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd | User-Agent=Mozilla/5.0&ClearKey=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
@@ -593,7 +615,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 30,
+    "order": 31,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tjkyrwyeic/out/v1/ee583f57283a4ffd86e2f315135908ce/cenc.mpd | ClearKey=70328959c4ac088a63bfe5778d130055:5aca5003d7a0a56e1cdcf140d8c9ff6c",
       "STARZPLAY FHD | https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd | ClearKey=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9",
@@ -617,7 +639,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 31,
+    "order": 32,
     "channels": [
       "TNT SPORTS 1 | https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd | User-Agent=Mozilla/5.0&ClearKey=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
     ]
@@ -636,7 +658,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 32,
+    "order": 33,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hpu1bfldr6/out/v1/ed48baee3ef44a018168d27b4a6412b8/cenc.mpd | ClearKey=73525c8ac3d5143ba0da9543b2c89310:af0812e2678ff842a5c68b452a227c78",
       "STARZPLAY FHD | https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd | ClearKey=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9",
@@ -660,7 +682,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 33,
+    "order": 34,
     "channels": [
       "FANCODE FHD | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&ClearKey=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
     ]
@@ -679,7 +701,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 34,
+    "order": 35,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hpu1bfldr6/out/v1/ed48baee3ef44a018168d27b4a6412b8/cenc.mpd | ClearKey=73525c8ac3d5143ba0da9543b2c89310:af0812e2678ff842a5c68b452a227c78",
       "STARZPLAY FHD | https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd | ClearKey=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9",
@@ -703,7 +725,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 35,
+    "order": 36,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hpu1bfldr6/out/v1/ed48baee3ef44a018168d27b4a6412b8/cenc.mpd | ClearKey=73525c8ac3d5143ba0da9543b2c89310:af0812e2678ff842a5c68b452a227c78",
       "STARZPLAY FHD | https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd | ClearKey=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9",
@@ -727,7 +749,7 @@
     "status": "finished",
     "hot": "no",
     "hide": "no",
-    "order": 36,
+    "order": 37,
     "channels": [
       "FANCODE FHD | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&ClearKey=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
       "FANCODE2 FHD | https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0&ClearKey=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
@@ -749,7 +771,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 37,
+    "order": 38,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hpu1bfldr6/out/v1/ed48baee3ef44a018168d27b4a6412b8/cenc.mpd | ClearKey=73525c8ac3d5143ba0da9543b2c89310:af0812e2678ff842a5c68b452a227c78",
       "STARZPLAY FHD | https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd | ClearKey=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9",
@@ -773,7 +795,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 38,
+    "order": 39,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ojholmdknq/out/v1/67249d64ee874420a913931d0114d163/cenc.mpd | ClearKey=7d7f1f94591670b59de6a0450bcd1366:824546cdf89b3c3da695de6ebeb6af28",
       "SKY SPORT NZ FHD | https://dice-live-oc.akamaized.net/hdntl=exp=1797151045~acl=%2fdash%2flive%2f2093790%2f219028-341187%2f*~id=6bb6c3e8-323d-4e74-b08b-8cf3e68e66f9~data=hdntl,aXA9MTgwLjE0OS4yMzEuNCZleHA9MTc5NzA2NDY3MiZzcmM9ZHZlLXBsYXllciZlaWQ9MTA2ODEzNyZvaWQ9MTE1JnR5cGU9Vk9EJnVpZD03cmpLZ0R8ZTgzZTk0MzgtZGJhNS00YThlLTkyMDEtYjg2NTU0ZTQzY2U1JmNpZD1kY2Uuc2t5bnomcHQ9bnVsbCZkYXA9MA~hmac=98a5270fe108a8555fc46b19e0f5f04f4ae4a7141bfda374bfc979d352717b88/dash/live/2093790/219028-341187/manifest-d.mpd | ClearKey=f9d42f40ac894c85a66542dccad4086f:79d1d21a37194862bb992638ca4f3981",
@@ -796,7 +818,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 39,
+    "order": 40,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0zhunlyffm/out/v1/39f3dcf3783f482cbcc95a2d395915a1/cenc.mpd | ClearKey=c8b0d490b13aa90e5f317e74fcdd6c74:e570f606b1839bf1e4a746d729114c74",
       "WILLOW ALT | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0zhunlyffm/out/v1/39f3dcf3783f482cbcc95a2d395915a1/cenc.mpd | ClearKey=c8b0d490b13aa90e5f317e74fcdd6c74:e570f606b1839bf1e4a746d729114c74"
@@ -816,7 +838,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 40,
+    "order": 41,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8rydhbhfya/out/v1/c441658d13684294b45ccaf534830e75/cenc.mpd | ClearKey=4e021b785b5ffa48561069c0e68b7892:22d074d52403c3671788c9bb6bb9f473",
       "WILLOW ALT | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/8rydhbhfya/out/v1/c441658d13684294b45ccaf534830e75/cenc.mpd | ClearKey=4e021b785b5ffa48561069c0e68b7892:22d074d52403c3671788c9bb6bb9f473",
@@ -825,27 +847,6 @@
       "TEN SPORTS HD | https://live.msnetworks.net/ten-sports/master.m3u8",
       "TAPMAD FHD | https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
       "SD SERVER | http://193.47.62.41/hls/OOOOAAAAAQ.m3u8 | Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-    ]
-  },
-  {
-    "id": "evt_799dee44",
-    "sport": "boxing",
-    "league": "WWE NXT",
-    "leagueLogo": "https://i.ibb.co/4R6j8XK0/WWE-Logo-svg.png",
-    "team1": "WWE NXT",
-    "team1Logo": "https://i.ibb.co/jPMHTs55/20260310-202452.png",
-    "team2": "WWE NXT",
-    "team2Logo": "https://i.ibb.co/jPMHTs55/20260310-202452.png",
-    "start": "2026-12-16T00:00:00Z",
-    "duration": 240,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 41,
-    "channels": [
-      "WWE NXT HD | https://admin2.formaturamaxi.com.br/wwe.m3u8",
-      "WWE NXT ALT | https://admin2.formaturamaxi.com.br/wwealt.m3u8",
-      "Server 3 | https://admin2.formaturamaxi.com.br/wwealt.m3u8"
     ]
   },
   {
