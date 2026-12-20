@@ -1,29 +1,5 @@
 [
   {
-    "id": "mp_sofascore_15884183",
-    "sport": "cricket",
-    "league": "Women's U19 Asia Cup",
-    "leagueLogo": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/04/U19_Women's_Asia_Cup.png/250px-U19_Women's_Asia_Cup.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
-    "team1": "IND-U19",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/187765/image",
-    "team2": "SL-U19",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/187756/image",
-    "start": "2026-12-20T08:30:00Z",
-    "duration": 315,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 0,
-    "channels": [
-      "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd | ClearKey=9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1",
-      "Server 2 | https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd | ClearKey=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9",
-      "Server 3 | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd | ClearKey=9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1",
-      "Server 4 | https://sonymtmnew-akamaized.pages.dev/hls/live/2094590/criclive1812/ENG/master.m3u8 | Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&x-playback-session-id=42abbb7f3f8e1ee0dd4719a4ec8ce08f-1797582863377",
-      "Server 5 | https://spchx.bondsplive.site/167590/logosp.webp?&e=.m3u8",
-      "Server 6 | http://103.209.196.22:84/feed1001/index.m3u8"
-    ]
-  },
-  {
     "id": "mp_sofascore_16518165",
     "sport": "cricket",
     "league": "Big Bash League",
@@ -37,7 +13,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 1,
+    "order": 0,
     "channels": [
       "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/edh8mvf6it/out/v1/2756383fb95e44ae83057050fa7a30ef/cenc.mpd | ClearKey=04d6eb6c9963894493d4ff6d8b00a063:2fdb5b59d9d6d8da10923494b12b7146",
       "Server 2 | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/edh8mvf6it/out/v1/2756383fb95e44ae83057050fa7a30ef/cenc.mpd | ClearKey=04d6eb6c9963894493d4ff6d8b00a063:2fdb5b59d9d6d8da10923494b12b7146",
@@ -60,7 +36,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 2,
+    "order": 1,
     "channels": [
       "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yji8r9sfp5/out/v1/05d6caac07ed4883ae33402c98207f66/cenc.mpd",
       "Server 2 | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&ClearKey=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
@@ -85,8 +61,15 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 3,
-    "channels": []
+    "order": 2,
+    "channels": [
+      "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/upcoidmnmj/out/v1/9c946613df9a4ed8b5d3eefe1321ffb3/cenc.mpd | ClearKey=7e8e77d0aacddcd39fcc320e3a45fe1a:6de8579521b15d545b7a01c43e2a9175",
+      "Server 2 | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&ClearKey=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
+      "Server 3 | https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0&ClearKey=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
+      "Server 4 | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/upcoidmnmj/out/v1/9c946613df9a4ed8b5d3eefe1321ffb3/cenc.mpd | ClearKey=7e8e77d0aacddcd39fcc320e3a45fe1a:6de8579521b15d545b7a01c43e2a9175",
+      "Server 5 | https://falconstream.zee5.com/cmaf/live/2109038/ILT20S5-M01-181226_HIN/master.m3u8?hdntl=exp=1797689307~acl=%2f*~id=0-1-6z51111267_DF060DB4-0033-4A5F-A1B0-A060E2AF87F3~data=hdntl,2109038,ILT20S5-M01-181226,HIN,5276fce618cf90502e2542f0a69f75dfd88b9782177da8c3bee0a20661d5524d~hmac=0e35a1c7201f6d6d9e65415e4a63d66b210809c9fa4cc9244bc67c460a0021a0",
+      "Server 6 | https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8"
+    ]
   },
   {
     "id": "evt_6a95546e",
@@ -101,7 +84,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 4,
+    "order": 3,
     "channels": [
       "SKY GOLF FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/out/v1/e7aec5bb76ba477b8c5a59213af465ad/cenc.mpd | ClearKey=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a",
       "SKY GOLF ALT | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/out/v1/369f8b2194004b5192c0c8e6a22822bf/cenc.mpd | ClearKey=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a",
@@ -122,7 +105,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 5,
+    "order": 4,
     "channels": []
   },
   {
@@ -139,7 +122,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 6,
+    "order": 5,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ojholmdknq/out/v1/67249d64ee874420a913931d0114d163/cenc.mpd | ClearKey=7d7f1f94591670b59de6a0450bcd1366:824546cdf89b3c3da695de6ebeb6af28",
       "SKY SPORT NZ FHD | https://dice-live-oc.akamaized.net/hdntl=exp=1797151045~acl=%2fdash%2flive%2f2093790%2f219028-341187%2f*~id=6bb6c3e8-323d-4e74-b08b-8cf3e68e66f9~data=hdntl,aXA9MTgwLjE0OS4yMzEuNCZleHA9MTc5NzA2NDY3MiZzcmM9ZHZlLXBsYXllciZlaWQ9MTA2ODEzNyZvaWQ9MTE1JnR5cGU9Vk9EJnVpZD03cmpLZ0R8ZTgzZTk0MzgtZGJhNS00YThlLTkyMDEtYjg2NTU0ZTQzY2U1JmNpZD1kY2Uuc2t5bnomcHQ9bnVsbCZkYXA9MA~hmac=98a5270fe108a8555fc46b19e0f5f04f4ae4a7141bfda374bfc979d352717b88/dash/live/2093790/219028-341187/manifest-d.mpd | ClearKey=f9d42f40ac894c85a66542dccad4086f:79d1d21a37194862bb992638ca4f3981",
@@ -162,7 +145,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 7,
+    "order": 6,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ojholmdknq/out/v1/67249d64ee874420a913931d0114d163/cenc.mpd | ClearKey=7d7f1f94591670b59de6a0450bcd1366:824546cdf89b3c3da695de6ebeb6af28",
       "SKY SPORT NZ FHD | https://dice-live-oc.akamaized.net/hdntl=exp=1797151045~acl=%2fdash%2flive%2f2093790%2f219028-341187%2f*~id=6bb6c3e8-323d-4e74-b08b-8cf3e68e66f9~data=hdntl,aXA9MTgwLjE0OS4yMzEuNCZleHA9MTc5NzA2NDY3MiZzcmM9ZHZlLXBsYXllciZlaWQ9MTA2ODEzNyZvaWQ9MTE1JnR5cGU9Vk9EJnVpZD03cmpLZ0R8ZTgzZTk0MzgtZGJhNS00YThlLTkyMDEtYjg2NTU0ZTQzY2U1JmNpZD1kY2Uuc2t5bnomcHQ9bnVsbCZkYXA9MA~hmac=98a5270fe108a8555fc46b19e0f5f04f4ae4a7141bfda374bfc979d352717b88/dash/live/2093790/219028-341187/manifest-d.mpd | ClearKey=f9d42f40ac894c85a66542dccad4086f:79d1d21a37194862bb992638ca4f3981",
@@ -185,7 +168,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 8,
+    "order": 7,
     "channels": []
   },
   {
@@ -202,7 +185,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 9,
+    "order": 8,
     "channels": []
   },
   {
@@ -219,7 +202,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 10,
+    "order": 9,
     "channels": []
   },
   {
@@ -236,7 +219,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 11,
+    "order": 10,
     "channels": []
   },
   {
@@ -253,7 +236,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 12,
+    "order": 11,
     "channels": []
   },
   {
@@ -270,7 +253,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 13,
+    "order": 12,
     "channels": []
   },
   {
@@ -287,7 +270,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 14,
+    "order": 13,
     "channels": []
   },
   {
@@ -304,7 +287,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 15,
+    "order": 14,
     "channels": []
   },
   {
@@ -321,7 +304,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 16,
+    "order": 15,
     "channels": []
   },
   {
@@ -338,7 +321,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 17,
+    "order": 16,
     "channels": []
   },
   {
@@ -355,7 +338,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 18,
+    "order": 17,
     "channels": []
   },
   {
@@ -372,7 +355,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 19,
+    "order": 18,
     "channels": []
   },
   {
@@ -389,7 +372,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 20,
+    "order": 19,
     "channels": []
   },
   {
@@ -406,7 +389,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 21,
+    "order": 20,
     "channels": []
   },
   {
@@ -423,7 +406,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 22,
+    "order": 21,
     "channels": []
   },
   {
@@ -440,7 +423,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 23,
+    "order": 22,
     "channels": []
   },
   {
@@ -457,7 +440,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 24,
+    "order": 23,
     "channels": []
   },
   {
@@ -474,7 +457,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 25,
+    "order": 24,
     "channels": []
   },
   {
@@ -491,8 +474,32 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 26,
+    "order": 25,
     "channels": []
+  },
+  {
+    "id": "mp_sofascore_15884183",
+    "sport": "cricket",
+    "league": "Women's U19 Asia Cup",
+    "leagueLogo": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/04/U19_Women's_Asia_Cup.png/250px-U19_Women's_Asia_Cup.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+    "team1": "IND-U19",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/187765/image",
+    "team2": "SL-U19",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/187756/image",
+    "start": "2026-12-20T08:30:00Z",
+    "duration": 315,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 26,
+    "channels": [
+      "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd | ClearKey=9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1",
+      "Server 2 | https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd | ClearKey=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9",
+      "Server 3 | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd | ClearKey=9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1",
+      "Server 4 | https://sonymtmnew-akamaized.pages.dev/hls/live/2094590/criclive1812/ENG/master.m3u8 | Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&x-playback-session-id=42abbb7f3f8e1ee0dd4719a4ec8ce08f-1797582863377",
+      "Server 5 | https://spchx.bondsplive.site/167590/logosp.webp?&e=.m3u8",
+      "Server 6 | http://103.209.196.22:84/feed1001/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16516437",
