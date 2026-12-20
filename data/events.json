@@ -1,28 +1,5 @@
 [
   {
-    "id": "mp_sofascore_16518165",
-    "sport": "cricket",
-    "league": "Big Bash League",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11162/image",
-    "team1": "Perth Scorchers",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/187735/image",
-    "team2": "Hobart Hurricanes",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/187759/image",
-    "start": "2026-12-20T08:15:00Z",
-    "duration": 480,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 0,
-    "channels": [
-      "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/edh8mvf6it/out/v1/2756383fb95e44ae83057050fa7a30ef/cenc.mpd | ClearKey=04d6eb6c9963894493d4ff6d8b00a063:2fdb5b59d9d6d8da10923494b12b7146",
-      "Server 2 | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/edh8mvf6it/out/v1/2756383fb95e44ae83057050fa7a30ef/cenc.mpd | ClearKey=04d6eb6c9963894493d4ff6d8b00a063:2fdb5b59d9d6d8da10923494b12b7146",
-      "Server 3 | https://live.msnetworks.net/ptv-sports/master.m3u8",
-      "Server 4 | https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8",
-      "Server 5 | https://live.msnetworks.net/ten-sports/master.m3u8"
-    ]
-  },
-  {
     "id": "mp_sofascore_15606739",
     "sport": "cricket",
     "league": "Basil D'Oliveira Trophy",
@@ -36,7 +13,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 1,
+    "order": 0,
     "channels": [
       "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yji8r9sfp5/out/v1/05d6caac07ed4883ae33402c98207f66/cenc.mpd",
       "Server 2 | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&ClearKey=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
@@ -45,6 +22,29 @@
       "Server 5 | https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8",
       "Server 6 | https://live.msnetworks.net/a-sports/master.m3u8",
       "Server 7 | http://193.47.62.44/hls/KKKKA.m3u8 | Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+    ]
+  },
+  {
+    "id": "mp_sofascore_16518165",
+    "sport": "cricket",
+    "league": "Big Bash League",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11162/image",
+    "team1": "Perth Scorchers",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/187735/image",
+    "team2": "Hobart Hurricanes",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/187759/image",
+    "start": "2026-12-20T08:15:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 1,
+    "channels": [
+      "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/edh8mvf6it/out/v1/2756383fb95e44ae83057050fa7a30ef/cenc.mpd | ClearKey=04d6eb6c9963894493d4ff6d8b00a063:2fdb5b59d9d6d8da10923494b12b7146",
+      "Server 2 | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/edh8mvf6it/out/v1/2756383fb95e44ae83057050fa7a30ef/cenc.mpd | ClearKey=04d6eb6c9963894493d4ff6d8b00a063:2fdb5b59d9d6d8da10923494b12b7146",
+      "Server 3 | https://live.msnetworks.net/ptv-sports/master.m3u8",
+      "Server 4 | https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8",
+      "Server 5 | https://live.msnetworks.net/ten-sports/master.m3u8"
     ]
   },
   {
