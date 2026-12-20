@@ -743,23 +743,6 @@
     "channels": []
   },
   {
-    "id": "mp_sofascore_15884189",
-    "sport": "cricket",
-    "league": "Sri Lanka in India, 3 T20I Series",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11191/image",
-    "team1": "India",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/187765/image",
-    "team2": "Sri Lanka",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/187756/image",
-    "start": "2026-12-27T13:30:00Z",
-    "duration": 480,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 36,
-    "channels": []
-  },
-  {
     "id": "mp_sofascore_16741123",
     "sport": "cricket",
     "league": "India Women in South Africa, 3 T20I Series",
@@ -773,7 +756,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 37,
+    "order": 36,
     "channels": []
   },
   {
@@ -790,7 +773,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 38,
+    "order": 37,
     "channels": []
   },
   {
@@ -807,7 +790,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 39,
+    "order": 38,
     "channels": []
   },
   {
@@ -824,7 +807,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 40,
+    "order": 39,
     "channels": []
   },
   {
@@ -841,7 +824,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 41,
+    "order": 40,
     "channels": []
   },
   {
@@ -858,7 +841,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 42,
+    "order": 41,
     "channels": []
   },
   {
@@ -875,7 +858,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 43,
+    "order": 42,
     "channels": []
   },
   {
@@ -892,7 +875,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 44,
+    "order": 43,
     "channels": []
   },
   {
@@ -909,7 +892,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 45,
+    "order": 44,
     "channels": []
   },
   {
@@ -926,7 +909,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 46,
+    "order": 45,
     "channels": []
   },
   {
@@ -943,7 +926,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 47,
+    "order": 46,
     "channels": []
   }
 ]
