@@ -423,7 +423,13 @@
     "hot": "no",
     "hide": "no",
     "order": 18,
-    "channels": []
+    "channels": [
+      "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/edh8mvf6it/out/v1/2756383fb95e44ae83057050fa7a30ef/cenc.mpd | ClearKey=04d6eb6c9963894493d4ff6d8b00a063:2fdb5b59d9d6d8da10923494b12b7146",
+      "Server 2 | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/edh8mvf6it/out/v1/2756383fb95e44ae83057050fa7a30ef/cenc.mpd | ClearKey=04d6eb6c9963894493d4ff6d8b00a063:2fdb5b59d9d6d8da10923494b12b7146",
+      "Server 3 | https://live.msnetworks.net/ptv-sports/master.m3u8",
+      "Server 4 | https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8",
+      "Server 5 | https://live.msnetworks.net/ten-sports/master.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16518166",
