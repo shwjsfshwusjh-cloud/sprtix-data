@@ -884,9 +884,11 @@
     "hide": "no",
     "order": 43,
     "channels": [
-      "USA TV FHD | https://vi-cache01.atnicdn.com/live/edsche/viya_usa_hd/dash/viya_usa_hd.mpd | ClearKey=66aa6165514229672eab79ab362334ef:7450daee7d7344e9fc7bcdb9b551298f",
-      "SMACK HD | https://chatgpt.hereisman.net/playlist/61171/load-playlist?&.m3u8 | Referer=https://gooz.aapmains.net",
-      "SD SERVER | http://193.47.62.44/hls/kyyyA.m3u8 | Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+      "WWE NXT HD | https://admin2.formaturamaxi.com.br/wwe.m3u8",
+      "WWE NXT ALT | https://admin2.formaturamaxi.com.br/wwealt.m3u8",
+      "Server 3 | https://admin2.formaturamaxi.com.br/wwealt.m3u8",
+      "Fight box | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Fight box | https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8"
     ]
   },
   {
