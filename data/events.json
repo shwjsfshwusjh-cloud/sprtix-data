@@ -1,44 +1,42 @@
 [
   {
-    "id": "mp_sofascore_17626345",
+    "id": "mp_sofascore_17791309",
     "sport": "cricket",
-    "league": "Pakistan Women in West Indies, 3 ODI Series",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/18793/image",
-    "team1": "West Indies Women",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/213120/image",
-    "team2": "Pakistan Women",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/187808/image",
-    "start": "2026-12-20T18:00:00Z",
+    "league": "National T20 Silver League, Group B",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/41201/image",
+    "team1": "Hyderabad Hawks Pakistan",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/1326865/image",
+    "team2": "Quetta Bears",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/187783/image",
+    "start": "2026-12-21T06:30:00Z",
     "duration": 480,
     "status": "auto",
     "hot": "no",
     "hide": "no",
     "order": 0,
-    "channels": [
-      "FANCODE FHD | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&ClearKey=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
-      "FANCODE2 FHD | https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0&ClearKey=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
-      "TNT SPORTS 3 | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd | User-Agent=Mozilla/5.0&ClearKey=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
-      "SD SERVER | http://162.251.160.53:8089/PAKvsWIWomen/index.m3u8"
-    ]
+    "channels": []
   },
   {
-    "id": "mp_sofascore_16273544",
-    "sport": "cricket",
-    "league": "Bangladesh Women in New Zealand, 3 ODI Series",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11221/image",
-    "team1": "New Zealand Women",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/213115/image",
-    "team2": "Bangladesh Women",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/187809/image",
-    "start": "2026-12-20T22:00:00Z",
-    "duration": 480,
+    "id": "evt_e164134a",
+    "sport": "boxing",
+    "league": "Friday Night SmackDown",
+    "leagueLogo": "https://www.wwe.com/f/styles/wwe_show_logo_l/public/all/2024/09/Smackdown_LOGO--c8e0b09904cb1356d309a8ea2acb0422.png",
+    "team1": "SmackDown",
+    "team1Logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
+    "team2": "SmackDown",
+    "team2Logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
+    "start": "2026-12-21T00:00:00Z",
+    "duration": 960,
     "status": "auto",
     "hot": "no",
     "hide": "no",
     "order": 1,
     "channels": [
-      "Server 1 | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd | User-Agent=Mozilla/5.0&ClearKey=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
-      "Server 2 | https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797848535~acl=/*~id=17310161590269430458209749867210~hmac=2a00282aa6929e369c6d4fe09acf1dcd3ed2cdad380e1ce5d9352b3eeeacb6b0"
+      "WWE NXT HD | https://admin2.formaturamaxi.com.br/wwe.m3u8",
+      "WWE NXT ALT | https://admin2.formaturamaxi.com.br/wwealt.m3u8",
+      "Server 3 | https://admin2.formaturamaxi.com.br/wwealt.m3u8",
+      "Fight box | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Fight box | https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8"
     ]
   },
   {
@@ -76,7 +74,9 @@
     "hot": "no",
     "hide": "no",
     "order": 3,
-    "channels": []
+    "channels": [
+      "Server 1 | https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16518167",
@@ -125,23 +125,6 @@
     ]
   },
   {
-    "id": "mp_sofascore_17791309",
-    "sport": "cricket",
-    "league": "National T20 Silver League, Group B",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/41201/image",
-    "team1": "Hyderabad Hawks Pakistan",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/1326865/image",
-    "team2": "Quetta Bears",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/187783/image",
-    "start": "2026-12-21T06:30:00Z",
-    "duration": 480,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 6,
-    "channels": []
-  },
-  {
     "id": "mp_sofascore_17791312",
     "sport": "cricket",
     "league": "National T20 Silver League, Group B",
@@ -155,7 +138,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 7,
+    "order": 6,
     "channels": []
   },
   {
@@ -172,7 +155,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 8,
+    "order": 7,
     "channels": []
   },
   {
@@ -189,7 +172,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 9,
+    "order": 8,
     "channels": []
   },
   {
@@ -206,7 +189,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 10,
+    "order": 9,
     "channels": []
   },
   {
@@ -223,7 +206,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 11,
+    "order": 10,
     "channels": []
   },
   {
@@ -240,7 +223,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 12,
+    "order": 11,
     "channels": []
   },
   {
@@ -257,7 +240,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 13,
+    "order": 12,
     "channels": []
   },
   {
@@ -274,7 +257,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 14,
+    "order": 13,
     "channels": []
   },
   {
@@ -291,7 +274,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 15,
+    "order": 14,
     "channels": []
   },
   {
@@ -308,7 +291,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 16,
+    "order": 15,
     "channels": []
   },
   {
@@ -325,7 +308,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 17,
+    "order": 16,
     "channels": []
   },
   {
@@ -342,7 +325,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 18,
+    "order": 17,
     "channels": []
   },
   {
@@ -359,7 +342,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 19,
+    "order": 18,
     "channels": []
   },
   {
@@ -376,7 +359,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 20,
+    "order": 19,
     "channels": []
   },
   {
@@ -393,7 +376,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 21,
+    "order": 20,
     "channels": []
   },
   {
@@ -410,7 +393,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 22,
+    "order": 21,
     "channels": []
   },
   {
@@ -427,30 +410,49 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 23,
+    "order": 22,
     "channels": []
   },
   {
-    "id": "evt_e164134a",
-    "sport": "boxing",
-    "league": "Friday Night SmackDown",
-    "leagueLogo": "https://www.wwe.com/f/styles/wwe_show_logo_l/public/all/2024/09/Smackdown_LOGO--c8e0b09904cb1356d309a8ea2acb0422.png",
-    "team1": "SmackDown",
-    "team1Logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
-    "team2": "SmackDown",
-    "team2Logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzZP7kZVz8XPUsapkhsNd-oO8yjHbAA2NXMRuEDPXZteAJRwIeIAUQo5U_6QA4mhPqXAeR5YPVY-Yu5hBVZcOIfWUUFvewgaC2bFmrSLu10iQgvBiLpB0vxEWz320Par_JDjKzTdCYYTcsA4dLb-TjD1fsXvMwGsb6XahN-Pq2ZsexcSsBITIxzXFRYEM/s1600/1000009833.jpg",
-    "start": "2026-12-21T00:00:00Z",
-    "duration": 960,
+    "id": "mp_sofascore_17626345",
+    "sport": "cricket",
+    "league": "Pakistan Women in West Indies, 3 ODI Series",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/18793/image",
+    "team1": "West Indies Women",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/213120/image",
+    "team2": "Pakistan Women",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/187808/image",
+    "start": "2026-12-20T18:00:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 23,
+    "channels": [
+      "FANCODE FHD | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&ClearKey=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
+      "FANCODE2 FHD | https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0&ClearKey=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
+      "TNT SPORTS 3 | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd | User-Agent=Mozilla/5.0&ClearKey=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
+      "SD SERVER | http://162.251.160.53:8089/PAKvsWIWomen/index.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_16273544",
+    "sport": "cricket",
+    "league": "Bangladesh Women in New Zealand, 3 ODI Series",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11221/image",
+    "team1": "New Zealand Women",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/213115/image",
+    "team2": "Bangladesh Women",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/187809/image",
+    "start": "2026-12-20T22:00:00Z",
+    "duration": 480,
     "status": "auto",
     "hot": "no",
     "hide": "no",
     "order": 24,
     "channels": [
-      "WWE NXT HD | https://admin2.formaturamaxi.com.br/wwe.m3u8",
-      "WWE NXT ALT | https://admin2.formaturamaxi.com.br/wwealt.m3u8",
-      "Server 3 | https://admin2.formaturamaxi.com.br/wwealt.m3u8",
-      "Fight box | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
-      "Fight box | https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8"
+      "Server 1 | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd | User-Agent=Mozilla/5.0&ClearKey=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
+      "Server 2 | https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797848535~acl=/*~id=17310161590269430458209749867210~hmac=2a00282aa6929e369c6d4fe09acf1dcd3ed2cdad380e1ce5d9352b3eeeacb6b0"
     ]
   },
   {
