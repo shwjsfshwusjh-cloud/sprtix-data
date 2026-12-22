@@ -357,7 +357,14 @@
     "hot": "no",
     "hide": "no",
     "order": 19,
-    "channels": []
+    "channels": [
+      "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/iy9x7xrriz/out/v1/cba0daec4b7c42cd89ff6ecf35d13b66/cenc.mpd | ClearKey=83bc473661ccfec1a3c26c75a4a47a8e:b798fff6cc4c4bd53a2c815e2bb7edc8",
+      "Server 2 | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/iy9x7xrriz/out/v1/cba0daec4b7c42cd89ff6ecf35d13b66/cenc.mpd | ClearKey=83bc473661ccfec1a3c26c75a4a47a8e:b798fff6cc4c4bd53a2c815e2bb7edc8",
+      "Server 3 | https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd | Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&DrmScheme=clearkey%26drmlicense%3Db7cdde012ce04e90a08b90622e020000%3A13603245acab444faef6cab5198de55f&Cookie=hdntl%3Dexp%3D1796888864%7Eacl%3D%2F*%7Eid%3D4d3b7de088eeaec2207bbd993c44dd9a%7Edata%3Dhdntl%7Ehmac%3De3e1580b087c153fee6a4707781d09c05b430a67bd9fecccf8ba1d625d0400f8",
+      "Server 4 | https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https | User-Agent=Mozilla",
+      "Server 5 | https://live.msnetworks.net/a-sports/master.m3u8",
+      "Server 6 | http://193.47.62.59/hls/AAAA.m3u8 | Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.101 Mobile Safari/537.36"
+    ]
   },
   {
     "id": "mp_sofascore_17791309",
