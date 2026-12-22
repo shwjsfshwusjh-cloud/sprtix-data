@@ -69,6 +69,34 @@
     ]
   },
   {
+    "id": "mp_sofascore_15884186",
+    "sport": "cricket",
+    "league": "Sri Lanka in India, 3 T20I Series",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11191/image",
+    "team1": "India",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/187765/image",
+    "team2": "Sri Lanka",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/187756/image",
+    "start": "2026-12-22T13:30:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 3,
+    "channels": [
+      "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ktdbjdjosq/out/v1/2faadbf50b4643fab9b4ce8ae3252cf1/cenc.mpd | ClearKey=e65c393edc6df1b4cd6056284c7cc540:85ce971277f03d3216f4c98ffe724cb5",
+      "Server 2 | https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&ClearKey=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
+      "Server 3 | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ktdbjdjosq/out/v1/2faadbf50b4643fab9b4ce8ae3252cf1/cenc.mpd | ClearKey=e65c393edc6df1b4cd6056284c7cc540:85ce971277f03d3216f4c98ffe724cb5",
+      "Server 4 | https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
+      "Server 5 | https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8",
+      "Server 6 | http://193.47.62.41/hls/WWWWWAA.m3u8 | Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.101 Mobile Safari/537.36",
+      "Server 7 | https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd? | Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&Cookie=e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a",
+      "Server 8 | https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd? | Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&ClearKey=b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774&Cookie=hdntl%3Dexp%3D1797997984%7Eacl%3D%2F*%7Eid%3D530c73733055ef48214fa17355bb07d3%7Edata%3Dhdntl%7Ehmac%3Db31aa71f54230ea8350183f04e055bbf87bc4def86e97fdb30bfe1d60129d33f",
+      "Server 9 | https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e7efe/index.mpd? | Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&ClearKey=01cc63d414394296bb3e6cfaffee0000:c1fba587fc8b4218ade5ace1e62e5aaf&Cookie=hdntl%3Dexp%3D1797432817%7Eacl%3D%2F*%7Ehdntl%3Dexp%3D1797997984%7Eacl%3D%2F*%7Eid%3D530c73733055ef48214fa17355bb07d3%7Edata%3Dhdntl%7Ehmac%3Db31aa71f54230ea8350183f04e055bbf87bc4def86e97fdb30bfe1d60129d33f",
+      "Server 10 | https://livetv.hotstar.com/mp1/gec-india-1540068322/6409ab04235d4a0886656913f360c0a7/index.mpd? | Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&ClearKey=eb2f9710abf44bb1bcf51400ccc00000:5f29f372823346e78934431f2a924065&Cookie=hdntl%3Dexp%3D1797997984%7Eacl%3D%2F*%7Eid%3D530c73733055ef48214fa17355bb07d3%7Edata%3Dhdntl%7Ehmac%3Db31aa71f54230ea8350183f04e055bbf87bc4def86e97fdb30bfe1d60129d33f"
+    ]
+  },
+  {
     "id": "evt_6a95546e",
     "sport": "golf",
     "league": "GOLF EVENTOS",
@@ -81,7 +109,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 3,
+    "order": 4,
     "channels": [
       "SKY GOLF FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/out/v1/e7aec5bb76ba477b8c5a59213af465ad/cenc.mpd | ClearKey=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a",
       "SKY GOLF ALT | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/out/v1/369f8b2194004b5192c0c8e6a22822bf/cenc.mpd | ClearKey=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a",
@@ -102,7 +130,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 4,
+    "order": 5,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ojholmdknq/out/v1/67249d64ee874420a913931d0114d163/cenc.mpd | ClearKey=7d7f1f94591670b59de6a0450bcd1366:824546cdf89b3c3da695de6ebeb6af28",
       "SKY SPORT NZ FHD | https://dice-live-oc.akamaized.net/hdntl=exp=1797151045~acl=%2fdash%2flive%2f2093790%2f219028-341187%2f*~id=6bb6c3e8-323d-4e74-b08b-8cf3e68e66f9~data=hdntl,aXA9MTgwLjE0OS4yMzEuNCZleHA9MTc5NzA2NDY3MiZzcmM9ZHZlLXBsYXllciZlaWQ9MTA2ODEzNyZvaWQ9MTE1JnR5cGU9Vk9EJnVpZD03cmpLZ0R8ZTgzZTk0MzgtZGJhNS00YThlLTkyMDEtYjg2NTU0ZTQzY2U1JmNpZD1kY2Uuc2t5bnomcHQ9bnVsbCZkYXA9MA~hmac=98a5270fe108a8555fc46b19e0f5f04f4ae4a7141bfda374bfc979d352717b88/dash/live/2093790/219028-341187/manifest-d.mpd | ClearKey=f9d42f40ac894c85a66542dccad4086f:79d1d21a37194862bb992638ca4f3981",
@@ -125,7 +153,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 5,
+    "order": 6,
     "channels": []
   },
   {
@@ -142,32 +170,8 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 6,
-    "channels": []
-  },
-  {
-    "id": "mp_sofascore_15884186",
-    "sport": "cricket",
-    "league": "Sri Lanka in India, 3 T20I Series",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11191/image",
-    "team1": "India",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/187765/image",
-    "team2": "Sri Lanka",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/187756/image",
-    "start": "2026-12-22T13:30:00Z",
-    "duration": 480,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
     "order": 7,
-    "channels": [
-      "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f4pm4mh8bt/out/v1/1816160ed1f84e608959b848490b5e2e/cenc.mpd | ClearKey=ea624855d71fa25142c38707f3c84f6a:3949dce507866d6f6a90884828b3092f",
-      "Server 2 | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd | User-Agent=Mozilla/5.0&ClearKey=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
-      "Server 3 | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/f4pm4mh8bt/out/v1/1816160ed1f84e608959b848490b5e2e/cenc.mpd | ClearKey=ea624855d71fa25142c38707f3c84f6a:3949dce507866d6f6a90884828b3092f",
-      "Server 4 | https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
-      "Server 5 | https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8",
-      "Server 6 | http://193.47.62.41/hls/OOOOAAAAAQA.m3u8 | Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.101 Mobile Safari/537.36"
-    ]
+    "channels": []
   },
   {
     "id": "mp_sofascore_15884187",
