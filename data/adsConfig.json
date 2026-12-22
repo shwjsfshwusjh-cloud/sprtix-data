@@ -3,7 +3,7 @@
   "admavenEnabled": "yes",
   "bannerEnabled": "yes",
   "interstitialEnabled": "yes",
-  "rewardedEnabled": "no",
+  "rewardedEnabled": "yes",
   "testMode": "no",
   "admavenKey": "1742056",
   "admavenBannerUrl": "https://dheseeheeyes.com?luQZ0=1742057",
