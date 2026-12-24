@@ -1,25 +1,5 @@
 [
   {
-    "id": "evt_6a95546e",
-    "sport": "golf",
-    "league": "GOLF EVENTOS",
-    "leagueLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
-    "team1": "GOLF EVENTOS",
-    "team1Logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
-    "team2": "GOLF EVENTOS",
-    "team2Logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
-    "start": "",
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 0,
-    "channels": [
-      "SKY GOLF FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/out/v1/e7aec5bb76ba477b8c5a59213af465ad/cenc.mpd | ClearKey=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a",
-      "SKY GOLF ALT | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/out/v1/369f8b2194004b5192c0c8e6a22822bf/cenc.mpd | ClearKey=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a",
-      "SD SERVER | http://193.47.62.59/hls/UUUU.m3u8 | Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-    ]
-  },
-  {
     "id": "mp_sofascore_17792597",
     "sport": "cricket",
     "league": "National T20 Silver League, Group B",
@@ -33,9 +13,29 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 1,
+    "order": 0,
     "channels": [
       "Server 1 | https://live.msnetworks.net/ptv-sports/master.m3u8"
+    ]
+  },
+  {
+    "id": "evt_6a95546e",
+    "sport": "golf",
+    "league": "GOLF EVENTOS",
+    "leagueLogo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
+    "team1": "GOLF EVENTOS",
+    "team1Logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
+    "team2": "GOLF EVENTOS",
+    "team2Logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
+    "start": "",
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 1,
+    "channels": [
+      "SKY GOLF FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/out/v1/e7aec5bb76ba477b8c5a59213af465ad/cenc.mpd | ClearKey=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a",
+      "SKY GOLF ALT | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/out/v1/369f8b2194004b5192c0c8e6a22822bf/cenc.mpd | ClearKey=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a",
+      "SD SERVER | http://193.47.62.59/hls/UUUU.m3u8 | Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
     ]
   },
   {
@@ -115,7 +115,9 @@
     "hot": "no",
     "hide": "no",
     "order": 5,
-    "channels": []
+    "channels": [
+      "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6lcvmivwxa/out/v1/72c6addbfbb74125868189046d1d6a33/cenc.mpd | ClearKey=2457b5c94bab1e3d7e0868faa63a26ea:f1807a849c8d12f8ca8cf33a633a62d0"
+    ]
   },
   {
     "id": "mp_sofascore_16518171",
