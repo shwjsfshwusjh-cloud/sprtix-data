@@ -570,6 +570,278 @@
     "channels": []
   },
   {
+    "id": "mp_sofascore_16600897",
+    "sport": "cricket",
+    "league": "Vijay Hazare Trophy, Elite A",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11448/image",
+    "team1": "Baroda",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/298685/image",
+    "team2": "Andhra",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/298691/image",
+    "start": "2026-12-29T03:30:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 32,
+    "channels": []
+  },
+  {
+    "id": "mp_sofascore_16600898",
+    "sport": "cricket",
+    "league": "Vijay Hazare Trophy, Elite A",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11448/image",
+    "team1": "Railways",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/298684/image",
+    "team2": "Bihar",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/298731/image",
+    "start": "2026-12-29T03:30:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 33,
+    "channels": []
+  },
+  {
+    "id": "mp_sofascore_16600899",
+    "sport": "cricket",
+    "league": "Vijay Hazare Trophy, Elite A",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11448/image",
+    "team1": "Tamil Nadu",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/298707/image",
+    "team2": "Vidarbha",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/298682/image",
+    "start": "2026-12-29T03:30:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 34,
+    "channels": []
+  },
+  {
+    "id": "mp_sofascore_16600896",
+    "sport": "cricket",
+    "league": "Vijay Hazare Trophy, Elite A",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11448/image",
+    "team1": "Uttarakhand",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/298730/image",
+    "team2": "Madhya Pradesh",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/298692/image",
+    "start": "2026-12-29T03:30:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 35,
+    "channels": []
+  },
+  {
+    "id": "mp_sofascore_16600900",
+    "sport": "cricket",
+    "league": "Vijay Hazare Trophy, Elite B",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11448/image",
+    "team1": "Gujarat",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/298700/image",
+    "team2": "Services",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/298703/image",
+    "start": "2026-12-29T03:30:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 36,
+    "channels": []
+  },
+  {
+    "id": "mp_sofascore_16600901",
+    "sport": "cricket",
+    "league": "Vijay Hazare Trophy, Elite B",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11448/image",
+    "team1": "Haryana",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/298701/image",
+    "team2": "Mumbai",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/298688/image",
+    "start": "2026-12-29T03:30:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 37,
+    "channels": []
+  },
+  {
+    "id": "mp_sofascore_16600902",
+    "sport": "cricket",
+    "league": "Vijay Hazare Trophy, Elite B",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11448/image",
+    "team1": "Jammu and Kashmir",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/298706/image",
+    "team2": "Jharkhand",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/298702/image",
+    "start": "2026-12-29T03:30:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 38,
+    "channels": []
+  },
+  {
+    "id": "mp_sofascore_16600903",
+    "sport": "cricket",
+    "league": "Vijay Hazare Trophy, Elite B",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11448/image",
+    "team1": "Saurashtra",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/298695/image",
+    "team2": "Hyderabad",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/298693/image",
+    "start": "2026-12-29T03:30:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 39,
+    "channels": []
+  },
+  {
+    "id": "mp_sofascore_16600895",
+    "sport": "cricket",
+    "league": "Vijay Hazare Trophy, Elite C",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11448/image",
+    "team1": "Chandigarh",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/413463/image",
+    "team2": "Chhattisgarh",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/298696/image",
+    "start": "2026-12-29T03:30:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 40,
+    "channels": []
+  },
+  {
+    "id": "mp_sofascore_16600904",
+    "sport": "cricket",
+    "league": "Vijay Hazare Trophy, Elite C",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11448/image",
+    "team1": "Himachal Pradesh",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/298681/image",
+    "team2": "Goa",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/298687/image",
+    "start": "2026-12-29T03:30:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 41,
+    "channels": []
+  },
+  {
+    "id": "mp_sofascore_16600905",
+    "sport": "cricket",
+    "league": "Vijay Hazare Trophy, Elite C",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11448/image",
+    "team1": "Maharashtra",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/298683/image",
+    "team2": "Delhi",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/298697/image",
+    "start": "2026-12-29T03:30:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 42,
+    "channels": []
+  },
+  {
+    "id": "mp_sofascore_16600906",
+    "sport": "cricket",
+    "league": "Vijay Hazare Trophy, Elite C",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11448/image",
+    "team1": "Punjab",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/298689/image",
+    "team2": "Rajasthan",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/298708/image",
+    "start": "2026-12-29T03:30:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 43,
+    "channels": []
+  },
+  {
+    "id": "mp_sofascore_16600908",
+    "sport": "cricket",
+    "league": "Vijay Hazare Trophy, Elite D",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11448/image",
+    "team1": "Assam",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/298699/image",
+    "team2": "Bengal",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/298705/image",
+    "start": "2026-12-29T03:15:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 44,
+    "channels": []
+  },
+  {
+    "id": "mp_sofascore_16600909",
+    "sport": "cricket",
+    "league": "Vijay Hazare Trophy, Elite D",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11448/image",
+    "team1": "Karnataka",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/298686/image",
+    "team2": "Odisha",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/298698/image",
+    "start": "2026-12-29T03:15:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 45,
+    "channels": []
+  },
+  {
+    "id": "mp_sofascore_16600910",
+    "sport": "cricket",
+    "league": "Vijay Hazare Trophy, Elite D",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11448/image",
+    "team1": "Puducherry",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/298732/image",
+    "team2": "Kerala",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/298690/image",
+    "start": "2026-12-29T03:15:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 46,
+    "channels": []
+  },
+  {
+    "id": "mp_sofascore_16600907",
+    "sport": "cricket",
+    "league": "Vijay Hazare Trophy, Elite D",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11448/image",
+    "team1": "Tripura",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/298704/image",
+    "team2": "Uttar Pradesh",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/298694/image",
+    "start": "2026-12-29T03:15:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 47,
+    "channels": []
+  },
+  {
     "id": "mp_sofascore_16600259",
     "sport": "cricket",
     "league": "Vijay Hazare Trophy, Elite A",
@@ -583,7 +855,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 32,
+    "order": 48,
     "channels": []
   },
   {
@@ -600,7 +872,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 33,
+    "order": 49,
     "channels": []
   },
   {
@@ -617,7 +889,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 34,
+    "order": 50,
     "channels": []
   },
   {
@@ -634,7 +906,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 35,
+    "order": 51,
     "channels": []
   },
   {
@@ -651,7 +923,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 36,
+    "order": 52,
     "channels": []
   },
   {
@@ -668,7 +940,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 37,
+    "order": 53,
     "channels": [
       "Server 1 | https://live.msnetworks.net/ptv-sports/master.m3u8"
     ]
@@ -687,7 +959,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 38,
+    "order": 54,
     "channels": [
       "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rfdnkkirbc/out/v1/eec7c7ea0b5a40ae8c15562a1579b5f3/cenc.mpd | ClearKey=ce9ed6327283800ba15d04f215906084:b9e0ce8befa3c427df393476f18047e1",
       "Server 2 | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rfdnkkirbc/out/v1/eec7c7ea0b5a40ae8c15562a1579b5f3/cenc.mpd | ClearKey=ce9ed6327283800ba15d04f215906084:b9e0ce8befa3c427df393476f18047e1",
@@ -713,7 +985,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 39,
+    "order": 55,
     "channels": [
       "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/iy9x7xrriz/out/v1/cba0daec4b7c42cd89ff6ecf35d13b66/cenc.mpd | ClearKey=83bc473661ccfec1a3c26c75a4a47a8e:b798fff6cc4c4bd53a2c815e2bb7edc8",
       "Server 2 | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/iy9x7xrriz/out/v1/cba0daec4b7c42cd89ff6ecf35d13b66/cenc.mpd | ClearKey=83bc473661ccfec1a3c26c75a4a47a8e:b798fff6cc4c4bd53a2c815e2bb7edc8",
@@ -737,7 +1009,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 40,
+    "order": 56,
     "channels": [
       "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ktdbjdjosq/out/v1/2faadbf50b4643fab9b4ce8ae3252cf1/cenc.mpd | ClearKey=e65c393edc6df1b4cd6056284c7cc540:85ce971277f03d3216f4c98ffe724cb5",
       "Server 2 | https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&ClearKey=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
@@ -765,7 +1037,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 41,
+    "order": 57,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ojholmdknq/out/v1/67249d64ee874420a913931d0114d163/cenc.mpd | ClearKey=7d7f1f94591670b59de6a0450bcd1366:824546cdf89b3c3da695de6ebeb6af28",
       "SKY SPORT NZ FHD | https://dice-live-oc.akamaized.net/hdntl=exp=1797151045~acl=%2fdash%2flive%2f2093790%2f219028-341187%2f*~id=6bb6c3e8-323d-4e74-b08b-8cf3e68e66f9~data=hdntl,aXA9MTgwLjE0OS4yMzEuNCZleHA9MTc5NzA2NDY3MiZzcmM9ZHZlLXBsYXllciZlaWQ9MTA2ODEzNyZvaWQ9MTE1JnR5cGU9Vk9EJnVpZD03cmpLZ0R8ZTgzZTk0MzgtZGJhNS00YThlLTkyMDEtYjg2NTU0ZTQzY2U1JmNpZD1kY2Uuc2t5bnomcHQ9bnVsbCZkYXA9MA~hmac=98a5270fe108a8555fc46b19e0f5f04f4ae4a7141bfda374bfc979d352717b88/dash/live/2093790/219028-341187/manifest-d.mpd | ClearKey=f9d42f40ac894c85a66542dccad4086f:79d1d21a37194862bb992638ca4f3981",
@@ -788,7 +1060,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 42,
+    "order": 58,
     "channels": []
   },
   {
@@ -805,7 +1077,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 43,
+    "order": 59,
     "channels": [
       "Server 1 | https://live.msnetworks.net/ptv-sports/master.m3u8"
     ]
@@ -824,7 +1096,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 44,
+    "order": 60,
     "channels": [
       "WWE NXT HD | https://admin2.formaturamaxi.com.br/wwe.m3u8",
       "WWE NXT ALT | https://admin2.formaturamaxi.com.br/wwealt.m3u8",
@@ -847,7 +1119,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 45,
+    "order": 61,
     "channels": [
       "Server 1 | https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8"
     ]
@@ -866,7 +1138,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 46,
+    "order": 62,
     "channels": [
       "FANCODE FHD | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&ClearKey=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
       "FANCODE2 FHD | https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0&ClearKey=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
@@ -888,7 +1160,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 47,
+    "order": 63,
     "channels": [
       "Server 1 | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd | User-Agent=Mozilla/5.0&ClearKey=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
       "Server 2 | https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797848535~acl=/*~id=17310161590269430458209749867210~hmac=2a00282aa6929e369c6d4fe09acf1dcd3ed2cdad380e1ce5d9352b3eeeacb6b0"
@@ -908,7 +1180,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 48,
+    "order": 64,
     "channels": [
       "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yji8r9sfp5/out/v1/05d6caac07ed4883ae33402c98207f66/cenc.mpd",
       "Server 2 | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&ClearKey=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
@@ -933,7 +1205,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 49,
+    "order": 65,
     "channels": [
       "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/edh8mvf6it/out/v1/2756383fb95e44ae83057050fa7a30ef/cenc.mpd | ClearKey=04d6eb6c9963894493d4ff6d8b00a063:2fdb5b59d9d6d8da10923494b12b7146",
       "Server 2 | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/edh8mvf6it/out/v1/2756383fb95e44ae83057050fa7a30ef/cenc.mpd | ClearKey=04d6eb6c9963894493d4ff6d8b00a063:2fdb5b59d9d6d8da10923494b12b7146",
@@ -956,7 +1228,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 50,
+    "order": 66,
     "channels": [
       "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/upcoidmnmj/out/v1/9c946613df9a4ed8b5d3eefe1321ffb3/cenc.mpd | ClearKey=7e8e77d0aacddcd39fcc320e3a45fe1a:6de8579521b15d545b7a01c43e2a9175",
       "Server 2 | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&ClearKey=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
@@ -982,7 +1254,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 51,
+    "order": 67,
     "channels": [
       "WWE NXT HD | https://admin2.formaturamaxi.com.br/wwe.m3u8",
       "WWE NXT ALT | https://admin2.formaturamaxi.com.br/wwealt.m3u8",
@@ -1005,7 +1277,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 52,
+    "order": 68,
     "channels": [
       "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd | ClearKey=9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1",
       "Server 2 | https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd | ClearKey=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9",
@@ -1028,7 +1300,7 @@
     "status": "finished",
     "hot": "no",
     "hide": "no",
-    "order": 53,
+    "order": 69,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8rydhbhfya/out/v1/c441658d13684294b45ccaf534830e75/cenc.mpd | ClearKey=4e021b785b5ffa48561069c0e68b7892:22d074d52403c3671788c9bb6bb9f473",
       "WILLOW ALT | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/8rydhbhfya/out/v1/c441658d13684294b45ccaf534830e75/cenc.mpd | ClearKey=4e021b785b5ffa48561069c0e68b7892:22d074d52403c3671788c9bb6bb9f473",
@@ -1053,7 +1325,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 54,
+    "order": 70,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ojholmdknq/out/v1/67249d64ee874420a913931d0114d163/cenc.mpd | ClearKey=7d7f1f94591670b59de6a0450bcd1366:824546cdf89b3c3da695de6ebeb6af28",
       "SKY SPORT NZ FHD | https://dice-live-oc.akamaized.net/hdntl=exp=1797151045~acl=%2fdash%2flive%2f2093790%2f219028-341187%2f*~id=6bb6c3e8-323d-4e74-b08b-8cf3e68e66f9~data=hdntl,aXA9MTgwLjE0OS4yMzEuNCZleHA9MTc5NzA2NDY3MiZzcmM9ZHZlLXBsYXllciZlaWQ9MTA2ODEzNyZvaWQ9MTE1JnR5cGU9Vk9EJnVpZD03cmpLZ0R8ZTgzZTk0MzgtZGJhNS00YThlLTkyMDEtYjg2NTU0ZTQzY2U1JmNpZD1kY2Uuc2t5bnomcHQ9bnVsbCZkYXA9MA~hmac=98a5270fe108a8555fc46b19e0f5f04f4ae4a7141bfda374bfc979d352717b88/dash/live/2093790/219028-341187/manifest-d.mpd | ClearKey=f9d42f40ac894c85a66542dccad4086f:79d1d21a37194862bb992638ca4f3981",
@@ -1076,7 +1348,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 55,
+    "order": 71,
     "channels": [
       "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l866ziqbm3/out/v1/cf010bf655644cd3a7dd99607027f861/cenc.mpd | ClearKey=dd6b7c95942660017a3526f38b51bc37:f7078d656d33eeecd320352259966ebc",
       "Server 2 | https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd | User-Agent=Mozilla/5.0&ClearKey=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
@@ -1104,7 +1376,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 56,
+    "order": 72,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tjkyrwyeic/out/v1/ee583f57283a4ffd86e2f315135908ce/cenc.mpd | ClearKey=70328959c4ac088a63bfe5778d130055:5aca5003d7a0a56e1cdcf140d8c9ff6c",
       "STARZPLAY FHD | https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd | ClearKey=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9",
@@ -1128,7 +1400,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 57,
+    "order": 73,
     "channels": [
       "TNT SPORTS 1 | https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd | User-Agent=Mozilla/5.0&ClearKey=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
     ]
@@ -1147,7 +1419,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 58,
+    "order": 74,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hpu1bfldr6/out/v1/ed48baee3ef44a018168d27b4a6412b8/cenc.mpd | ClearKey=73525c8ac3d5143ba0da9543b2c89310:af0812e2678ff842a5c68b452a227c78",
       "STARZPLAY FHD | https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd | ClearKey=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9",
@@ -1171,7 +1443,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 59,
+    "order": 75,
     "channels": [
       "FANCODE FHD | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&ClearKey=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
     ]
@@ -1190,7 +1462,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 60,
+    "order": 76,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hpu1bfldr6/out/v1/ed48baee3ef44a018168d27b4a6412b8/cenc.mpd | ClearKey=73525c8ac3d5143ba0da9543b2c89310:af0812e2678ff842a5c68b452a227c78",
       "STARZPLAY FHD | https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd | ClearKey=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9",
@@ -1214,7 +1486,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 61,
+    "order": 77,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hpu1bfldr6/out/v1/ed48baee3ef44a018168d27b4a6412b8/cenc.mpd | ClearKey=73525c8ac3d5143ba0da9543b2c89310:af0812e2678ff842a5c68b452a227c78",
       "STARZPLAY FHD | https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd | ClearKey=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9",
@@ -1238,7 +1510,7 @@
     "status": "finished",
     "hot": "no",
     "hide": "no",
-    "order": 62,
+    "order": 78,
     "channels": [
       "FANCODE FHD | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&ClearKey=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
       "FANCODE2 FHD | https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0&ClearKey=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
@@ -1260,7 +1532,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 63,
+    "order": 79,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hpu1bfldr6/out/v1/ed48baee3ef44a018168d27b4a6412b8/cenc.mpd | ClearKey=73525c8ac3d5143ba0da9543b2c89310:af0812e2678ff842a5c68b452a227c78",
       "STARZPLAY FHD | https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd | ClearKey=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9",
@@ -1284,7 +1556,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 64,
+    "order": 80,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ojholmdknq/out/v1/67249d64ee874420a913931d0114d163/cenc.mpd | ClearKey=7d7f1f94591670b59de6a0450bcd1366:824546cdf89b3c3da695de6ebeb6af28",
       "SKY SPORT NZ FHD | https://dice-live-oc.akamaized.net/hdntl=exp=1797151045~acl=%2fdash%2flive%2f2093790%2f219028-341187%2f*~id=6bb6c3e8-323d-4e74-b08b-8cf3e68e66f9~data=hdntl,aXA9MTgwLjE0OS4yMzEuNCZleHA9MTc5NzA2NDY3MiZzcmM9ZHZlLXBsYXllciZlaWQ9MTA2ODEzNyZvaWQ9MTE1JnR5cGU9Vk9EJnVpZD03cmpLZ0R8ZTgzZTk0MzgtZGJhNS00YThlLTkyMDEtYjg2NTU0ZTQzY2U1JmNpZD1kY2Uuc2t5bnomcHQ9bnVsbCZkYXA9MA~hmac=98a5270fe108a8555fc46b19e0f5f04f4ae4a7141bfda374bfc979d352717b88/dash/live/2093790/219028-341187/manifest-d.mpd | ClearKey=f9d42f40ac894c85a66542dccad4086f:79d1d21a37194862bb992638ca4f3981",
@@ -1307,7 +1579,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 65,
+    "order": 81,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0zhunlyffm/out/v1/39f3dcf3783f482cbcc95a2d395915a1/cenc.mpd | ClearKey=c8b0d490b13aa90e5f317e74fcdd6c74:e570f606b1839bf1e4a746d729114c74",
       "WILLOW ALT | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0zhunlyffm/out/v1/39f3dcf3783f482cbcc95a2d395915a1/cenc.mpd | ClearKey=c8b0d490b13aa90e5f317e74fcdd6c74:e570f606b1839bf1e4a746d729114c74"
@@ -1327,7 +1599,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 66,
+    "order": 82,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8rydhbhfya/out/v1/c441658d13684294b45ccaf534830e75/cenc.mpd | ClearKey=4e021b785b5ffa48561069c0e68b7892:22d074d52403c3671788c9bb6bb9f473",
       "WILLOW ALT | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/8rydhbhfya/out/v1/c441658d13684294b45ccaf534830e75/cenc.mpd | ClearKey=4e021b785b5ffa48561069c0e68b7892:22d074d52403c3671788c9bb6bb9f473",
@@ -1352,7 +1624,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 67,
+    "order": 83,
     "channels": [
       "FANCODE FHD | https://in-mc-plive.fancode.com/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/1080p.m3u8?hdntl=Expires=1797654385~_GO=Generated~acl=/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/*~SessionID=b45df5d7-3fa7-411d-9946-7f85cd943df9_jiotv_c7d326fa-7c1e-44~Signature=AWsuTo2xkWfjke5aXC4XPHBkAQ_8YukaZ0MN9bvMkv8YXDK4xhY1rcLnvAQbniQYIjaqja59i8fb30eKcpvml0XHoCsO"
     ]
@@ -1371,7 +1643,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 68,
+    "order": 84,
     "channels": [
       "TSN SPORTS FHD | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&ClearKey=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
     ]
@@ -1390,7 +1662,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 69,
+    "order": 85,
     "channels": []
   },
   {
@@ -1406,7 +1678,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "yes",
-    "order": 70,
+    "order": 86,
     "channels": [
       "SKY GOLF FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/out/v1/e7aec5bb76ba477b8c5a59213af465ad/cenc.mpd | ClearKey=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a",
       "SKY GOLF ALT | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/out/v1/369f8b2194004b5192c0c8e6a22822bf/cenc.mpd | ClearKey=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a",
