@@ -1,102 +1,5 @@
 [
   {
-    "id": "mp_sofascore_17791312",
-    "sport": "cricket",
-    "league": "National T20 Silver League, Group B",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/41201/image",
-    "team1": "Hyderabad Hawks Pakistan",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/1326865/image",
-    "team2": "Rawalpindi Rams",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/1326864/image",
-    "start": "2026-12-22T06:30:00Z",
-    "duration": 480,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 0,
-    "channels": [
-      "Server 1 | https://live.msnetworks.net/ptv-sports/master.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_16518167",
-    "sport": "cricket",
-    "league": "Big Bash League",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11162/image",
-    "team1": "Sydney Sixers",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/187764/image",
-    "team2": "Melbourne Renegades",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/187761/image",
-    "start": "2026-12-22T08:15:00Z",
-    "duration": 480,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 1,
-    "channels": [
-      "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rfdnkkirbc/out/v1/eec7c7ea0b5a40ae8c15562a1579b5f3/cenc.mpd | ClearKey=ce9ed6327283800ba15d04f215906084:b9e0ce8befa3c427df393476f18047e1",
-      "Server 2 | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rfdnkkirbc/out/v1/eec7c7ea0b5a40ae8c15562a1579b5f3/cenc.mpd | ClearKey=ce9ed6327283800ba15d04f215906084:b9e0ce8befa3c427df393476f18047e1",
-      "Server 3 | https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https | User-Agent=Mozilla",
-      "Server 4 | https://live.msnetworks.net/ptv-sports/master.m3u8",
-      "Server 5 | https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8",
-      "Server 6 | https://live.msnetworks.net/ten-sports/master.m3u8",
-      "Server 7 | https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-      "Server 8 | http://193.47.62.41/hls/IIIIA.m3u8 | Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-    ]
-  },
-  {
-    "id": "mp_sofascore_15836325",
-    "sport": "cricket",
-    "league": "India Women in South Africa, 3 ODI Series",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/18793/image",
-    "team1": "South Africa Women",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/213118/image",
-    "team2": "India Women",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/213119/image",
-    "start": "2026-12-22T12:00:00Z",
-    "duration": 480,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 2,
-    "channels": [
-      "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/iy9x7xrriz/out/v1/cba0daec4b7c42cd89ff6ecf35d13b66/cenc.mpd | ClearKey=83bc473661ccfec1a3c26c75a4a47a8e:b798fff6cc4c4bd53a2c815e2bb7edc8",
-      "Server 2 | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/iy9x7xrriz/out/v1/cba0daec4b7c42cd89ff6ecf35d13b66/cenc.mpd | ClearKey=83bc473661ccfec1a3c26c75a4a47a8e:b798fff6cc4c4bd53a2c815e2bb7edc8",
-      "Server 3 | https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd | Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&DrmScheme=clearkey%26drmlicense%3Db7cdde012ce04e90a08b90622e020000%3A13603245acab444faef6cab5198de55f&Cookie=hdntl%3Dexp%3D1796888864%7Eacl%3D%2F*%7Eid%3D4d3b7de088eeaec2207bbd993c44dd9a%7Edata%3Dhdntl%7Ehmac%3De3e1580b087c153fee6a4707781d09c05b430a67bd9fecccf8ba1d625d0400f8",
-      "Server 4 | https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https | User-Agent=Mozilla",
-      "Server 5 | https://live.msnetworks.net/a-sports/master.m3u8",
-      "Server 6 | http://193.47.62.59/hls/AAAA.m3u8 | Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.101 Mobile Safari/537.36"
-    ]
-  },
-  {
-    "id": "mp_sofascore_15884186",
-    "sport": "cricket",
-    "league": "Sri Lanka in India, 3 T20I Series",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11191/image",
-    "team1": "India",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/187765/image",
-    "team2": "Sri Lanka",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/187756/image",
-    "start": "2026-12-22T13:30:00Z",
-    "duration": 480,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 3,
-    "channels": [
-      "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ktdbjdjosq/out/v1/2faadbf50b4643fab9b4ce8ae3252cf1/cenc.mpd | ClearKey=e65c393edc6df1b4cd6056284c7cc540:85ce971277f03d3216f4c98ffe724cb5",
-      "Server 2 | https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&ClearKey=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
-      "Server 3 | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ktdbjdjosq/out/v1/2faadbf50b4643fab9b4ce8ae3252cf1/cenc.mpd | ClearKey=e65c393edc6df1b4cd6056284c7cc540:85ce971277f03d3216f4c98ffe724cb5",
-      "Server 4 | https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
-      "Server 5 | https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8",
-      "Server 6 | http://193.47.62.41/hls/WWWWWAA.m3u8 | Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.101 Mobile Safari/537.36",
-      "Server 7 | https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd? | Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&Cookie=e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a",
-      "Server 8 | https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd? | Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&ClearKey=b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774&Cookie=hdntl%3Dexp%3D1797997984%7Eacl%3D%2F*%7Eid%3D530c73733055ef48214fa17355bb07d3%7Edata%3Dhdntl%7Ehmac%3Db31aa71f54230ea8350183f04e055bbf87bc4def86e97fdb30bfe1d60129d33f",
-      "Server 9 | https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e7efe/index.mpd? | Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&ClearKey=01cc63d414394296bb3e6cfaffee0000:c1fba587fc8b4218ade5ace1e62e5aaf&Cookie=hdntl%3Dexp%3D1797432817%7Eacl%3D%2F*%7Ehdntl%3Dexp%3D1797997984%7Eacl%3D%2F*%7Eid%3D530c73733055ef48214fa17355bb07d3%7Edata%3Dhdntl%7Ehmac%3Db31aa71f54230ea8350183f04e055bbf87bc4def86e97fdb30bfe1d60129d33f",
-      "Server 10 | https://livetv.hotstar.com/mp1/gec-india-1540068322/6409ab04235d4a0886656913f360c0a7/index.mpd? | Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&ClearKey=eb2f9710abf44bb1bcf51400ccc00000:5f29f372823346e78934431f2a924065&Cookie=hdntl%3Dexp%3D1797997984%7Eacl%3D%2F*%7Eid%3D530c73733055ef48214fa17355bb07d3%7Edata%3Dhdntl%7Ehmac%3Db31aa71f54230ea8350183f04e055bbf87bc4def86e97fdb30bfe1d60129d33f"
-    ]
-  },
-  {
     "id": "evt_6a95546e",
     "sport": "golf",
     "league": "GOLF EVENTOS",
@@ -109,52 +12,12 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 4,
+    "order": 0,
     "channels": [
       "SKY GOLF FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/out/v1/e7aec5bb76ba477b8c5a59213af465ad/cenc.mpd | ClearKey=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a",
       "SKY GOLF ALT | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/out/v1/369f8b2194004b5192c0c8e6a22822bf/cenc.mpd | ClearKey=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a",
       "SD SERVER | http://193.47.62.59/hls/UUUU.m3u8 | Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
     ]
-  },
-  {
-    "id": "mp_sofascore_16518168",
-    "sport": "cricket",
-    "league": "Big Bash League",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11162/image",
-    "team1": "Adelaide Strikers",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/187763/image",
-    "team2": "Sydney Thunder",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/187758/image",
-    "start": "2026-12-23T08:15:00Z",
-    "duration": 480,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 5,
-    "channels": [
-      "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ojholmdknq/out/v1/67249d64ee874420a913931d0114d163/cenc.mpd | ClearKey=7d7f1f94591670b59de6a0450bcd1366:824546cdf89b3c3da695de6ebeb6af28",
-      "SKY SPORT NZ FHD | https://dice-live-oc.akamaized.net/hdntl=exp=1797151045~acl=%2fdash%2flive%2f2093790%2f219028-341187%2f*~id=6bb6c3e8-323d-4e74-b08b-8cf3e68e66f9~data=hdntl,aXA9MTgwLjE0OS4yMzEuNCZleHA9MTc5NzA2NDY3MiZzcmM9ZHZlLXBsYXllciZlaWQ9MTA2ODEzNyZvaWQ9MTE1JnR5cGU9Vk9EJnVpZD03cmpLZ0R8ZTgzZTk0MzgtZGJhNS00YThlLTkyMDEtYjg2NTU0ZTQzY2U1JmNpZD1kY2Uuc2t5bnomcHQ9bnVsbCZkYXA9MA~hmac=98a5270fe108a8555fc46b19e0f5f04f4ae4a7141bfda374bfc979d352717b88/dash/live/2093790/219028-341187/manifest-d.mpd | ClearKey=f9d42f40ac894c85a66542dccad4086f:79d1d21a37194862bb992638ca4f3981",
-      "SKY CRICKET FHD | https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https | User-Agent=Mozilla",
-      "WILLOW ALT | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ojholmdknq/out/v1/67249d64ee874420a913931d0114d163/cenc.mpd | ClearKey=7d7f1f94591670b59de6a0450bcd1366:824546cdf89b3c3da695de6ebeb6af28",
-      "TAPMAD FHD | https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_17792592",
-    "sport": "cricket",
-    "league": "National T20 Silver League, Group B",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/41201/image",
-    "team1": "Dera Murad Jamali Region",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/499677/image",
-    "team2": "Hyderabad Hawks Pakistan",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/1326865/image",
-    "start": "2026-12-23T06:30:00Z",
-    "duration": 480,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 6,
-    "channels": []
   },
   {
     "id": "mp_sofascore_17792597",
@@ -170,8 +33,10 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 7,
-    "channels": []
+    "order": 1,
+    "channels": [
+      "Server 1 | https://live.msnetworks.net/ptv-sports/master.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_15884187",
@@ -187,7 +52,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 8,
+    "order": 2,
     "channels": [
       "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f4pm4mh8bt/out/v1/1816160ed1f84e608959b848490b5e2e/cenc.mpd | ClearKey=ea624855d71fa25142c38707f3c84f6a:3949dce507866d6f6a90884828b3092f",
       "Server 2 | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd | User-Agent=Mozilla/5.0&ClearKey=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
@@ -215,7 +80,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 9,
+    "order": 3,
     "channels": []
   },
   {
@@ -232,7 +97,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 10,
+    "order": 4,
     "channels": []
   },
   {
@@ -249,7 +114,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 11,
+    "order": 5,
     "channels": []
   },
   {
@@ -266,7 +131,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 12,
+    "order": 6,
     "channels": []
   },
   {
@@ -283,7 +148,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 13,
+    "order": 7,
     "channels": []
   },
   {
@@ -300,7 +165,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 14,
+    "order": 8,
     "channels": []
   },
   {
@@ -317,7 +182,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 15,
+    "order": 9,
     "channels": []
   },
   {
@@ -334,7 +199,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 16,
+    "order": 10,
     "channels": []
   },
   {
@@ -351,7 +216,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 17,
+    "order": 11,
     "channels": []
   },
   {
@@ -368,7 +233,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 18,
+    "order": 12,
     "channels": []
   },
   {
@@ -381,6 +246,143 @@
     "team2": "Hobart Hurricanes",
     "team2Logo": "https://api.sofascore.app/api/v1/team/187759/image",
     "start": "2027-01-01T08:15:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 13,
+    "channels": []
+  },
+  {
+    "id": "mp_sofascore_17791312",
+    "sport": "cricket",
+    "league": "National T20 Silver League, Group B",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/41201/image",
+    "team1": "Hyderabad Hawks Pakistan",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/1326865/image",
+    "team2": "Rawalpindi Rams",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/1326864/image",
+    "start": "2026-12-22T06:30:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 14,
+    "channels": [
+      "Server 1 | https://live.msnetworks.net/ptv-sports/master.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_16518167",
+    "sport": "cricket",
+    "league": "Big Bash League",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11162/image",
+    "team1": "Sydney Sixers",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/187764/image",
+    "team2": "Melbourne Renegades",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/187761/image",
+    "start": "2026-12-22T08:15:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 15,
+    "channels": [
+      "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rfdnkkirbc/out/v1/eec7c7ea0b5a40ae8c15562a1579b5f3/cenc.mpd | ClearKey=ce9ed6327283800ba15d04f215906084:b9e0ce8befa3c427df393476f18047e1",
+      "Server 2 | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rfdnkkirbc/out/v1/eec7c7ea0b5a40ae8c15562a1579b5f3/cenc.mpd | ClearKey=ce9ed6327283800ba15d04f215906084:b9e0ce8befa3c427df393476f18047e1",
+      "Server 3 | https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https | User-Agent=Mozilla",
+      "Server 4 | https://live.msnetworks.net/ptv-sports/master.m3u8",
+      "Server 5 | https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8",
+      "Server 6 | https://live.msnetworks.net/ten-sports/master.m3u8",
+      "Server 7 | https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+      "Server 8 | http://193.47.62.41/hls/IIIIA.m3u8 | Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+    ]
+  },
+  {
+    "id": "mp_sofascore_15836325",
+    "sport": "cricket",
+    "league": "India Women in South Africa, 3 ODI Series",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/18793/image",
+    "team1": "South Africa Women",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/213118/image",
+    "team2": "India Women",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/213119/image",
+    "start": "2026-12-22T12:00:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 16,
+    "channels": [
+      "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/iy9x7xrriz/out/v1/cba0daec4b7c42cd89ff6ecf35d13b66/cenc.mpd | ClearKey=83bc473661ccfec1a3c26c75a4a47a8e:b798fff6cc4c4bd53a2c815e2bb7edc8",
+      "Server 2 | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/iy9x7xrriz/out/v1/cba0daec4b7c42cd89ff6ecf35d13b66/cenc.mpd | ClearKey=83bc473661ccfec1a3c26c75a4a47a8e:b798fff6cc4c4bd53a2c815e2bb7edc8",
+      "Server 3 | https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd | Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&DrmScheme=clearkey%26drmlicense%3Db7cdde012ce04e90a08b90622e020000%3A13603245acab444faef6cab5198de55f&Cookie=hdntl%3Dexp%3D1796888864%7Eacl%3D%2F*%7Eid%3D4d3b7de088eeaec2207bbd993c44dd9a%7Edata%3Dhdntl%7Ehmac%3De3e1580b087c153fee6a4707781d09c05b430a67bd9fecccf8ba1d625d0400f8",
+      "Server 4 | https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https | User-Agent=Mozilla",
+      "Server 5 | https://live.msnetworks.net/a-sports/master.m3u8",
+      "Server 6 | http://193.47.62.59/hls/AAAA.m3u8 | Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.101 Mobile Safari/537.36"
+    ]
+  },
+  {
+    "id": "mp_sofascore_15884186",
+    "sport": "cricket",
+    "league": "Sri Lanka in India, 3 T20I Series",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11191/image",
+    "team1": "India",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/187765/image",
+    "team2": "Sri Lanka",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/187756/image",
+    "start": "2026-12-22T13:30:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 17,
+    "channels": [
+      "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ktdbjdjosq/out/v1/2faadbf50b4643fab9b4ce8ae3252cf1/cenc.mpd | ClearKey=e65c393edc6df1b4cd6056284c7cc540:85ce971277f03d3216f4c98ffe724cb5",
+      "Server 2 | https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&ClearKey=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
+      "Server 3 | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ktdbjdjosq/out/v1/2faadbf50b4643fab9b4ce8ae3252cf1/cenc.mpd | ClearKey=e65c393edc6df1b4cd6056284c7cc540:85ce971277f03d3216f4c98ffe724cb5",
+      "Server 4 | https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
+      "Server 5 | https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8",
+      "Server 6 | http://193.47.62.41/hls/WWWWWAA.m3u8 | Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.101 Mobile Safari/537.36",
+      "Server 7 | https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd? | Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&Cookie=e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a",
+      "Server 8 | https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd? | Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&ClearKey=b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774&Cookie=hdntl%3Dexp%3D1797997984%7Eacl%3D%2F*%7Eid%3D530c73733055ef48214fa17355bb07d3%7Edata%3Dhdntl%7Ehmac%3Db31aa71f54230ea8350183f04e055bbf87bc4def86e97fdb30bfe1d60129d33f",
+      "Server 9 | https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e7efe/index.mpd? | Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&ClearKey=01cc63d414394296bb3e6cfaffee0000:c1fba587fc8b4218ade5ace1e62e5aaf&Cookie=hdntl%3Dexp%3D1797432817%7Eacl%3D%2F*%7Ehdntl%3Dexp%3D1797997984%7Eacl%3D%2F*%7Eid%3D530c73733055ef48214fa17355bb07d3%7Edata%3Dhdntl%7Ehmac%3Db31aa71f54230ea8350183f04e055bbf87bc4def86e97fdb30bfe1d60129d33f",
+      "Server 10 | https://livetv.hotstar.com/mp1/gec-india-1540068322/6409ab04235d4a0886656913f360c0a7/index.mpd? | Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&ClearKey=eb2f9710abf44bb1bcf51400ccc00000:5f29f372823346e78934431f2a924065&Cookie=hdntl%3Dexp%3D1797997984%7Eacl%3D%2F*%7Eid%3D530c73733055ef48214fa17355bb07d3%7Edata%3Dhdntl%7Ehmac%3Db31aa71f54230ea8350183f04e055bbf87bc4def86e97fdb30bfe1d60129d33f"
+    ]
+  },
+  {
+    "id": "mp_sofascore_16518168",
+    "sport": "cricket",
+    "league": "Big Bash League",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11162/image",
+    "team1": "Adelaide Strikers",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/187763/image",
+    "team2": "Sydney Thunder",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/187758/image",
+    "start": "2026-12-23T08:15:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 18,
+    "channels": [
+      "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ojholmdknq/out/v1/67249d64ee874420a913931d0114d163/cenc.mpd | ClearKey=7d7f1f94591670b59de6a0450bcd1366:824546cdf89b3c3da695de6ebeb6af28",
+      "SKY SPORT NZ FHD | https://dice-live-oc.akamaized.net/hdntl=exp=1797151045~acl=%2fdash%2flive%2f2093790%2f219028-341187%2f*~id=6bb6c3e8-323d-4e74-b08b-8cf3e68e66f9~data=hdntl,aXA9MTgwLjE0OS4yMzEuNCZleHA9MTc5NzA2NDY3MiZzcmM9ZHZlLXBsYXllciZlaWQ9MTA2ODEzNyZvaWQ9MTE1JnR5cGU9Vk9EJnVpZD03cmpLZ0R8ZTgzZTk0MzgtZGJhNS00YThlLTkyMDEtYjg2NTU0ZTQzY2U1JmNpZD1kY2Uuc2t5bnomcHQ9bnVsbCZkYXA9MA~hmac=98a5270fe108a8555fc46b19e0f5f04f4ae4a7141bfda374bfc979d352717b88/dash/live/2093790/219028-341187/manifest-d.mpd | ClearKey=f9d42f40ac894c85a66542dccad4086f:79d1d21a37194862bb992638ca4f3981",
+      "SKY CRICKET FHD | https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https | User-Agent=Mozilla",
+      "WILLOW ALT | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ojholmdknq/out/v1/67249d64ee874420a913931d0114d163/cenc.mpd | ClearKey=7d7f1f94591670b59de6a0450bcd1366:824546cdf89b3c3da695de6ebeb6af28",
+      "TAPMAD FHD | https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_17792592",
+    "sport": "cricket",
+    "league": "National T20 Silver League, Group B",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/41201/image",
+    "team1": "Dera Murad Jamali Region",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/499677/image",
+    "team2": "Hyderabad Hawks Pakistan",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/1326865/image",
+    "start": "2026-12-23T06:30:00Z",
     "duration": 480,
     "status": "auto",
     "hot": "no",
