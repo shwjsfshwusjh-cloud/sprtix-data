@@ -117,7 +117,9 @@
     "hot": "no",
     "hide": "no",
     "order": 5,
-    "channels": []
+    "channels": [
+      "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16600274",
@@ -134,7 +136,9 @@
     "hot": "no",
     "hide": "no",
     "order": 6,
-    "channels": []
+    "channels": [
+      "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
+    ]
   },
   {
     "id": "evt_6a95546e",
