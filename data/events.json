@@ -1,79 +1,5 @@
 [
   {
-    "id": "mp_sofascore_17792597",
-    "sport": "cricket",
-    "league": "National T20 Silver League, Group B",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/41201/image",
-    "team1": "Hyderabad Hawks Pakistan",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/1326865/image",
-    "team2": "Peshawar Markhors",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/1326866/image",
-    "start": "2026-12-24T06:30:00Z",
-    "duration": 480,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 0,
-    "channels": [
-      "Server 1 | https://live.msnetworks.net/ptv-sports/master.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_16518169",
-    "sport": "cricket",
-    "league": "Big Bash League",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11162/image",
-    "team1": "Melbourne Renegades",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/187761/image",
-    "team2": "Hobart Hurricanes",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/187759/image",
-    "start": "2026-12-24T08:15:00Z",
-    "duration": 480,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 1,
-    "channels": [
-      "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6lcvmivwxa/out/v1/72c6addbfbb74125868189046d1d6a33/cenc.mpd | ClearKey=2457b5c94bab1e3d7e0868faa63a26ea:f1807a849c8d12f8ca8cf33a633a62d0",
-      "Server 2 | https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0&ClearKey=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
-      "Server 3 | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/6lcvmivwxa/out/v1/72c6addbfbb74125868189046d1d6a33/cenc.mpd | ClearKey=2457b5c94bab1e3d7e0868faa63a26ea:f1807a849c8d12f8ca8cf33a633a62d0",
-      "Server 4 | https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https | User-Agent=Mozilla",
-      "Server 5 | https://live.msnetworks.net/ptv-sports/master.m3u8",
-      "Server 6 | https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-      "Server 7 | https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8",
-      "Server 8 | https://live.msnetworks.net/ten-sports/master.m3u8",
-      "Server 9 | http://193.47.62.41/hls/WWWWWAA.m3u8 | Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
-    ]
-  },
-  {
-    "id": "mp_sofascore_15884187",
-    "sport": "cricket",
-    "league": "Sri Lanka in India, 3 T20I Series",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11191/image",
-    "team1": "India",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/187765/image",
-    "team2": "Sri Lanka",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/187756/image",
-    "start": "2026-12-24T13:30:00Z",
-    "duration": 480,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 2,
-    "channels": [
-      "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f95tu57kj6/out/v1/ac67e0b3c82146d3a51211d40a7ca055/cenc.mpd | ClearKey=dce366b0b7bffab14be4297bda4e8d07:8fbce3270553e25a95bf281de4b5ece5",
-      "Server 2 | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd | User-Agent=Mozilla/5.0&ClearKey=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
-      "Server 3 | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/f95tu57kj6/out/v1/ac67e0b3c82146d3a51211d40a7ca055/cenc.mpd | ClearKey=dce366b0b7bffab14be4297bda4e8d07:8fbce3270553e25a95bf281de4b5ece5",
-      "Server 4 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1sdmi9lmmy/out/v1/079f8e0c6699442c9de4ad5c5bbd3f35/cenc.mpd | ClearKey=0715129714edf048e953ce89d53f53db:ebbd9f709f4748b8e21a947098f54e5f",
-      "Server 5 | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/1sdmi9lmmy/out/v1/079f8e0c6699442c9de4ad5c5bbd3f35/cenc.mpd | ClearKey=0715129714edf048e953ce89d53f53db:ebbd9f709f4748b8e21a947098f54e5f",
-      "Server 6 | https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd? | Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&User-Agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.101 Mobile Safari/537.36&ClearKey=e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a&Cookie=hdntl%3Dexp%3D1797997984%7Eacl%3D%2F*%7Eid%3D530c73733055ef48214fa17355bb07d3%7Edata%3Dhdntl%7Ehmac%3Db31aa71f54230ea8350183f04e055bbf87bc4def86e97fdb30bfe1d60129d33f",
-      "Server 7 | https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd? | Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&ClearKey=b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774&Cookie=hdntl%3Dexp%3D1797997984%7Eacl%3D%2F*%7Eid%3D530c73733055ef48214fa17355bb07d3%7Edata%3Dhdntl%7Ehmac%3Db31aa71f54230ea8350183f04e055bbf87bc4def86e97fdb30bfe1d60129d33f",
-      "Server 8 | https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd? | Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169SportsLovers(Android/15)&ClearKey=effcadcbcc634296a6cf65e231f10000:569c794c69ea496e9ad1887f557ea4dc&Cookie=hdntl%3Dexp%3D1797720909%7Eacl%3D%2F*%7Eid%3D33a81cd1e6784e4a22ef75fe672751c3%7Edata%3Dhdntl%7Ehmac%3D26cb0e4a48e7123a21e4d86f922230e259793dfaeed73bc3beb32da8c9418b45",
-      "Server 9 | https://livetv.hotstar.com/mp2/gec-india-1540068337/9e957d4aa8054fdfa75a02de6c38e8d0/index.mpd? | Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@Premium Plugx(Android/15)&ClearKey=8cecd7ec1ee04eecb49ddbdc8c420000:499ea72b59f14337a0acb057cd9dffc0&Cookie=hdntl%3Dexp%3D1797720909%7Eacl%3D%2F*%7Eid%3D33a81cd1e6784e4a22ef75fe672751c3%7Edata%3Dhdntl%7Ehmac%3D26cb0e4a48e7123a21e4d86f922230e259793dfaeed73bc3beb32da8c9418b45",
-      "Server 10 | https://livetv.hotstar.com/mp1/gec-india-1540068283/9fdb797729344658957bd7382590c557/index.mpd? | Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@Premium Plugx(Android/15)&ClearKey=4de245d511444b37a263c1d86ce70000:b326780ffb3d4dcf8d30fbc0f3008a22&Cookie=hdntl%3Dexp%3D1797720909%7Eacl%3D%2F*%7Eid%3D33a81cd1e6784e4a22ef75fe672751c3%7Edata%3Dhdntl%7Ehmac%3D26cb0e4a48e7123a21e4d86f922230e259793dfaeed73bc3beb32da8c9418b45"
-    ]
-  },
-  {
     "id": "evt_6a95546e",
     "sport": "golf",
     "league": "GOLF EVENTOS",
@@ -86,7 +12,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 3,
+    "order": 0,
     "channels": [
       "SKY GOLF FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/out/v1/e7aec5bb76ba477b8c5a59213af465ad/cenc.mpd | ClearKey=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a",
       "SKY GOLF ALT | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/out/v1/369f8b2194004b5192c0c8e6a22822bf/cenc.mpd | ClearKey=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a",
@@ -107,7 +33,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 4,
+    "order": 1,
     "channels": []
   },
   {
@@ -124,7 +50,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 5,
+    "order": 2,
     "channels": []
   },
   {
@@ -141,7 +67,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 6,
+    "order": 3,
     "channels": []
   },
   {
@@ -158,7 +84,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 7,
+    "order": 4,
     "channels": []
   },
   {
@@ -175,7 +101,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 8,
+    "order": 5,
     "channels": []
   },
   {
@@ -192,7 +118,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 9,
+    "order": 6,
     "channels": []
   },
   {
@@ -209,7 +135,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 10,
+    "order": 7,
     "channels": []
   },
   {
@@ -226,7 +152,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 11,
+    "order": 8,
     "channels": []
   },
   {
@@ -243,7 +169,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 12,
+    "order": 9,
     "channels": []
   },
   {
@@ -260,7 +186,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 13,
+    "order": 10,
     "channels": []
   },
   {
@@ -277,7 +203,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 14,
+    "order": 11,
     "channels": []
   },
   {
@@ -294,7 +220,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 15,
+    "order": 12,
     "channels": []
   },
   {
@@ -311,7 +237,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 16,
+    "order": 13,
     "channels": []
   },
   {
@@ -328,7 +254,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 17,
+    "order": 14,
     "channels": []
   },
   {
@@ -345,7 +271,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 18,
+    "order": 15,
     "channels": []
   },
   {
@@ -362,7 +288,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 19,
+    "order": 16,
     "channels": []
   },
   {
@@ -379,7 +305,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 20,
+    "order": 17,
     "channels": []
   },
   {
@@ -396,7 +322,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 21,
+    "order": 18,
     "channels": []
   },
   {
@@ -413,7 +339,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 22,
+    "order": 19,
     "channels": []
   },
   {
@@ -430,7 +356,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 23,
+    "order": 20,
     "channels": []
   },
   {
@@ -447,7 +373,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 24,
+    "order": 21,
     "channels": []
   },
   {
@@ -464,7 +390,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 25,
+    "order": 22,
     "channels": []
   },
   {
@@ -481,7 +407,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 26,
+    "order": 23,
     "channels": []
   },
   {
@@ -498,7 +424,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 27,
+    "order": 24,
     "channels": []
   },
   {
@@ -515,7 +441,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 28,
+    "order": 25,
     "channels": []
   },
   {
@@ -532,7 +458,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 29,
+    "order": 26,
     "channels": []
   },
   {
@@ -549,7 +475,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 30,
+    "order": 27,
     "channels": []
   },
   {
@@ -566,7 +492,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 31,
+    "order": 28,
     "channels": []
   },
   {
@@ -583,7 +509,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 32,
+    "order": 29,
     "channels": []
   },
   {
@@ -600,7 +526,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 33,
+    "order": 30,
     "channels": []
   },
   {
@@ -617,7 +543,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 34,
+    "order": 31,
     "channels": []
   },
   {
@@ -634,7 +560,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 35,
+    "order": 32,
     "channels": []
   },
   {
@@ -651,7 +577,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 36,
+    "order": 33,
     "channels": []
   },
   {
@@ -668,7 +594,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 37,
+    "order": 34,
     "channels": []
   },
   {
@@ -685,7 +611,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 38,
+    "order": 35,
     "channels": []
   },
   {
@@ -702,7 +628,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 39,
+    "order": 36,
     "channels": []
   },
   {
@@ -719,7 +645,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 40,
+    "order": 37,
     "channels": []
   },
   {
@@ -736,7 +662,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 41,
+    "order": 38,
     "channels": []
   },
   {
@@ -753,7 +679,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 42,
+    "order": 39,
     "channels": []
   },
   {
@@ -770,7 +696,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 43,
+    "order": 40,
     "channels": []
   },
   {
@@ -787,7 +713,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 44,
+    "order": 41,
     "channels": []
   },
   {
@@ -804,7 +730,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 45,
+    "order": 42,
     "channels": []
   },
   {
@@ -821,7 +747,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 46,
+    "order": 43,
     "channels": []
   },
   {
@@ -838,8 +764,82 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 47,
+    "order": 44,
     "channels": []
+  },
+  {
+    "id": "mp_sofascore_15884187",
+    "sport": "cricket",
+    "league": "Sri Lanka in India, 3 T20I Series",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11191/image",
+    "team1": "India",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/187765/image",
+    "team2": "Sri Lanka",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/187756/image",
+    "start": "2026-12-24T13:30:00Z",
+    "duration": 360,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 45,
+    "channels": [
+      "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f95tu57kj6/out/v1/ac67e0b3c82146d3a51211d40a7ca055/cenc.mpd | ClearKey=dce366b0b7bffab14be4297bda4e8d07:8fbce3270553e25a95bf281de4b5ece5",
+      "Server 2 | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd | User-Agent=Mozilla/5.0&ClearKey=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
+      "Server 3 | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/f95tu57kj6/out/v1/ac67e0b3c82146d3a51211d40a7ca055/cenc.mpd | ClearKey=dce366b0b7bffab14be4297bda4e8d07:8fbce3270553e25a95bf281de4b5ece5",
+      "Server 4 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1sdmi9lmmy/out/v1/079f8e0c6699442c9de4ad5c5bbd3f35/cenc.mpd | ClearKey=0715129714edf048e953ce89d53f53db:ebbd9f709f4748b8e21a947098f54e5f",
+      "Server 5 | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/1sdmi9lmmy/out/v1/079f8e0c6699442c9de4ad5c5bbd3f35/cenc.mpd | ClearKey=0715129714edf048e953ce89d53f53db:ebbd9f709f4748b8e21a947098f54e5f",
+      "Server 6 | https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd? | Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&User-Agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.101 Mobile Safari/537.36&ClearKey=e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a&Cookie=hdntl%3Dexp%3D1797997984%7Eacl%3D%2F*%7Eid%3D530c73733055ef48214fa17355bb07d3%7Edata%3Dhdntl%7Ehmac%3Db31aa71f54230ea8350183f04e055bbf87bc4def86e97fdb30bfe1d60129d33f",
+      "Server 7 | https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd? | Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)&ClearKey=b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774&Cookie=hdntl%3Dexp%3D1797997984%7Eacl%3D%2F*%7Eid%3D530c73733055ef48214fa17355bb07d3%7Edata%3Dhdntl%7Ehmac%3Db31aa71f54230ea8350183f04e055bbf87bc4def86e97fdb30bfe1d60129d33f",
+      "Server 8 | https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd? | Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169SportsLovers(Android/15)&ClearKey=effcadcbcc634296a6cf65e231f10000:569c794c69ea496e9ad1887f557ea4dc&Cookie=hdntl%3Dexp%3D1797720909%7Eacl%3D%2F*%7Eid%3D33a81cd1e6784e4a22ef75fe672751c3%7Edata%3Dhdntl%7Ehmac%3D26cb0e4a48e7123a21e4d86f922230e259793dfaeed73bc3beb32da8c9418b45",
+      "Server 9 | https://livetv.hotstar.com/mp2/gec-india-1540068337/9e957d4aa8054fdfa75a02de6c38e8d0/index.mpd? | Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@Premium Plugx(Android/15)&ClearKey=8cecd7ec1ee04eecb49ddbdc8c420000:499ea72b59f14337a0acb057cd9dffc0&Cookie=hdntl%3Dexp%3D1797720909%7Eacl%3D%2F*%7Eid%3D33a81cd1e6784e4a22ef75fe672751c3%7Edata%3Dhdntl%7Ehmac%3D26cb0e4a48e7123a21e4d86f922230e259793dfaeed73bc3beb32da8c9418b45",
+      "Server 10 | https://livetv.hotstar.com/mp1/gec-india-1540068283/9fdb797729344658957bd7382590c557/index.mpd? | Referer=https://www.hotstar.com/&Origin=https://www.hotstar.com&User-Agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@Premium Plugx(Android/15)&ClearKey=4de245d511444b37a263c1d86ce70000:b326780ffb3d4dcf8d30fbc0f3008a22&Cookie=hdntl%3Dexp%3D1797720909%7Eacl%3D%2F*%7Eid%3D33a81cd1e6784e4a22ef75fe672751c3%7Edata%3Dhdntl%7Ehmac%3D26cb0e4a48e7123a21e4d86f922230e259793dfaeed73bc3beb32da8c9418b45"
+    ]
+  },
+  {
+    "id": "mp_sofascore_17792597",
+    "sport": "cricket",
+    "league": "National T20 Silver League, Group B",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/41201/image",
+    "team1": "Hyderabad Hawks Pakistan",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/1326865/image",
+    "team2": "Peshawar Markhors",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/1326866/image",
+    "start": "2026-12-24T06:30:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 46,
+    "channels": [
+      "Server 1 | https://live.msnetworks.net/ptv-sports/master.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_16518169",
+    "sport": "cricket",
+    "league": "Big Bash League",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11162/image",
+    "team1": "Melbourne Renegades",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/187761/image",
+    "team2": "Hobart Hurricanes",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/187759/image",
+    "start": "2026-12-24T08:15:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 47,
+    "channels": [
+      "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6lcvmivwxa/out/v1/72c6addbfbb74125868189046d1d6a33/cenc.mpd | ClearKey=2457b5c94bab1e3d7e0868faa63a26ea:f1807a849c8d12f8ca8cf33a633a62d0",
+      "Server 2 | https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0&ClearKey=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
+      "Server 3 | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/6lcvmivwxa/out/v1/72c6addbfbb74125868189046d1d6a33/cenc.mpd | ClearKey=2457b5c94bab1e3d7e0868faa63a26ea:f1807a849c8d12f8ca8cf33a633a62d0",
+      "Server 4 | https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https | User-Agent=Mozilla",
+      "Server 5 | https://live.msnetworks.net/ptv-sports/master.m3u8",
+      "Server 6 | https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
+      "Server 7 | https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8",
+      "Server 8 | https://live.msnetworks.net/ten-sports/master.m3u8",
+      "Server 9 | http://193.47.62.41/hls/WWWWWAA.m3u8 | Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36"
+    ]
   },
   {
     "id": "mp_sofascore_16600259",
