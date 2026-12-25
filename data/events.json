@@ -303,7 +303,8 @@
     "hide": "no",
     "order": 15,
     "channels": [
-      "Server 1 | https://live.msnetworks.net/ptv-sports/master.m3u8"
+      "Server 1 | https://live.msnetworks.net/ptv-sports/master.m3u8",
+      "Server 2 | http://103.16.24.4:8083/4.m3u8"
     ]
   },
   {
