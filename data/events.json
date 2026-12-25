@@ -15,7 +15,8 @@
     "hide": "no",
     "order": 0,
     "channels": [
-      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8"
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8"
     ]
   },
   {
