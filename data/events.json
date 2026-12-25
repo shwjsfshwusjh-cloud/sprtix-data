@@ -305,7 +305,8 @@
     "channels": [
       "Server 1 | https://live.msnetworks.net/ptv-sports/master.m3u8",
       "Server 2 | http://103.16.24.4:8083/4.m3u8",
-      "Server 3 | https://cdn22lhr.tamashaweb.com:8087/appcast/PTVSports-abr/playlist.m3u8"
+      "Server 3 | https://cdn22lhr.tamashaweb.com:8087/appcast/PTVSports-abr/playlist.m3u8",
+      "Server 4 | http://75be7132.rostelekom.xyz/iptv/R3A7B6MZZFDCUL/19146/index.m3u8"
     ]
   },
   {
