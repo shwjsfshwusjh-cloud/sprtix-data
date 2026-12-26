@@ -24,6 +24,23 @@
     ]
   },
   {
+    "id": "mp_sofascore_16518172",
+    "sport": "cricket",
+    "league": "Big Bash League",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11162/image",
+    "team1": "Sydney Thunder",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/187758/image",
+    "team2": "Melbourne Renegades",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/187761/image",
+    "start": "2026-12-26T07:05:00Z",
+    "duration": 285,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 1,
+    "channels": []
+  },
+  {
     "id": "evt_6a95546e",
     "sport": "golf",
     "league": "GOLF EVENTOS",
@@ -36,7 +53,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 1,
+    "order": 2,
     "channels": [
       "SKY GOLF FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/out/v1/e7aec5bb76ba477b8c5a59213af465ad/cenc.mpd | ClearKey=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a",
       "SKY GOLF ALT | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/out/v1/369f8b2194004b5192c0c8e6a22822bf/cenc.mpd | ClearKey=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a",
@@ -57,7 +74,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 2,
+    "order": 3,
     "channels": []
   },
   {
@@ -70,23 +87,6 @@
     "team2": "India Women",
     "team2Logo": "https://api.sofascore.app/api/v1/team/213119/image",
     "start": "2026-12-29T16:00:00Z",
-    "duration": 480,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 3,
-    "channels": []
-  },
-  {
-    "id": "mp_sofascore_16518172",
-    "sport": "cricket",
-    "league": "Big Bash League",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11162/image",
-    "team1": "Sydney Thunder",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/187758/image",
-    "team2": "Melbourne Renegades",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/187761/image",
-    "start": "2026-12-27T08:15:00Z",
     "duration": 480,
     "status": "auto",
     "hot": "no",
