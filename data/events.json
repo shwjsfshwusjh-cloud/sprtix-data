@@ -1,5 +1,30 @@
 [
   {
+    "id": "mp_sofascore_15606740",
+    "sport": "cricket",
+    "league": "Basil D'Oliveira Trophy",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/18699/image",
+    "team1": "South Africa",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/187747/image",
+    "team2": "England",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/187757/image",
+    "start": "2026-12-26T08:00:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 0,
+    "channels": [
+      "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4661twuxkd/out/v1/de5ff57ba6704b69a4da5335b3d8c8ad/cenc.mpd | ClearKey=8570f90006244c0f8f617324c1b4a70d:d9e8b280e34dc13ed574a7d64c4dc531",
+      "Server 2 | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&ClearKey=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
+      "Server 3 | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/4661twuxkd/out/v1/de5ff57ba6704b69a4da5335b3d8c8ad/cenc.mpd | ClearKey=8570f90006244c0f8f617324c1b4a70d:d9e8b280e34dc13ed574a7d64c4dc531",
+      "Server 4 | https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https | User-Agent=Mozilla",
+      "Server 5 | https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
+      "Server 6 | https://live.msnetworks.net/a-sports/master.m3u8",
+      "Server 7 | http://193.47.62.41/hls/FRFRFRa.m3u8 | Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.101 Mobile Safari/537.36"
+    ]
+  },
+  {
     "id": "mp_sofascore_16518172",
     "sport": "cricket",
     "league": "Big Bash League",
@@ -13,7 +38,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 0,
+    "order": 1,
     "channels": [
       "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lenkr9jwnw/out/v1/df3eb99779494a9a84140752d643c2ea/cenc.mpd | ClearKey=bf4289be24564a98c56b96a3df4a9a3b:6483198812cc20841dfcf6381f97da3c",
       "Server 2 | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&ClearKey=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
@@ -40,7 +65,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 1,
+    "order": 2,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -67,7 +92,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 2,
+    "order": 3,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -94,7 +119,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 3,
+    "order": 4,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -121,7 +146,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 4,
+    "order": 5,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -148,7 +173,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 5,
+    "order": 6,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -175,7 +200,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 6,
+    "order": 7,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -202,7 +227,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 7,
+    "order": 8,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -229,7 +254,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 8,
+    "order": 9,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -256,7 +281,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 9,
+    "order": 10,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -283,7 +308,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 10,
+    "order": 11,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -310,7 +335,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 11,
+    "order": 12,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -337,7 +362,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 12,
+    "order": 13,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -364,7 +389,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 13,
+    "order": 14,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -391,7 +416,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 14,
+    "order": 15,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -418,7 +443,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 15,
+    "order": 16,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -445,7 +470,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 16,
+    "order": 17,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -472,7 +497,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 17,
+    "order": 18,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -499,7 +524,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 18,
+    "order": 19,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -526,7 +551,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 19,
+    "order": 20,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -553,7 +578,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 20,
+    "order": 21,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -580,7 +605,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 21,
+    "order": 22,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -607,7 +632,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 22,
+    "order": 23,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -634,7 +659,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 23,
+    "order": 24,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -661,7 +686,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 24,
+    "order": 25,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -688,7 +713,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 25,
+    "order": 26,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -715,7 +740,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 26,
+    "order": 27,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -742,7 +767,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 27,
+    "order": 28,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -769,7 +794,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 28,
+    "order": 29,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -780,31 +805,6 @@
       "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
       "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_15606740",
-    "sport": "cricket",
-    "league": "Basil D'Oliveira Trophy",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/18699/image",
-    "team1": "South Africa",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/187747/image",
-    "team2": "England",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/187757/image",
-    "start": "2026-12-26T08:00:00Z",
-    "duration": 480,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 29,
-    "channels": [
-      "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4661twuxkd/out/v1/de5ff57ba6704b69a4da5335b3d8c8ad/cenc.mpd | ClearKey=8570f90006244c0f8f617324c1b4a70d:d9e8b280e34dc13ed574a7d64c4dc531",
-      "Server 2 | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&ClearKey=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
-      "Server 3 | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/4661twuxkd/out/v1/de5ff57ba6704b69a4da5335b3d8c8ad/cenc.mpd | ClearKey=8570f90006244c0f8f617324c1b4a70d:d9e8b280e34dc13ed574a7d64c4dc531",
-      "Server 4 | https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https | User-Agent=Mozilla",
-      "Server 5 | https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
-      "Server 6 | https://live.msnetworks.net/a-sports/master.m3u8",
-      "Server 7 | http://193.47.62.41/hls/FRFRFRa.m3u8 | Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.101 Mobile Safari/537.36"
     ]
   },
   {
