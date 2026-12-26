@@ -38,7 +38,9 @@
     "hot": "no",
     "hide": "no",
     "order": 1,
-    "channels": []
+    "channels": [
+      "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lenkr9jwnw/out/v1/df3eb99779494a9a84140752d643c2ea/cenc.mpd | ClearKey=bf4289be24564a98c56b96a3df4a9a3b:6483198812cc20841dfcf6381f97da3c"
+    ]
   },
   {
     "id": "evt_6a95546e",
