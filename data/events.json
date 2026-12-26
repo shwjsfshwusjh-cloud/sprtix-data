@@ -829,7 +829,9 @@
     "hot": "no",
     "hide": "no",
     "order": 32,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16747357",
