@@ -36,237 +36,6 @@
     "channels": []
   },
   {
-    "id": "mp_sofascore_17830571",
-    "sport": "basketball",
-    "league": "Pattinaggio Kup, Grupa A",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/24439/image",
-    "team1": "Vesna Loborika",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/1043840/image",
-    "team2": "Kaštijun Airball",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/1329081/image",
-    "start": "2026-12-26T13:10:00Z",
-    "duration": 180,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 2,
-    "channels": [
-      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
-      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_17823421",
-    "sport": "basketball",
-    "league": "23. Božićni turnir Poreč - Boys 2007/08 - Group A",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/41054/image",
-    "team1": "Ajdas Lenart U19",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/1324671/image",
-    "team2": "Basket Roncaglia U19",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/1324670/image",
-    "start": "2026-12-26T13:15:00Z",
-    "duration": 180,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 3,
-    "channels": [
-      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
-      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_17823433",
-    "sport": "basketball",
-    "league": "23. Božićni turnir Poreč - Boys 2009 - Group A",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/41055/image",
-    "team1": "KK Grosuplje U17",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/1324678/image",
-    "team2": "Lignano Basket U17",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/1324676/image",
-    "start": "2026-12-26T13:15:00Z",
-    "duration": 180,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 4,
-    "channels": [
-      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
-      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_17823451",
-    "sport": "basketball",
-    "league": "23. Božićni turnir Poreč - Boys 2010 - Group D",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/41056/image",
-    "team1": "Castellana BK Bianco U16",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/1324691/image",
-    "team2": "KK Torlak U16",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/1324690/image",
-    "start": "2026-12-26T13:15:00Z",
-    "duration": 180,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 5,
-    "channels": [
-      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
-      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_17823618",
-    "sport": "basketball",
-    "league": "23. Božićni turnir Poreč - Boys 2012 - Group B",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/41058/image",
-    "team1": "Basket Roncaglia U14",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/1324730/image",
-    "team2": "KK Grosuplje U14",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/1324722/image",
-    "start": "2026-12-26T13:15:00Z",
-    "duration": 180,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 6,
-    "channels": [
-      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
-      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_17823484",
-    "sport": "basketball",
-    "league": "23. Božićni turnir Poreč - Boys 2013 - Group A",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/41059/image",
-    "team1": "Akademija Rebrača U13",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/1324757/image",
-    "team2": "KK Rovinj U13",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/1324754/image",
-    "start": "2026-12-26T13:15:00Z",
-    "duration": 180,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 7,
-    "channels": [
-      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
-      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_17823494",
-    "sport": "basketball",
-    "league": "23. Božićni turnir Poreč - Boys 2013 - Group D",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/41059/image",
-    "team1": "KK Pazin U13",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/1218872/image",
-    "team2": "KK Torlak 1 U13",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/1324746/image",
-    "start": "2026-12-26T13:15:00Z",
-    "duration": 180,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 8,
-    "channels": [
-      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
-      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_17823639",
-    "sport": "basketball",
-    "league": "23. Božićni turnir Poreč - Boys 2014 - Group B",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/41060/image",
-    "team1": "Pallacanestro Budrio U12",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/1324762/image",
-    "team2": "KK Grosuplje U12",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/1324764/image",
-    "start": "2026-12-26T13:15:00Z",
-    "duration": 180,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 9,
-    "channels": [
-      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
-      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_17823642",
-    "sport": "basketball",
-    "league": "23. Božićni turnir Poreč - Boys 2014 - Group C",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/41060/image",
-    "team1": "Basket Roncaglia U12",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/1324761/image",
-    "team2": "Number One Academy U12",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/1324760/image",
-    "start": "2026-12-26T13:15:00Z",
-    "duration": 180,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 10,
-    "channels": [
-      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
-      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_17823536",
-    "sport": "basketball",
-    "league": "23. Božićni turnir Poreč - Girls 2014 - Group P",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/41067/image",
-    "team1": "ŽKK Trešnjevka 2009 U12",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/1230580/image",
-    "team2": "ŽKK Pazin U12",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/1324826/image",
-    "start": "2026-12-26T13:15:00Z",
-    "duration": 180,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 11,
-    "channels": [
-      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
-      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_17823546",
-    "sport": "basketball",
-    "league": "23. Božićni turnir Poreč - Girls 2015 - Group R",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/41068/image",
-    "team1": "ŽKK Požega U11",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/1324832/image",
-    "team2": "ŽKK Trešnjevka 2009 U11",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/1324829/image",
-    "start": "2026-12-26T13:15:00Z",
-    "duration": 180,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 12,
-    "channels": [
-      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
-      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-    ]
-  },
-  {
     "id": "mp_sofascore_17838787",
     "sport": "basketball",
     "league": "Druga RL Istok",
@@ -280,7 +49,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 13,
+    "order": 2,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -301,7 +70,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 14,
+    "order": 3,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -322,7 +91,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 15,
+    "order": 4,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -343,7 +112,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 16,
+    "order": 5,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -364,7 +133,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 17,
+    "order": 6,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -385,7 +154,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 18,
+    "order": 7,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -406,7 +175,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 19,
+    "order": 8,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -427,7 +196,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 20,
+    "order": 9,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -448,7 +217,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 21,
+    "order": 10,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -469,7 +238,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 22,
+    "order": 11,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -490,7 +259,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 23,
+    "order": 12,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -511,7 +280,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 24,
+    "order": 13,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -532,7 +301,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 25,
+    "order": 14,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -553,7 +322,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 26,
+    "order": 15,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -574,7 +343,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 27,
+    "order": 16,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -595,7 +364,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 28,
+    "order": 17,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -616,7 +385,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 29,
+    "order": 18,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -637,7 +406,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 30,
+    "order": 19,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -658,7 +427,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 31,
+    "order": 20,
     "channels": []
   },
   {
@@ -675,7 +444,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 32,
+    "order": 21,
     "channels": []
   },
   {
@@ -692,7 +461,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 33,
+    "order": 22,
     "channels": []
   },
   {
@@ -709,7 +478,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 34,
+    "order": 23,
     "channels": []
   },
   {
@@ -726,7 +495,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 35,
+    "order": 24,
     "channels": []
   },
   {
@@ -743,7 +512,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 36,
+    "order": 25,
     "channels": []
   },
   {
@@ -760,7 +529,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 37,
+    "order": 26,
     "channels": []
   },
   {
@@ -777,7 +546,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 38,
+    "order": 27,
     "channels": []
   },
   {
@@ -794,7 +563,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 39,
+    "order": 28,
     "channels": []
   },
   {
@@ -811,7 +580,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 40,
+    "order": 29,
     "channels": []
   },
   {
@@ -828,7 +597,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 41,
+    "order": 30,
     "channels": []
   },
   {
@@ -845,7 +614,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 42,
+    "order": 31,
     "channels": []
   },
   {
@@ -862,7 +631,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 43,
+    "order": 32,
     "channels": []
   },
   {
@@ -879,7 +648,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 44,
+    "order": 33,
     "channels": []
   },
   {
@@ -896,7 +665,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 45,
+    "order": 34,
     "channels": []
   },
   {
@@ -913,7 +682,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 46,
+    "order": 35,
     "channels": []
   },
   {
@@ -930,7 +699,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 47,
+    "order": 36,
     "channels": []
   },
   {
@@ -947,7 +716,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 48,
+    "order": 37,
     "channels": []
   },
   {
@@ -964,7 +733,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 49,
+    "order": 38,
     "channels": []
   },
   {
@@ -981,7 +750,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 50,
+    "order": 39,
     "channels": []
   },
   {
@@ -998,7 +767,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 51,
+    "order": 40,
     "channels": []
   },
   {
@@ -1015,7 +784,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 52,
+    "order": 41,
     "channels": []
   },
   {
@@ -1032,7 +801,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 53,
+    "order": 42,
     "channels": []
   },
   {
@@ -1049,7 +818,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 54,
+    "order": 43,
     "channels": []
   },
   {
@@ -1066,7 +835,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 55,
+    "order": 44,
     "channels": []
   },
   {
@@ -1083,7 +852,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 56,
+    "order": 45,
     "channels": []
   },
   {
@@ -1100,7 +869,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 57,
+    "order": 46,
     "channels": []
   },
   {
@@ -1117,7 +886,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 58,
+    "order": 47,
     "channels": []
   },
   {
@@ -1134,7 +903,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 59,
+    "order": 48,
     "channels": []
   },
   {
@@ -1151,7 +920,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 60,
+    "order": 49,
     "channels": []
   },
   {
@@ -1168,7 +937,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 61,
+    "order": 50,
     "channels": []
   },
   {
@@ -1185,7 +954,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 62,
+    "order": 51,
     "channels": []
   },
   {
@@ -1202,7 +971,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 63,
+    "order": 52,
     "channels": []
   },
   {
@@ -1219,7 +988,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 64,
+    "order": 53,
     "channels": []
   },
   {
@@ -1236,7 +1005,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 65,
+    "order": 54,
     "channels": []
   },
   {
@@ -1253,7 +1022,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 66,
+    "order": 55,
     "channels": []
   },
   {
@@ -1270,7 +1039,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 67,
+    "order": 56,
     "channels": []
   },
   {
@@ -1287,7 +1056,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 68,
+    "order": 57,
     "channels": []
   },
   {
@@ -1304,7 +1073,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 69,
+    "order": 58,
     "channels": []
   },
   {
@@ -1321,9 +1090,10 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 70,
+    "order": 59,
     "channels": [
-      "Server 1 | https://amg00477-samsungelectron-worldpokertour-samsunguk-81igb.amagi.tv/playlist/amg00477-samsungelectron-worldpokertour-samsunguk/playlist.m3u8"
+      "Server 1 | https://amg00477-samsungelectron-worldpokertour-samsunguk-81igb.amagi.tv/playlist/amg00477-samsungelectron-worldpokertour-samsunguk/playlist.m3u8",
+      "Server 2 | https://cdn.rabta.stream/M-Sports/index.m3u8"
     ]
   },
   {
@@ -1340,7 +1110,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 71,
+    "order": 60,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1367,7 +1137,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 72,
+    "order": 61,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1394,7 +1164,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 73,
+    "order": 62,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1421,7 +1191,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 74,
+    "order": 63,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1448,7 +1218,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 75,
+    "order": 64,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1475,7 +1245,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 76,
+    "order": 65,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1502,7 +1272,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 77,
+    "order": 66,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1529,7 +1299,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 78,
+    "order": 67,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1556,7 +1326,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 79,
+    "order": 68,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1583,7 +1353,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 80,
+    "order": 69,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1610,7 +1380,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 81,
+    "order": 70,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1637,7 +1407,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 82,
+    "order": 71,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1664,7 +1434,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 83,
+    "order": 72,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1691,7 +1461,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 84,
+    "order": 73,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1718,7 +1488,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 85,
+    "order": 74,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1745,7 +1515,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 86,
+    "order": 75,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1772,7 +1542,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 87,
+    "order": 76,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1799,7 +1569,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 88,
+    "order": 77,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1826,7 +1596,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 89,
+    "order": 78,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1853,7 +1623,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 90,
+    "order": 79,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1880,7 +1650,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 91,
+    "order": 80,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1907,7 +1677,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 92,
+    "order": 81,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1934,7 +1704,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 93,
+    "order": 82,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1961,7 +1731,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 94,
+    "order": 83,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1988,7 +1758,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 95,
+    "order": 84,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2015,7 +1785,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 96,
+    "order": 85,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2042,7 +1812,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 97,
+    "order": 86,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2069,7 +1839,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 98,
+    "order": 87,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2096,7 +1866,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 99,
+    "order": 88,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2123,7 +1893,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 100,
+    "order": 89,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2150,7 +1920,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 101,
+    "order": 90,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2177,7 +1947,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 102,
+    "order": 91,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2204,7 +1974,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 103,
+    "order": 92,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2231,7 +2001,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 104,
+    "order": 93,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2258,7 +2028,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 105,
+    "order": 94,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2285,7 +2055,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 106,
+    "order": 95,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2312,7 +2082,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 107,
+    "order": 96,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2339,7 +2109,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 108,
+    "order": 97,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2366,7 +2136,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 109,
+    "order": 98,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2393,7 +2163,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 110,
+    "order": 99,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2420,7 +2190,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 111,
+    "order": 100,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2447,7 +2217,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 112,
+    "order": 101,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2474,7 +2244,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 113,
+    "order": 102,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2501,7 +2271,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 114,
+    "order": 103,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2528,7 +2298,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 115,
+    "order": 104,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2555,7 +2325,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 116,
+    "order": 105,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2582,7 +2352,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 117,
+    "order": 106,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2609,7 +2379,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 118,
+    "order": 107,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2636,7 +2406,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 119,
+    "order": 108,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2663,7 +2433,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 120,
+    "order": 109,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2690,7 +2460,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 121,
+    "order": 110,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2717,7 +2487,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 122,
+    "order": 111,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2744,7 +2514,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 123,
+    "order": 112,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2771,7 +2541,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 124,
+    "order": 113,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2798,7 +2568,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 125,
+    "order": 114,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2825,7 +2595,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 126,
+    "order": 115,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2852,7 +2622,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 127,
+    "order": 116,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2879,7 +2649,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 128,
+    "order": 117,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2906,7 +2676,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 129,
+    "order": 118,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2917,6 +2687,237 @@
       "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
       "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_17830571",
+    "sport": "basketball",
+    "league": "Pattinaggio Kup, Grupa A",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/24439/image",
+    "team1": "Vesna Loborika",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/1043840/image",
+    "team2": "Kaštijun Airball",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/1329081/image",
+    "start": "2026-12-26T13:10:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 119,
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_17823421",
+    "sport": "basketball",
+    "league": "23. Božićni turnir Poreč - Boys 2007/08 - Group A",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/41054/image",
+    "team1": "Ajdas Lenart U19",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/1324671/image",
+    "team2": "Basket Roncaglia U19",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/1324670/image",
+    "start": "2026-12-26T13:15:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 120,
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_17823433",
+    "sport": "basketball",
+    "league": "23. Božićni turnir Poreč - Boys 2009 - Group A",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/41055/image",
+    "team1": "KK Grosuplje U17",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/1324678/image",
+    "team2": "Lignano Basket U17",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/1324676/image",
+    "start": "2026-12-26T13:15:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 121,
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_17823451",
+    "sport": "basketball",
+    "league": "23. Božićni turnir Poreč - Boys 2010 - Group D",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/41056/image",
+    "team1": "Castellana BK Bianco U16",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/1324691/image",
+    "team2": "KK Torlak U16",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/1324690/image",
+    "start": "2026-12-26T13:15:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 122,
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_17823618",
+    "sport": "basketball",
+    "league": "23. Božićni turnir Poreč - Boys 2012 - Group B",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/41058/image",
+    "team1": "Basket Roncaglia U14",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/1324730/image",
+    "team2": "KK Grosuplje U14",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/1324722/image",
+    "start": "2026-12-26T13:15:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 123,
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_17823484",
+    "sport": "basketball",
+    "league": "23. Božićni turnir Poreč - Boys 2013 - Group A",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/41059/image",
+    "team1": "Akademija Rebrača U13",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/1324757/image",
+    "team2": "KK Rovinj U13",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/1324754/image",
+    "start": "2026-12-26T13:15:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 124,
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_17823494",
+    "sport": "basketball",
+    "league": "23. Božićni turnir Poreč - Boys 2013 - Group D",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/41059/image",
+    "team1": "KK Pazin U13",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/1218872/image",
+    "team2": "KK Torlak 1 U13",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/1324746/image",
+    "start": "2026-12-26T13:15:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 125,
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_17823639",
+    "sport": "basketball",
+    "league": "23. Božićni turnir Poreč - Boys 2014 - Group B",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/41060/image",
+    "team1": "Pallacanestro Budrio U12",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/1324762/image",
+    "team2": "KK Grosuplje U12",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/1324764/image",
+    "start": "2026-12-26T13:15:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 126,
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_17823642",
+    "sport": "basketball",
+    "league": "23. Božićni turnir Poreč - Boys 2014 - Group C",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/41060/image",
+    "team1": "Basket Roncaglia U12",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/1324761/image",
+    "team2": "Number One Academy U12",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/1324760/image",
+    "start": "2026-12-26T13:15:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 127,
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_17823536",
+    "sport": "basketball",
+    "league": "23. Božićni turnir Poreč - Girls 2014 - Group P",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/41067/image",
+    "team1": "ŽKK Trešnjevka 2009 U12",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/1230580/image",
+    "team2": "ŽKK Pazin U12",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/1324826/image",
+    "start": "2026-12-26T13:15:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 128,
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_17823546",
+    "sport": "basketball",
+    "league": "23. Božićni turnir Poreč - Girls 2015 - Group R",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/41068/image",
+    "team1": "ŽKK Požega U11",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/1324832/image",
+    "team2": "ŽKK Trešnjevka 2009 U11",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/1324829/image",
+    "start": "2026-12-26T13:15:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 129,
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
     ]
   },
   {
