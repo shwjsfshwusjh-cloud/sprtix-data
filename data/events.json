@@ -1531,7 +1531,9 @@
     "hot": "no",
     "hide": "no",
     "order": 72,
-    "channels": []
+    "channels": [
+      "Server 1 | https://amg00477-samsungelectron-worldpokertour-samsunguk-81igb.amagi.tv/playlist/amg00477-samsungelectron-worldpokertour-samsunguk/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_15847413",
