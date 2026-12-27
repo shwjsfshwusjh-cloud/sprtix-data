@@ -759,7 +759,11 @@
     "hot": "no",
     "hide": "no",
     "order": 33,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16481277",
@@ -776,7 +780,11 @@
     "hot": "no",
     "hide": "no",
     "order": 34,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17192032",
@@ -793,7 +801,11 @@
     "hot": "no",
     "hide": "no",
     "order": 35,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17192034",
@@ -810,7 +822,11 @@
     "hot": "no",
     "hide": "no",
     "order": 36,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16491525",
@@ -827,7 +843,11 @@
     "hot": "no",
     "hide": "no",
     "order": 37,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16491524",
@@ -844,7 +864,11 @@
     "hot": "no",
     "hide": "no",
     "order": 38,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16741124",
@@ -2711,7 +2735,11 @@
     "hot": "no",
     "hide": "no",
     "order": 116,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16480767",
@@ -2728,7 +2756,11 @@
     "hot": "no",
     "hide": "no",
     "order": 117,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16491526",
@@ -2745,7 +2777,11 @@
     "hot": "no",
     "hide": "no",
     "order": 118,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17192033",
@@ -2762,7 +2798,11 @@
     "hot": "no",
     "hide": "no",
     "order": 119,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16480769",
@@ -2779,7 +2819,11 @@
     "hot": "no",
     "hide": "no",
     "order": 120,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16480772",
@@ -2796,7 +2840,11 @@
     "hot": "no",
     "hide": "no",
     "order": 121,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16480768",
@@ -2813,7 +2861,11 @@
     "hot": "no",
     "hide": "no",
     "order": 122,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16480774",
@@ -2830,7 +2882,11 @@
     "hot": "no",
     "hide": "no",
     "order": 123,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16480773",
@@ -2847,7 +2903,11 @@
     "hot": "no",
     "hide": "no",
     "order": 124,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16480770",
@@ -2864,7 +2924,11 @@
     "hot": "no",
     "hide": "no",
     "order": 125,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16491527",
@@ -2881,7 +2945,11 @@
     "hot": "no",
     "hide": "no",
     "order": 126,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16491531",
@@ -2898,7 +2966,11 @@
     "hot": "no",
     "hide": "no",
     "order": 127,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16491529",
@@ -2915,7 +2987,11 @@
     "hot": "no",
     "hide": "no",
     "order": 128,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16491528",
@@ -2932,7 +3008,11 @@
     "hot": "no",
     "hide": "no",
     "order": 129,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16491530",
@@ -2949,7 +3029,11 @@
     "hot": "no",
     "hide": "no",
     "order": 130,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17645912",
@@ -2966,7 +3050,11 @@
     "hot": "no",
     "hide": "no",
     "order": 131,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16310452",
@@ -2983,7 +3071,11 @@
     "hot": "no",
     "hide": "no",
     "order": 132,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16480775",
@@ -3000,7 +3092,11 @@
     "hot": "no",
     "hide": "no",
     "order": 133,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16480812",
@@ -3017,7 +3113,11 @@
     "hot": "no",
     "hide": "no",
     "order": 134,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16480780",
@@ -3034,7 +3134,11 @@
     "hot": "no",
     "hide": "no",
     "order": 135,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16480771",
@@ -3051,7 +3155,11 @@
     "hot": "no",
     "hide": "no",
     "order": 136,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16480776",
@@ -3068,7 +3176,11 @@
     "hot": "no",
     "hide": "no",
     "order": 137,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16480778",
@@ -3085,7 +3197,11 @@
     "hot": "no",
     "hide": "no",
     "order": 138,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16491532",
@@ -3102,7 +3218,11 @@
     "hot": "no",
     "hide": "no",
     "order": 139,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16491533",
@@ -3119,7 +3239,11 @@
     "hot": "no",
     "hide": "no",
     "order": 140,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17184374",
@@ -3136,7 +3260,11 @@
     "hot": "no",
     "hide": "no",
     "order": 141,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823440",
@@ -3153,7 +3281,11 @@
     "hot": "no",
     "hide": "no",
     "order": 142,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823446",
@@ -3170,7 +3302,11 @@
     "hot": "no",
     "hide": "no",
     "order": 143,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823458",
@@ -3187,7 +3323,11 @@
     "hot": "no",
     "hide": "no",
     "order": 144,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823461",
@@ -3204,7 +3344,11 @@
     "hot": "no",
     "hide": "no",
     "order": 145,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823640",
@@ -3221,7 +3365,11 @@
     "hot": "no",
     "hide": "no",
     "order": 146,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823661",
@@ -3238,7 +3386,11 @@
     "hot": "no",
     "hide": "no",
     "order": 147,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823538",
@@ -3255,7 +3407,11 @@
     "hot": "no",
     "hide": "no",
     "order": 148,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17060664",
@@ -3272,7 +3428,11 @@
     "hot": "no",
     "hide": "no",
     "order": 149,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823435",
@@ -3289,7 +3449,11 @@
     "hot": "no",
     "hide": "no",
     "order": 150,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823449",
@@ -3306,7 +3470,11 @@
     "hot": "no",
     "hide": "no",
     "order": 151,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823470",
@@ -3323,7 +3491,11 @@
     "hot": "no",
     "hide": "no",
     "order": 152,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823474",
@@ -3340,7 +3512,11 @@
     "hot": "no",
     "hide": "no",
     "order": 153,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823480",
@@ -3357,7 +3533,11 @@
     "hot": "no",
     "hide": "no",
     "order": 154,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823612",
@@ -3374,7 +3554,11 @@
     "hot": "no",
     "hide": "no",
     "order": 155,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823501",
@@ -3391,7 +3575,11 @@
     "hot": "no",
     "hide": "no",
     "order": 156,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823507",
@@ -3408,7 +3596,11 @@
     "hot": "no",
     "hide": "no",
     "order": 157,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823643",
@@ -3425,7 +3617,11 @@
     "hot": "no",
     "hide": "no",
     "order": 158,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823650",
@@ -3442,7 +3638,11 @@
     "hot": "no",
     "hide": "no",
     "order": 159,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823528",
@@ -3459,7 +3659,11 @@
     "hot": "no",
     "hide": "no",
     "order": 160,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17584868",
@@ -3476,7 +3680,11 @@
     "hot": "no",
     "hide": "no",
     "order": 161,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17184375",
@@ -3493,7 +3701,11 @@
     "hot": "no",
     "hide": "no",
     "order": 162,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17830582",
@@ -3510,7 +3722,11 @@
     "hot": "no",
     "hide": "no",
     "order": 163,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823436",
@@ -3527,7 +3743,11 @@
     "hot": "no",
     "hide": "no",
     "order": 164,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823455",
@@ -3544,7 +3764,11 @@
     "hot": "no",
     "hide": "no",
     "order": 165,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823481",
@@ -3561,7 +3785,11 @@
     "hot": "no",
     "hide": "no",
     "order": 166,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823613",
@@ -3578,7 +3806,11 @@
     "hot": "no",
     "hide": "no",
     "order": 167,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823626",
@@ -3595,7 +3827,11 @@
     "hot": "no",
     "hide": "no",
     "order": 168,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823632",
@@ -3612,7 +3848,11 @@
     "hot": "no",
     "hide": "no",
     "order": 169,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823498",
@@ -3629,7 +3869,11 @@
     "hot": "no",
     "hide": "no",
     "order": 170,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823504",
@@ -3646,7 +3890,11 @@
     "hot": "no",
     "hide": "no",
     "order": 171,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823637",
@@ -3663,7 +3911,11 @@
     "hot": "no",
     "hide": "no",
     "order": 172,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823646",
@@ -3680,7 +3932,11 @@
     "hot": "no",
     "hide": "no",
     "order": 173,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823685",
@@ -3697,7 +3953,11 @@
     "hot": "no",
     "hide": "no",
     "order": 174,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823525",
@@ -3714,7 +3974,11 @@
     "hot": "no",
     "hide": "no",
     "order": 175,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17166087",
@@ -3731,7 +3995,11 @@
     "hot": "no",
     "hide": "no",
     "order": 176,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17051015",
@@ -3748,7 +4016,11 @@
     "hot": "no",
     "hide": "no",
     "order": 177,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17051018",
@@ -3765,7 +4037,11 @@
     "hot": "no",
     "hide": "no",
     "order": 178,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17830579",
@@ -3782,7 +4058,11 @@
     "hot": "no",
     "hide": "no",
     "order": 179,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823452",
@@ -3799,7 +4079,11 @@
     "hot": "no",
     "hide": "no",
     "order": 180,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823467",
@@ -3816,7 +4100,11 @@
     "hot": "no",
     "hide": "no",
     "order": 181,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823475",
@@ -3833,7 +4121,11 @@
     "hot": "no",
     "hide": "no",
     "order": 182,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823627",
@@ -3850,7 +4142,11 @@
     "hot": "no",
     "hide": "no",
     "order": 183,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823633",
@@ -3867,7 +4163,11 @@
     "hot": "no",
     "hide": "no",
     "order": 184,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823489",
@@ -3884,7 +4184,11 @@
     "hot": "no",
     "hide": "no",
     "order": 185,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823492",
@@ -3901,7 +4205,11 @@
     "hot": "no",
     "hide": "no",
     "order": 186,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823651",
@@ -3918,7 +4226,11 @@
     "hot": "no",
     "hide": "no",
     "order": 187,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823656",
@@ -3935,7 +4247,11 @@
     "hot": "no",
     "hide": "no",
     "order": 188,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823657",
@@ -3952,7 +4268,11 @@
     "hot": "no",
     "hide": "no",
     "order": 189,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823683",
@@ -3969,7 +4289,11 @@
     "hot": "no",
     "hide": "no",
     "order": 190,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823522",
@@ -3986,7 +4310,11 @@
     "hot": "no",
     "hide": "no",
     "order": 191,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16722610",
@@ -4003,7 +4331,11 @@
     "hot": "no",
     "hide": "no",
     "order": 192,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16722636",
@@ -4020,7 +4352,11 @@
     "hot": "no",
     "hide": "no",
     "order": 193,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16830147",
@@ -4037,7 +4373,11 @@
     "hot": "no",
     "hide": "no",
     "order": 194,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16830150",
@@ -4054,7 +4394,11 @@
     "hot": "no",
     "hide": "no",
     "order": 195,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17111622",
@@ -4071,7 +4415,11 @@
     "hot": "no",
     "hide": "no",
     "order": 196,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17111623",
@@ -4088,7 +4436,11 @@
     "hot": "no",
     "hide": "no",
     "order": 197,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17843073",
@@ -4105,7 +4457,11 @@
     "hot": "no",
     "hide": "no",
     "order": 198,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17833831",
@@ -4122,7 +4478,11 @@
     "hot": "no",
     "hide": "no",
     "order": 199,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17060665",
@@ -4139,7 +4499,11 @@
     "hot": "no",
     "hide": "no",
     "order": 200,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17051014",
@@ -4156,7 +4520,11 @@
     "hot": "no",
     "hide": "no",
     "order": 201,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17051019",
@@ -4173,7 +4541,11 @@
     "hot": "no",
     "hide": "no",
     "order": 202,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17543144",
@@ -4190,7 +4562,11 @@
     "hot": "no",
     "hide": "no",
     "order": 203,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17543146",
@@ -4207,7 +4583,11 @@
     "hot": "no",
     "hide": "no",
     "order": 204,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17543145",
@@ -4224,7 +4604,11 @@
     "hot": "no",
     "hide": "no",
     "order": 205,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17543297",
@@ -4241,7 +4625,11 @@
     "hot": "no",
     "hide": "no",
     "order": 206,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17543296",
@@ -4258,7 +4646,11 @@
     "hot": "no",
     "hide": "no",
     "order": 207,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17584876",
@@ -4275,7 +4667,11 @@
     "hot": "no",
     "hide": "no",
     "order": 208,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17584874",
@@ -4292,7 +4688,11 @@
     "hot": "no",
     "hide": "no",
     "order": 209,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17584875",
@@ -4309,7 +4709,11 @@
     "hot": "no",
     "hide": "no",
     "order": 210,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17830584",
@@ -4326,7 +4730,11 @@
     "hot": "no",
     "hide": "no",
     "order": 211,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16474121",
@@ -4343,7 +4751,11 @@
     "hot": "no",
     "hide": "no",
     "order": 212,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17183805",
@@ -4360,7 +4772,11 @@
     "hot": "no",
     "hide": "no",
     "order": 213,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17183803",
@@ -4377,7 +4793,11 @@
     "hot": "no",
     "hide": "no",
     "order": 214,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17183806",
@@ -4394,7 +4814,11 @@
     "hot": "no",
     "hide": "no",
     "order": 215,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17183804",
@@ -4411,7 +4835,11 @@
     "hot": "no",
     "hide": "no",
     "order": 216,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17736421",
@@ -4428,7 +4856,11 @@
     "hot": "no",
     "hide": "no",
     "order": 217,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17736447",
@@ -4445,7 +4877,11 @@
     "hot": "no",
     "hide": "no",
     "order": 218,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17736497",
@@ -4462,7 +4898,11 @@
     "hot": "no",
     "hide": "no",
     "order": 219,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16943204",
@@ -4479,7 +4919,11 @@
     "hot": "no",
     "hide": "no",
     "order": 220,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16830153",
@@ -4496,7 +4940,11 @@
     "hot": "no",
     "hide": "no",
     "order": 221,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823443",
@@ -4513,7 +4961,11 @@
     "hot": "no",
     "hide": "no",
     "order": 222,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823464",
@@ -4530,7 +4982,11 @@
     "hot": "no",
     "hide": "no",
     "order": 223,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823486",
@@ -4547,7 +5003,11 @@
     "hot": "no",
     "hide": "no",
     "order": 224,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823495",
@@ -4564,7 +5024,11 @@
     "hot": "no",
     "hide": "no",
     "order": 225,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823664",
@@ -4581,7 +5045,11 @@
     "hot": "no",
     "hide": "no",
     "order": 226,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823667",
@@ -4598,7 +5066,11 @@
     "hot": "no",
     "hide": "no",
     "order": 227,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823677",
@@ -4615,7 +5087,11 @@
     "hot": "no",
     "hide": "no",
     "order": 228,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823518",
@@ -4632,7 +5108,11 @@
     "hot": "no",
     "hide": "no",
     "order": 229,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823517",
@@ -4649,7 +5129,11 @@
     "hot": "no",
     "hide": "no",
     "order": 230,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823532",
@@ -4666,7 +5150,11 @@
     "hot": "no",
     "hide": "no",
     "order": 231,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823539",
@@ -4683,7 +5171,11 @@
     "hot": "no",
     "hide": "no",
     "order": 232,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17166090",
@@ -4700,7 +5192,11 @@
     "hot": "no",
     "hide": "no",
     "order": 233,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16747366",
@@ -4717,7 +5213,11 @@
     "hot": "no",
     "hide": "no",
     "order": 234,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16830895",
@@ -4734,7 +5234,11 @@
     "hot": "no",
     "hide": "no",
     "order": 235,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17830585",
@@ -4751,7 +5255,11 @@
     "hot": "no",
     "hide": "no",
     "order": 236,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17736539",
@@ -4768,7 +5276,11 @@
     "hot": "no",
     "hide": "no",
     "order": 237,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17736543",
@@ -4785,7 +5297,11 @@
     "hot": "no",
     "hide": "no",
     "order": 238,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17807347",
@@ -4802,7 +5318,11 @@
     "hot": "no",
     "hide": "no",
     "order": 239,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16389781",
@@ -4819,7 +5339,11 @@
     "hot": "no",
     "hide": "no",
     "order": 240,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17060667",
@@ -4836,7 +5360,11 @@
     "hot": "no",
     "hide": "no",
     "order": 241,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17051020",
@@ -4853,7 +5381,11 @@
     "hot": "no",
     "hide": "no",
     "order": 242,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823441",
@@ -4870,7 +5402,11 @@
     "hot": "no",
     "hide": "no",
     "order": 243,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823447",
@@ -4887,7 +5423,11 @@
     "hot": "no",
     "hide": "no",
     "order": 244,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823459",
@@ -4904,7 +5444,11 @@
     "hot": "no",
     "hide": "no",
     "order": 245,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823471",
@@ -4921,7 +5465,11 @@
     "hot": "no",
     "hide": "no",
     "order": 246,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823614",
@@ -4938,7 +5486,11 @@
     "hot": "no",
     "hide": "no",
     "order": 247,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823502",
@@ -4955,7 +5507,11 @@
     "hot": "no",
     "hide": "no",
     "order": 248,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823508",
@@ -4972,7 +5528,11 @@
     "hot": "no",
     "hide": "no",
     "order": 249,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823644",
@@ -4989,7 +5549,11 @@
     "hot": "no",
     "hide": "no",
     "order": 250,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823647",
@@ -5006,7 +5570,11 @@
     "hot": "no",
     "hide": "no",
     "order": 251,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823662",
@@ -5023,7 +5591,11 @@
     "hot": "no",
     "hide": "no",
     "order": 252,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823671",
@@ -5040,7 +5612,11 @@
     "hot": "no",
     "hide": "no",
     "order": 253,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823510",
@@ -5057,7 +5633,11 @@
     "hot": "no",
     "hide": "no",
     "order": 254,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16476379",
@@ -5074,7 +5654,11 @@
     "hot": "no",
     "hide": "no",
     "order": 255,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16738401",
@@ -5091,7 +5675,11 @@
     "hot": "no",
     "hide": "no",
     "order": 256,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17012426",
@@ -5108,7 +5696,11 @@
     "hot": "no",
     "hide": "no",
     "order": 257,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17012422",
@@ -5125,7 +5717,11 @@
     "hot": "no",
     "hide": "no",
     "order": 258,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17012421",
@@ -5142,7 +5738,11 @@
     "hot": "no",
     "hide": "no",
     "order": 259,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17012423",
@@ -5159,7 +5759,11 @@
     "hot": "no",
     "hide": "no",
     "order": 260,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17012425",
@@ -5176,7 +5780,11 @@
     "hot": "no",
     "hide": "no",
     "order": 261,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17012424",
@@ -5193,7 +5801,11 @@
     "hot": "no",
     "hide": "no",
     "order": 262,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17830586",
@@ -5210,7 +5822,11 @@
     "hot": "no",
     "hide": "no",
     "order": 263,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16460572",
@@ -5227,7 +5843,11 @@
     "hot": "no",
     "hide": "no",
     "order": 264,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16476573",
@@ -5244,7 +5864,11 @@
     "hot": "no",
     "hide": "no",
     "order": 265,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16476572",
@@ -5261,7 +5885,11 @@
     "hot": "no",
     "hide": "no",
     "order": 266,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17047924",
@@ -5278,7 +5906,11 @@
     "hot": "no",
     "hide": "no",
     "order": 267,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16474124",
@@ -5295,7 +5927,11 @@
     "hot": "no",
     "hide": "no",
     "order": 268,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17836592",
@@ -5312,7 +5948,11 @@
     "hot": "no",
     "hide": "no",
     "order": 269,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17736402",
@@ -5329,7 +5969,11 @@
     "hot": "no",
     "hide": "no",
     "order": 270,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17736464",
@@ -5346,7 +5990,11 @@
     "hot": "no",
     "hide": "no",
     "order": 271,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17736506",
@@ -5363,7 +6011,11 @@
     "hot": "no",
     "hide": "no",
     "order": 272,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823423",
@@ -5380,7 +6032,11 @@
     "hot": "no",
     "hide": "no",
     "order": 273,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823437",
@@ -5397,7 +6053,11 @@
     "hot": "no",
     "hide": "no",
     "order": 274,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823450",
@@ -5414,7 +6074,11 @@
     "hot": "no",
     "hide": "no",
     "order": 275,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823482",
@@ -5431,7 +6095,11 @@
     "hot": "no",
     "hide": "no",
     "order": 276,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823615",
@@ -5448,7 +6116,11 @@
     "hot": "no",
     "hide": "no",
     "order": 277,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823620",
@@ -5465,7 +6137,11 @@
     "hot": "no",
     "hide": "no",
     "order": 278,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823505",
@@ -5482,7 +6158,11 @@
     "hot": "no",
     "hide": "no",
     "order": 279,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823638",
@@ -5499,7 +6179,11 @@
     "hot": "no",
     "hide": "no",
     "order": 280,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823672",
@@ -5516,7 +6200,11 @@
     "hot": "no",
     "hide": "no",
     "order": 281,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823511",
@@ -5533,7 +6221,11 @@
     "hot": "no",
     "hide": "no",
     "order": 282,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823529",
@@ -5550,7 +6242,11 @@
     "hot": "no",
     "hide": "no",
     "order": 283,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16460578",
@@ -5567,7 +6263,11 @@
     "hot": "no",
     "hide": "no",
     "order": 284,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16476574",
@@ -5584,7 +6284,11 @@
     "hot": "no",
     "hide": "no",
     "order": 285,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16389774",
@@ -5601,7 +6305,11 @@
     "hot": "no",
     "hide": "no",
     "order": 286,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16828269",
@@ -5618,7 +6326,11 @@
     "hot": "no",
     "hide": "no",
     "order": 287,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16943202",
@@ -5635,7 +6347,11 @@
     "hot": "no",
     "hide": "no",
     "order": 288,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16943207",
@@ -5652,7 +6368,11 @@
     "hot": "no",
     "hide": "no",
     "order": 289,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16722605",
@@ -5669,7 +6389,11 @@
     "hot": "no",
     "hide": "no",
     "order": 290,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17111624",
@@ -5686,7 +6410,11 @@
     "hot": "no",
     "hide": "no",
     "order": 291,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17111625",
@@ -5703,7 +6431,11 @@
     "hot": "no",
     "hide": "no",
     "order": 292,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17111626",
@@ -5720,7 +6452,11 @@
     "hot": "no",
     "hide": "no",
     "order": 293,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16747362",
@@ -5737,7 +6473,11 @@
     "hot": "no",
     "hide": "no",
     "order": 294,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16989094",
@@ -5754,7 +6494,11 @@
     "hot": "no",
     "hide": "no",
     "order": 295,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16989093",
@@ -5771,7 +6515,11 @@
     "hot": "no",
     "hide": "no",
     "order": 296,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16872831",
@@ -5788,7 +6536,11 @@
     "hot": "no",
     "hide": "no",
     "order": 297,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16860711",
@@ -5805,7 +6557,11 @@
     "hot": "no",
     "hide": "no",
     "order": 298,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16484110",
@@ -5822,7 +6578,11 @@
     "hot": "no",
     "hide": "no",
     "order": 299,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16607049",
@@ -5839,7 +6599,11 @@
     "hot": "no",
     "hide": "no",
     "order": 300,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17826486",
@@ -5856,7 +6620,11 @@
     "hot": "no",
     "hide": "no",
     "order": 301,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17047921",
@@ -5873,7 +6641,11 @@
     "hot": "no",
     "hide": "no",
     "order": 302,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17643941",
@@ -5890,7 +6662,11 @@
     "hot": "no",
     "hide": "no",
     "order": 303,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17644302",
@@ -5907,7 +6683,11 @@
     "hot": "no",
     "hide": "no",
     "order": 304,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17644321",
@@ -5924,7 +6704,11 @@
     "hot": "no",
     "hide": "no",
     "order": 305,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17544731",
@@ -5941,7 +6725,11 @@
     "hot": "no",
     "hide": "no",
     "order": 306,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17692118",
@@ -5958,7 +6746,11 @@
     "hot": "no",
     "hide": "no",
     "order": 307,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16828271",
@@ -5975,7 +6767,11 @@
     "hot": "no",
     "hide": "no",
     "order": 308,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17834495",
@@ -5992,7 +6788,11 @@
     "hot": "no",
     "hide": "no",
     "order": 309,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17834492",
@@ -6009,7 +6809,11 @@
     "hot": "no",
     "hide": "no",
     "order": 310,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17834488",
@@ -6026,7 +6830,11 @@
     "hot": "no",
     "hide": "no",
     "order": 311,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17836596",
@@ -6043,7 +6851,11 @@
     "hot": "no",
     "hide": "no",
     "order": 312,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17836595",
@@ -6060,7 +6872,11 @@
     "hot": "no",
     "hide": "no",
     "order": 313,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17836590",
@@ -6077,7 +6893,11 @@
     "hot": "no",
     "hide": "no",
     "order": 314,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17060668",
@@ -6094,7 +6914,11 @@
     "hot": "no",
     "hide": "no",
     "order": 315,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16830156",
@@ -6111,7 +6935,11 @@
     "hot": "no",
     "hide": "no",
     "order": 316,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16830159",
@@ -6128,7 +6956,11 @@
     "hot": "no",
     "hide": "no",
     "order": 317,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17111627",
@@ -6145,7 +6977,11 @@
     "hot": "no",
     "hide": "no",
     "order": 318,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16738399",
@@ -6162,7 +6998,11 @@
     "hot": "no",
     "hide": "no",
     "order": 319,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16989092",
@@ -6179,7 +7019,11 @@
     "hot": "no",
     "hide": "no",
     "order": 320,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17047922",
@@ -6196,7 +7040,11 @@
     "hot": "no",
     "hide": "no",
     "order": 321,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823438",
@@ -6213,7 +7061,11 @@
     "hot": "no",
     "hide": "no",
     "order": 322,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823456",
@@ -6230,7 +7082,11 @@
     "hot": "no",
     "hide": "no",
     "order": 323,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823468",
@@ -6247,7 +7103,11 @@
     "hot": "no",
     "hide": "no",
     "order": 324,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823483",
@@ -6264,7 +7124,11 @@
     "hot": "no",
     "hide": "no",
     "order": 325,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823634",
@@ -6281,7 +7145,11 @@
     "hot": "no",
     "hide": "no",
     "order": 326,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823635",
@@ -6298,7 +7166,11 @@
     "hot": "no",
     "hide": "no",
     "order": 327,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823490",
@@ -6315,7 +7187,11 @@
     "hot": "no",
     "hide": "no",
     "order": 328,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823493",
@@ -6332,7 +7208,11 @@
     "hot": "no",
     "hide": "no",
     "order": 329,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823658",
@@ -6349,7 +7229,11 @@
     "hot": "no",
     "hide": "no",
     "order": 330,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823665",
@@ -6366,7 +7250,11 @@
     "hot": "no",
     "hide": "no",
     "order": 331,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823687",
@@ -6383,7 +7271,11 @@
     "hot": "no",
     "hide": "no",
     "order": 332,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823526",
@@ -6400,7 +7292,11 @@
     "hot": "no",
     "hide": "no",
     "order": 333,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16460571",
@@ -6417,7 +7313,11 @@
     "hot": "no",
     "hide": "no",
     "order": 334,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16722606",
@@ -6434,7 +7334,11 @@
     "hot": "no",
     "hide": "no",
     "order": 335,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16830162",
@@ -6451,7 +7355,11 @@
     "hot": "no",
     "hide": "no",
     "order": 336,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16465793",
@@ -6468,7 +7376,11 @@
     "hot": "no",
     "hide": "no",
     "order": 337,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16460570",
@@ -6485,7 +7397,11 @@
     "hot": "no",
     "hide": "no",
     "order": 338,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16860712",
@@ -6502,7 +7418,11 @@
     "hot": "no",
     "hide": "no",
     "order": 339,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16860713",
@@ -6519,7 +7439,11 @@
     "hot": "no",
     "hide": "no",
     "order": 340,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16607051",
@@ -6536,7 +7460,11 @@
     "hot": "no",
     "hide": "no",
     "order": 341,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16607050",
@@ -6553,7 +7481,11 @@
     "hot": "no",
     "hide": "no",
     "order": 342,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16607056",
@@ -6570,7 +7502,11 @@
     "hot": "no",
     "hide": "no",
     "order": 343,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17135047",
@@ -6587,7 +7523,11 @@
     "hot": "no",
     "hide": "no",
     "order": 344,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16607053",
@@ -6604,7 +7544,11 @@
     "hot": "no",
     "hide": "no",
     "order": 345,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17010857",
@@ -6621,7 +7565,11 @@
     "hot": "no",
     "hide": "no",
     "order": 346,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16607057",
@@ -6638,7 +7586,11 @@
     "hot": "no",
     "hide": "no",
     "order": 347,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16607052",
@@ -6655,7 +7607,11 @@
     "hot": "no",
     "hide": "no",
     "order": 348,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16476576",
@@ -6672,7 +7628,11 @@
     "hot": "no",
     "hide": "no",
     "order": 349,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16476575",
@@ -6689,7 +7649,11 @@
     "hot": "no",
     "hide": "no",
     "order": 350,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16981836",
@@ -6706,7 +7670,11 @@
     "hot": "no",
     "hide": "no",
     "order": 351,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17175176",
@@ -6723,7 +7691,11 @@
     "hot": "no",
     "hide": "no",
     "order": 352,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17834497",
@@ -6740,7 +7712,11 @@
     "hot": "no",
     "hide": "no",
     "order": 353,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16722608",
@@ -6757,7 +7733,11 @@
     "hot": "no",
     "hide": "no",
     "order": 354,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17111789",
@@ -6774,7 +7754,11 @@
     "hot": "no",
     "hide": "no",
     "order": 355,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16474127",
@@ -6791,7 +7775,11 @@
     "hot": "no",
     "hide": "no",
     "order": 356,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16943200",
@@ -6808,7 +7796,11 @@
     "hot": "no",
     "hide": "no",
     "order": 357,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16738397",
@@ -6825,7 +7817,11 @@
     "hot": "no",
     "hide": "no",
     "order": 358,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17174631",
@@ -6842,7 +7838,11 @@
     "hot": "no",
     "hide": "no",
     "order": 359,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17736395",
@@ -6859,7 +7859,11 @@
     "hot": "no",
     "hide": "no",
     "order": 360,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17787905",
@@ -6876,7 +7880,11 @@
     "hot": "no",
     "hide": "no",
     "order": 361,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17736501",
@@ -6893,7 +7901,11 @@
     "hot": "no",
     "hide": "no",
     "order": 362,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823453",
@@ -6910,7 +7922,11 @@
     "hot": "no",
     "hide": "no",
     "order": 363,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823477",
@@ -6927,7 +7943,11 @@
     "hot": "no",
     "hide": "no",
     "order": 364,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823476",
@@ -6944,7 +7964,11 @@
     "hot": "no",
     "hide": "no",
     "order": 365,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823621",
@@ -6961,7 +7985,11 @@
     "hot": "no",
     "hide": "no",
     "order": 366,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823496",
@@ -6978,7 +8006,11 @@
     "hot": "no",
     "hide": "no",
     "order": 367,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823652",
@@ -6995,7 +8027,11 @@
     "hot": "no",
     "hide": "no",
     "order": 368,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823659",
@@ -7012,7 +8048,11 @@
     "hot": "no",
     "hide": "no",
     "order": 369,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823668",
@@ -7029,7 +8069,11 @@
     "hot": "no",
     "hide": "no",
     "order": 370,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823684",
@@ -7046,7 +8090,11 @@
     "hot": "no",
     "hide": "no",
     "order": 371,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823523",
@@ -7063,7 +8111,11 @@
     "hot": "no",
     "hide": "no",
     "order": 372,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823540",
@@ -7080,7 +8132,11 @@
     "hot": "no",
     "hide": "no",
     "order": 373,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16460574",
@@ -7097,7 +8153,11 @@
     "hot": "no",
     "hide": "no",
     "order": 374,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16476577",
@@ -7114,7 +8174,11 @@
     "hot": "no",
     "hide": "no",
     "order": 375,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17671691",
@@ -7131,7 +8195,11 @@
     "hot": "no",
     "hide": "no",
     "order": 376,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17587279",
@@ -7148,7 +8216,11 @@
     "hot": "no",
     "hide": "no",
     "order": 377,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17175178",
@@ -7165,7 +8237,11 @@
     "hot": "no",
     "hide": "no",
     "order": 378,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17834489",
@@ -7182,7 +8258,11 @@
     "hot": "no",
     "hide": "no",
     "order": 379,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17836594",
@@ -7199,7 +8279,11 @@
     "hot": "no",
     "hide": "no",
     "order": 380,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17836593",
@@ -7216,7 +8300,11 @@
     "hot": "no",
     "hide": "no",
     "order": 381,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16828273",
@@ -7233,7 +8321,11 @@
     "hot": "no",
     "hide": "no",
     "order": 382,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16722607",
@@ -7250,7 +8342,11 @@
     "hot": "no",
     "hide": "no",
     "order": 383,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17111629",
@@ -7267,7 +8363,11 @@
     "hot": "no",
     "hide": "no",
     "order": 384,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16989097",
@@ -7284,7 +8384,11 @@
     "hot": "no",
     "hide": "no",
     "order": 385,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17839166",
@@ -7301,7 +8405,11 @@
     "hot": "no",
     "hide": "no",
     "order": 386,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16860715",
@@ -7318,7 +8426,11 @@
     "hot": "no",
     "hide": "no",
     "order": 387,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16943203",
@@ -7335,7 +8447,11 @@
     "hot": "no",
     "hide": "no",
     "order": 388,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16830166",
@@ -7352,7 +8468,11 @@
     "hot": "no",
     "hide": "no",
     "order": 389,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16830169",
@@ -7369,7 +8489,11 @@
     "hot": "no",
     "hide": "no",
     "order": 390,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17174632",
@@ -7386,7 +8510,11 @@
     "hot": "no",
     "hide": "no",
     "order": 391,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17219398",
@@ -7403,7 +8531,11 @@
     "hot": "no",
     "hide": "no",
     "order": 392,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16460577",
@@ -7420,7 +8552,11 @@
     "hot": "no",
     "hide": "no",
     "order": 393,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16476380",
@@ -7437,7 +8573,11 @@
     "hot": "no",
     "hide": "no",
     "order": 394,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17111793",
@@ -7454,7 +8594,11 @@
     "hot": "no",
     "hide": "no",
     "order": 395,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17736548",
@@ -7471,7 +8615,11 @@
     "hot": "no",
     "hide": "no",
     "order": 396,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17736552",
@@ -7488,7 +8636,11 @@
     "hot": "no",
     "hide": "no",
     "order": 397,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823444",
@@ -7505,7 +8657,11 @@
     "hot": "no",
     "hide": "no",
     "order": 398,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823462",
@@ -7522,7 +8678,11 @@
     "hot": "no",
     "hide": "no",
     "order": 399,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823465",
@@ -7539,7 +8699,11 @@
     "hot": "no",
     "hide": "no",
     "order": 400,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823487",
@@ -7556,7 +8720,11 @@
     "hot": "no",
     "hide": "no",
     "order": 401,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823499",
@@ -7573,7 +8741,11 @@
     "hot": "no",
     "hide": "no",
     "order": 402,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823641",
@@ -7590,7 +8762,11 @@
     "hot": "no",
     "hide": "no",
     "order": 403,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823653",
@@ -7607,7 +8783,11 @@
     "hot": "no",
     "hide": "no",
     "order": 404,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823678",
@@ -7624,7 +8804,11 @@
     "hot": "no",
     "hide": "no",
     "order": 405,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823519",
@@ -7641,7 +8825,11 @@
     "hot": "no",
     "hide": "no",
     "order": 406,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823520",
@@ -7658,7 +8846,11 @@
     "hot": "no",
     "hide": "no",
     "order": 407,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823541",
@@ -7675,7 +8867,11 @@
     "hot": "no",
     "hide": "no",
     "order": 408,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17807350",
@@ -7692,7 +8888,11 @@
     "hot": "no",
     "hide": "no",
     "order": 409,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16981833",
@@ -7709,7 +8909,11 @@
     "hot": "no",
     "hide": "no",
     "order": 410,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17776685",
@@ -7726,7 +8930,11 @@
     "hot": "no",
     "hide": "no",
     "order": 411,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16943206",
@@ -7743,7 +8951,11 @@
     "hot": "no",
     "hide": "no",
     "order": 412,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17175022",
@@ -7760,7 +8972,11 @@
     "hot": "no",
     "hide": "no",
     "order": 413,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16474125",
@@ -7777,7 +8993,11 @@
     "hot": "no",
     "hide": "no",
     "order": 414,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17836591",
@@ -7794,7 +9014,11 @@
     "hot": "no",
     "hide": "no",
     "order": 415,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17736411",
@@ -7811,7 +9035,11 @@
     "hot": "no",
     "hide": "no",
     "order": 416,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17787909",
@@ -7828,7 +9056,11 @@
     "hot": "no",
     "hide": "no",
     "order": 417,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17736513",
@@ -7845,7 +9077,11 @@
     "hot": "no",
     "hide": "no",
     "order": 418,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16830173",
@@ -7862,7 +9098,11 @@
     "hot": "no",
     "hide": "no",
     "order": 419,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17012427",
@@ -7879,7 +9119,11 @@
     "hot": "no",
     "hide": "no",
     "order": 420,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17012428",
@@ -7896,7 +9140,11 @@
     "hot": "no",
     "hide": "no",
     "order": 421,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16822589",
@@ -7913,7 +9161,11 @@
     "hot": "no",
     "hide": "no",
     "order": 422,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16822591",
@@ -7930,7 +9182,11 @@
     "hot": "no",
     "hide": "no",
     "order": 423,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16822592",
@@ -7947,7 +9203,11 @@
     "hot": "no",
     "hide": "no",
     "order": 424,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16822594",
@@ -7964,7 +9224,11 @@
     "hot": "no",
     "hide": "no",
     "order": 425,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16822593",
@@ -7981,7 +9245,11 @@
     "hot": "no",
     "hide": "no",
     "order": 426,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16822596",
@@ -7998,7 +9266,11 @@
     "hot": "no",
     "hide": "no",
     "order": 427,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17651475",
@@ -8015,7 +9287,11 @@
     "hot": "no",
     "hide": "no",
     "order": 428,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17651473",
@@ -8032,7 +9308,11 @@
     "hot": "no",
     "hide": "no",
     "order": 429,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17651472",
@@ -8049,7 +9329,11 @@
     "hot": "no",
     "hide": "no",
     "order": 430,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17651474",
@@ -8066,7 +9350,11 @@
     "hot": "no",
     "hide": "no",
     "order": 431,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17843061",
@@ -8083,7 +9371,11 @@
     "hot": "no",
     "hide": "no",
     "order": 432,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16822595",
@@ -8100,7 +9392,11 @@
     "hot": "no",
     "hide": "no",
     "order": 433,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16822598",
@@ -8117,7 +9413,11 @@
     "hot": "no",
     "hide": "no",
     "order": 434,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17815595",
@@ -8134,7 +9434,11 @@
     "hot": "no",
     "hide": "no",
     "order": 435,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17815594",
@@ -8151,7 +9455,11 @@
     "hot": "no",
     "hide": "no",
     "order": 436,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16822597",
@@ -8168,7 +9476,11 @@
     "hot": "no",
     "hide": "no",
     "order": 437,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17815593",
@@ -8185,7 +9497,11 @@
     "hot": "no",
     "hide": "no",
     "order": 438,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16822600",
@@ -8202,7 +9518,11 @@
     "hot": "no",
     "hide": "no",
     "order": 439,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16822603",
@@ -8219,7 +9539,11 @@
     "hot": "no",
     "hide": "no",
     "order": 440,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16822602",
@@ -8236,7 +9560,11 @@
     "hot": "no",
     "hide": "no",
     "order": 441,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823429",
@@ -8253,7 +9581,11 @@
     "hot": "no",
     "hide": "no",
     "order": 442,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823617",
@@ -8270,7 +9602,11 @@
     "hot": "no",
     "hide": "no",
     "order": 443,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823616",
@@ -8287,7 +9623,11 @@
     "hot": "no",
     "hide": "no",
     "order": 444,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823622",
@@ -8304,7 +9644,11 @@
     "hot": "no",
     "hide": "no",
     "order": 445,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823430",
@@ -8321,7 +9665,11 @@
     "hot": "no",
     "hide": "no",
     "order": 446,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823673",
@@ -8338,7 +9686,11 @@
     "hot": "no",
     "hide": "no",
     "order": 447,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823679",
@@ -8355,7 +9707,11 @@
     "hot": "no",
     "hide": "no",
     "order": 448,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823512",
@@ -8372,7 +9728,11 @@
     "hot": "no",
     "hide": "no",
     "order": 449,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823533",
@@ -8389,7 +9749,11 @@
     "hot": "no",
     "hide": "no",
     "order": 450,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823542",
@@ -8406,7 +9770,11 @@
     "hot": "no",
     "hide": "no",
     "order": 451,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17736432",
@@ -8423,7 +9791,11 @@
     "hot": "no",
     "hide": "no",
     "order": 452,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17736478",
@@ -8440,7 +9812,11 @@
     "hot": "no",
     "hide": "no",
     "order": 453,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17807340",
@@ -8457,7 +9833,11 @@
     "hot": "no",
     "hide": "no",
     "order": 454,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823424",
@@ -8474,7 +9854,11 @@
     "hot": "no",
     "hide": "no",
     "order": 455,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823623",
@@ -8491,7 +9875,11 @@
     "hot": "no",
     "hide": "no",
     "order": 456,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823674",
@@ -8508,7 +9896,11 @@
     "hot": "no",
     "hide": "no",
     "order": 457,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823680",
@@ -8525,7 +9917,11 @@
     "hot": "no",
     "hide": "no",
     "order": 458,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823543",
@@ -8542,7 +9938,11 @@
     "hot": "no",
     "hide": "no",
     "order": 459,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17736435",
@@ -8559,7 +9959,11 @@
     "hot": "no",
     "hide": "no",
     "order": 460,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17787914",
@@ -8576,7 +9980,11 @@
     "hot": "no",
     "hide": "no",
     "order": 461,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17807343",
@@ -8593,7 +10001,11 @@
     "hot": "no",
     "hide": "no",
     "order": 462,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823425",
@@ -8610,7 +10022,11 @@
     "hot": "no",
     "hide": "no",
     "order": 463,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823629",
@@ -8627,7 +10043,11 @@
     "hot": "no",
     "hide": "no",
     "order": 464,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823628",
@@ -8644,7 +10064,11 @@
     "hot": "no",
     "hide": "no",
     "order": 465,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823513",
@@ -8661,7 +10085,11 @@
     "hot": "no",
     "hide": "no",
     "order": 466,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823549",
@@ -8678,7 +10106,11 @@
     "hot": "no",
     "hide": "no",
     "order": 467,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823548",
@@ -8695,7 +10127,11 @@
     "hot": "no",
     "hide": "no",
     "order": 468,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17543150",
@@ -8712,7 +10148,11 @@
     "hot": "no",
     "hide": "no",
     "order": 469,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17543147",
@@ -8729,7 +10169,11 @@
     "hot": "no",
     "hide": "no",
     "order": 470,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17736521",
@@ -8746,7 +10190,11 @@
     "hot": "no",
     "hide": "no",
     "order": 471,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17736526",
@@ -8763,7 +10211,11 @@
     "hot": "no",
     "hide": "no",
     "order": 472,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17736558",
@@ -8780,7 +10232,11 @@
     "hot": "no",
     "hide": "no",
     "order": 473,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17183811",
@@ -8797,7 +10253,11 @@
     "hot": "no",
     "hide": "no",
     "order": 474,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17183807",
@@ -8814,7 +10274,11 @@
     "hot": "no",
     "hide": "no",
     "order": 475,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17183809",
@@ -8831,7 +10295,11 @@
     "hot": "no",
     "hide": "no",
     "order": 476,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17183808",
@@ -8848,7 +10316,11 @@
     "hot": "no",
     "hide": "no",
     "order": 477,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17183810",
@@ -8865,7 +10337,11 @@
     "hot": "no",
     "hide": "no",
     "order": 478,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17183812",
@@ -8882,7 +10358,11 @@
     "hot": "no",
     "hide": "no",
     "order": 479,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17543149",
@@ -8899,7 +10379,11 @@
     "hot": "no",
     "hide": "no",
     "order": 480,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17571134",
@@ -8916,7 +10400,11 @@
     "hot": "no",
     "hide": "no",
     "order": 481,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17571117",
@@ -8933,7 +10421,11 @@
     "hot": "no",
     "hide": "no",
     "order": 482,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17571135",
@@ -8950,7 +10442,11 @@
     "hot": "no",
     "hide": "no",
     "order": 483,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17736565",
@@ -8967,7 +10463,11 @@
     "hot": "no",
     "hide": "no",
     "order": 484,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17653591",
@@ -8984,7 +10484,11 @@
     "hot": "no",
     "hide": "no",
     "order": 485,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17571136",
@@ -9001,7 +10505,11 @@
     "hot": "no",
     "hide": "no",
     "order": 486,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17810660",
@@ -9018,7 +10526,11 @@
     "hot": "no",
     "hide": "no",
     "order": 487,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823431",
@@ -9035,7 +10547,11 @@
     "hot": "no",
     "hide": "no",
     "order": 488,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17823544",
@@ -9052,7 +10568,11 @@
     "hot": "no",
     "hide": "no",
     "order": 489,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17571115",
@@ -9069,7 +10589,11 @@
     "hot": "no",
     "hide": "no",
     "order": 490,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17517266",
@@ -9086,7 +10610,11 @@
     "hot": "no",
     "hide": "no",
     "order": 491,
-    "channels": []
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17846005",
