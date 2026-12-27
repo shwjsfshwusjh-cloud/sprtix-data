@@ -709,6 +709,91 @@
     ]
   },
   {
+    "id": "mp_sofascore_17845692",
+    "sport": "table-tennis",
+    "league": "Liga Pro",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/15006/image",
+    "team1": "Ledyaev E.",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/1158334/image",
+    "team2": "Chernov V.",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/353670/image",
+    "start": "2026-12-27T01:00:00Z",
+    "duration": 294,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 31,
+    "channels": []
+  },
+  {
+    "id": "mp_sofascore_17844369",
+    "sport": "table-tennis",
+    "league": "Setka Cup",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/15004/image",
+    "team1": "Tebenko Y.",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/354554/image",
+    "team2": "Kantarevych D.",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/1158276/image",
+    "start": "2026-12-27T03:30:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 32,
+    "channels": []
+  },
+  {
+    "id": "mp_sofascore_17845984",
+    "sport": "table-tennis",
+    "league": "TT Elite Series",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/19041/image",
+    "team1": "Kocik T.",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/1246833/image",
+    "team2": "Fomin A.",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/1123187/image",
+    "start": "2026-12-27T03:35:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 33,
+    "channels": []
+  },
+  {
+    "id": "mp_sofascore_17849596",
+    "sport": "table-tennis",
+    "league": "TT Elite Series",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/19041/image",
+    "team1": "Adamus P.",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/493715/image",
+    "team2": "Jesiek J.",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/1138224/image",
+    "start": "2026-12-27T03:45:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 34,
+    "channels": []
+  },
+  {
+    "id": "mp_sofascore_17849597",
+    "sport": "table-tennis",
+    "league": "TT Elite Series",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/19041/image",
+    "team1": "Skorupa J.",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/510815/image",
+    "team2": "Warzecha M.",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/462049/image",
+    "start": "2026-12-27T03:45:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 35,
+    "channels": []
+  },
+  {
     "id": "mp_sofascore_16741124",
     "sport": "cricket",
     "league": "India Women in South Africa, 3 T20I Series",
@@ -722,7 +807,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 31,
+    "order": 36,
     "channels": []
   },
   {
@@ -739,7 +824,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 32,
+    "order": 37,
     "channels": []
   },
   {
@@ -756,7 +841,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 33,
+    "order": 38,
     "channels": []
   },
   {
@@ -773,7 +858,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 34,
+    "order": 39,
     "channels": []
   },
   {
@@ -790,7 +875,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 35,
+    "order": 40,
     "channels": []
   },
   {
@@ -807,7 +892,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 36,
+    "order": 41,
     "channels": []
   },
   {
@@ -824,7 +909,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 37,
+    "order": 42,
     "channels": []
   },
   {
@@ -841,7 +926,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 38,
+    "order": 43,
     "channels": []
   },
   {
@@ -858,7 +943,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 39,
+    "order": 44,
     "channels": []
   },
   {
@@ -875,7 +960,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 40,
+    "order": 45,
     "channels": []
   },
   {
@@ -892,7 +977,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 41,
+    "order": 46,
     "channels": []
   },
   {
@@ -909,7 +994,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 42,
+    "order": 47,
     "channels": []
   },
   {
@@ -926,7 +1011,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 43,
+    "order": 48,
     "channels": []
   },
   {
@@ -943,7 +1028,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 44,
+    "order": 49,
     "channels": []
   },
   {
@@ -960,7 +1045,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 45,
+    "order": 50,
     "channels": []
   },
   {
@@ -977,7 +1062,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 46,
+    "order": 51,
     "channels": [
       "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
     ]
@@ -996,7 +1081,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 47,
+    "order": 52,
     "channels": [
       "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
     ]
@@ -1015,7 +1100,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 48,
+    "order": 53,
     "channels": [
       "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
     ]
@@ -1034,7 +1119,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 49,
+    "order": 54,
     "channels": [
       "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
     ]
@@ -1053,7 +1138,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 50,
+    "order": 55,
     "channels": []
   },
   {
@@ -1070,7 +1155,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 51,
+    "order": 56,
     "channels": []
   },
   {
@@ -1087,7 +1172,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 52,
+    "order": 57,
     "channels": []
   },
   {
@@ -1104,7 +1189,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 53,
+    "order": 58,
     "channels": []
   },
   {
@@ -1121,7 +1206,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 54,
+    "order": 59,
     "channels": [
       "Server 1 | https://amg00477-samsungelectron-worldpokertour-samsunguk-81igb.amagi.tv/playlist/amg00477-samsungelectron-worldpokertour-samsunguk/playlist.m3u8",
       "Server 2 | https://cdn.rabta.stream/M-Sports/index.m3u8"
@@ -1141,7 +1226,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 55,
+    "order": 60,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1168,7 +1253,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 56,
+    "order": 61,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1195,7 +1280,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 57,
+    "order": 62,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1222,7 +1307,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 58,
+    "order": 63,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1249,7 +1334,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 59,
+    "order": 64,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1276,7 +1361,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 60,
+    "order": 65,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1303,7 +1388,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 61,
+    "order": 66,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1330,7 +1415,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 62,
+    "order": 67,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1357,7 +1442,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 63,
+    "order": 68,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1384,7 +1469,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 64,
+    "order": 69,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1411,7 +1496,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 65,
+    "order": 70,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1438,7 +1523,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 66,
+    "order": 71,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1465,7 +1550,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 67,
+    "order": 72,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1492,7 +1577,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 68,
+    "order": 73,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1519,7 +1604,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 69,
+    "order": 74,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1546,7 +1631,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 70,
+    "order": 75,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1573,7 +1658,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 71,
+    "order": 76,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1600,7 +1685,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 72,
+    "order": 77,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1627,7 +1712,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 73,
+    "order": 78,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1654,7 +1739,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 74,
+    "order": 79,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1681,7 +1766,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 75,
+    "order": 80,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1708,7 +1793,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 76,
+    "order": 81,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1735,7 +1820,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 77,
+    "order": 82,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1762,7 +1847,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 78,
+    "order": 83,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1789,7 +1874,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 79,
+    "order": 84,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1816,7 +1901,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 80,
+    "order": 85,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1843,7 +1928,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 81,
+    "order": 86,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1870,7 +1955,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 82,
+    "order": 87,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1897,7 +1982,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 83,
+    "order": 88,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1924,7 +2009,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 84,
+    "order": 89,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1951,7 +2036,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 85,
+    "order": 90,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -1978,7 +2063,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 86,
+    "order": 91,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2005,7 +2090,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 87,
+    "order": 92,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2032,7 +2117,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 88,
+    "order": 93,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2059,7 +2144,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 89,
+    "order": 94,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2086,7 +2171,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 90,
+    "order": 95,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2113,7 +2198,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 91,
+    "order": 96,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2140,7 +2225,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 92,
+    "order": 97,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2167,7 +2252,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 93,
+    "order": 98,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2194,7 +2279,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 94,
+    "order": 99,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2221,7 +2306,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 95,
+    "order": 100,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2248,7 +2333,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 96,
+    "order": 101,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2275,7 +2360,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 97,
+    "order": 102,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2302,7 +2387,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 98,
+    "order": 103,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -2329,7 +2414,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 99,
+    "order": 104,
     "channels": []
   },
   {
@@ -2346,7 +2431,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 100,
+    "order": 105,
     "channels": []
   },
   {
@@ -2363,7 +2448,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 101,
+    "order": 106,
     "channels": []
   },
   {
@@ -2380,7 +2465,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 102,
+    "order": 107,
     "channels": []
   },
   {
@@ -2397,7 +2482,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 103,
+    "order": 108,
     "channels": []
   },
   {
@@ -2414,7 +2499,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 104,
+    "order": 109,
     "channels": []
   },
   {
@@ -2431,7 +2516,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 105,
+    "order": 110,
     "channels": []
   },
   {
@@ -2448,7 +2533,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 106,
+    "order": 111,
     "channels": []
   },
   {
@@ -2465,7 +2550,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 107,
+    "order": 112,
     "channels": []
   },
   {
@@ -2482,7 +2567,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 108,
+    "order": 113,
     "channels": [
       "Server 6 | https://live.msnetworks.net/a-sports/master.m3u8"
     ]
@@ -2501,7 +2586,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 109,
+    "order": 114,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2522,7 +2607,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 110,
+    "order": 115,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2543,7 +2628,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 111,
+    "order": 116,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2564,7 +2649,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 112,
+    "order": 117,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2585,7 +2670,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 113,
+    "order": 118,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2606,7 +2691,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 114,
+    "order": 119,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2627,7 +2712,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 115,
+    "order": 120,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2648,7 +2733,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 116,
+    "order": 121,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2669,7 +2754,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 117,
+    "order": 122,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2690,7 +2775,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 118,
+    "order": 123,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2711,7 +2796,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 119,
+    "order": 124,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2732,7 +2817,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 120,
+    "order": 125,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2753,7 +2838,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 121,
+    "order": 126,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2774,7 +2859,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 122,
+    "order": 127,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2795,7 +2880,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 123,
+    "order": 128,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2816,7 +2901,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 124,
+    "order": 129,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2837,7 +2922,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 125,
+    "order": 130,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2858,7 +2943,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 126,
+    "order": 131,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2879,7 +2964,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 127,
+    "order": 132,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2900,7 +2985,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 128,
+    "order": 133,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2921,7 +3006,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 129,
+    "order": 134,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2942,7 +3027,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 130,
+    "order": 135,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2963,7 +3048,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 131,
+    "order": 136,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2984,7 +3069,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 132,
+    "order": 137,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3005,7 +3090,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 133,
+    "order": 138,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3026,7 +3111,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 134,
+    "order": 139,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3047,7 +3132,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 135,
+    "order": 140,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3068,7 +3153,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 136,
+    "order": 141,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3089,7 +3174,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 137,
+    "order": 142,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3110,7 +3195,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 138,
+    "order": 143,
     "channels": [
       "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4661twuxkd/out/v1/de5ff57ba6704b69a4da5335b3d8c8ad/cenc.mpd | ClearKey=8570f90006244c0f8f617324c1b4a70d:d9e8b280e34dc13ed574a7d64c4dc531",
       "Server 2 | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&ClearKey=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
@@ -3134,7 +3219,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 139,
+    "order": 144,
     "channels": [
       "SKY GOLF FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/out/v1/e7aec5bb76ba477b8c5a59213af465ad/cenc.mpd | ClearKey=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a",
       "SKY GOLF ALT | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/out/v1/369f8b2194004b5192c0c8e6a22822bf/cenc.mpd | ClearKey=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a",
@@ -3155,7 +3240,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 140,
+    "order": 145,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3176,7 +3261,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 141,
+    "order": 146,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3197,7 +3282,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 142,
+    "order": 147,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3218,7 +3303,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 143,
+    "order": 148,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3239,7 +3324,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 144,
+    "order": 149,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3260,7 +3345,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 145,
+    "order": 150,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3281,7 +3366,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 146,
+    "order": 151,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3302,7 +3387,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 147,
+    "order": 152,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -3329,7 +3414,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 148,
+    "order": 153,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -3356,7 +3441,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 149,
+    "order": 154,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -3383,7 +3468,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 150,
+    "order": 155,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -3410,7 +3495,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 151,
+    "order": 156,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -3437,7 +3522,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 152,
+    "order": 157,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -3464,7 +3549,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 153,
+    "order": 158,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -3491,7 +3576,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 154,
+    "order": 159,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -3518,7 +3603,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 155,
+    "order": 160,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -3545,7 +3630,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 156,
+    "order": 161,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -3572,7 +3657,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 157,
+    "order": 162,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -3599,7 +3684,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 158,
+    "order": 163,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -3626,7 +3711,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 159,
+    "order": 164,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -3653,7 +3738,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 160,
+    "order": 165,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -3680,7 +3765,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 161,
+    "order": 166,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -3707,7 +3792,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 162,
+    "order": 167,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -3734,7 +3819,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 163,
+    "order": 168,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -3761,7 +3846,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 164,
+    "order": 169,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -3788,7 +3873,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 165,
+    "order": 170,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -3815,7 +3900,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 166,
+    "order": 171,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -3842,7 +3927,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 167,
+    "order": 172,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -3869,7 +3954,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 168,
+    "order": 173,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -3896,7 +3981,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 169,
+    "order": 174,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -3923,7 +4008,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 170,
+    "order": 175,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -3950,7 +4035,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 171,
+    "order": 176,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -3977,7 +4062,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 172,
+    "order": 177,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -4004,7 +4089,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 173,
+    "order": 178,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -4031,7 +4116,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 174,
+    "order": 179,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -4058,7 +4143,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 175,
+    "order": 180,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -4085,7 +4170,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 176,
+    "order": 181,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -4112,7 +4197,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 177,
+    "order": 182,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -4139,7 +4224,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 178,
+    "order": 183,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -4166,7 +4251,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 179,
+    "order": 184,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -4193,7 +4278,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 180,
+    "order": 185,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -4220,7 +4305,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 181,
+    "order": 186,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -4247,7 +4332,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 182,
+    "order": 187,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -4274,7 +4359,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 183,
+    "order": 188,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -4301,7 +4386,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 184,
+    "order": 189,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -4327,7 +4412,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 185,
+    "order": 190,
     "channels": [
       "SKY GOLF FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/out/v1/e7aec5bb76ba477b8c5a59213af465ad/cenc.mpd | ClearKey=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a",
       "SKY GOLF ALT | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/out/v1/369f8b2194004b5192c0c8e6a22822bf/cenc.mpd | ClearKey=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a",
@@ -4348,7 +4433,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 186,
+    "order": 191,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -4375,7 +4460,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 187,
+    "order": 192,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -4402,7 +4487,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 188,
+    "order": 193,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -4429,7 +4514,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 189,
+    "order": 194,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -4456,7 +4541,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 190,
+    "order": 195,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -4483,7 +4568,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 191,
+    "order": 196,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -4510,7 +4595,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 192,
+    "order": 197,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -4537,7 +4622,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 193,
+    "order": 198,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -4564,7 +4649,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 194,
+    "order": 199,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -4591,7 +4676,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 195,
+    "order": 200,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -4618,7 +4703,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 196,
+    "order": 201,
     "channels": [
       "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lenkr9jwnw/out/v1/df3eb99779494a9a84140752d643c2ea/cenc.mpd | ClearKey=bf4289be24564a98c56b96a3df4a9a3b:6483198812cc20841dfcf6381f97da3c",
       "Server 2 | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&ClearKey=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
@@ -4645,7 +4730,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 197,
+    "order": 202,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -4672,7 +4757,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 198,
+    "order": 203,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -4699,7 +4784,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 199,
+    "order": 204,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -4726,7 +4811,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 200,
+    "order": 205,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -4753,7 +4838,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 201,
+    "order": 206,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -4780,7 +4865,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 202,
+    "order": 207,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -4807,7 +4892,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 203,
+    "order": 208,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -4834,7 +4919,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 204,
+    "order": 209,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -4861,7 +4946,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 205,
+    "order": 210,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -4888,7 +4973,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 206,
+    "order": 211,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -4915,7 +5000,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 207,
+    "order": 212,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -4942,7 +5027,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 208,
+    "order": 213,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -4969,7 +5054,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 209,
+    "order": 214,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -4996,7 +5081,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 210,
+    "order": 215,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -5023,7 +5108,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 211,
+    "order": 216,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -5050,7 +5135,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 212,
+    "order": 217,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -5077,7 +5162,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 213,
+    "order": 218,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -5104,7 +5189,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 214,
+    "order": 219,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -5131,7 +5216,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 215,
+    "order": 220,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -5158,7 +5243,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 216,
+    "order": 221,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -5185,7 +5270,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 217,
+    "order": 222,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -5212,7 +5297,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 218,
+    "order": 223,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -5239,7 +5324,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 219,
+    "order": 224,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -5266,7 +5351,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 220,
+    "order": 225,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -5293,7 +5378,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 221,
+    "order": 226,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -5320,7 +5405,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 222,
+    "order": 227,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -5347,7 +5432,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 223,
+    "order": 228,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -5374,7 +5459,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 224,
+    "order": 229,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -5401,7 +5486,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 225,
+    "order": 230,
     "channels": [
       "Server 1 | https://live.msnetworks.net/ptv-sports/master.m3u8",
       "Server 2 | http://103.16.24.4:8083/4.m3u8",
@@ -5425,7 +5510,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 226,
+    "order": 231,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -5452,7 +5537,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 227,
+    "order": 232,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -5479,7 +5564,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 228,
+    "order": 233,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -5506,7 +5591,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 229,
+    "order": 234,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -5533,7 +5618,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 230,
+    "order": 235,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -5560,7 +5645,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 231,
+    "order": 236,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -5587,7 +5672,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 232,
+    "order": 237,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -5614,7 +5699,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 233,
+    "order": 238,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -5641,7 +5726,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 234,
+    "order": 239,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -5668,7 +5753,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 235,
+    "order": 240,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -5695,7 +5780,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 236,
+    "order": 241,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -5722,7 +5807,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 237,
+    "order": 242,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -5749,7 +5834,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 238,
+    "order": 243,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -5776,7 +5861,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 239,
+    "order": 244,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -5803,7 +5888,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 240,
+    "order": 245,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -5830,7 +5915,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 241,
+    "order": 246,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -5857,7 +5942,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 242,
+    "order": 247,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -5884,7 +5969,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 243,
+    "order": 248,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -5911,7 +5996,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 244,
+    "order": 249,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -5938,7 +6023,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 245,
+    "order": 250,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -5965,7 +6050,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 246,
+    "order": 251,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -5992,7 +6077,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 247,
+    "order": 252,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -6019,7 +6104,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 248,
+    "order": 253,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -6046,7 +6131,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 249,
+    "order": 254,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -6073,7 +6158,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 250,
+    "order": 255,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -6100,7 +6185,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 251,
+    "order": 256,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -6127,7 +6212,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 252,
+    "order": 257,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -6154,7 +6239,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 253,
+    "order": 258,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -6181,7 +6266,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 254,
+    "order": 259,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -6208,7 +6293,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 255,
+    "order": 260,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -6235,7 +6320,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 256,
+    "order": 261,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -6262,7 +6347,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 257,
+    "order": 262,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -6289,7 +6374,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 258,
+    "order": 263,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -6316,7 +6401,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 259,
+    "order": 264,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -6343,7 +6428,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 260,
+    "order": 265,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -6370,7 +6455,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 261,
+    "order": 266,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -6397,7 +6482,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 262,
+    "order": 267,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -6424,7 +6509,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 263,
+    "order": 268,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -6451,7 +6536,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 264,
+    "order": 269,
     "channels": [
       "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
       "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
@@ -6478,7 +6563,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 265,
+    "order": 270,
     "channels": [
       "Server 1 | https://live-pv-ta.amazon.fastly-edge.com/lhr-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd | ClearKey=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247",
       "Server 2 | https://tvsen3.aynaott.com/Sports1/mono.m3u8"
@@ -6498,7 +6583,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 266,
+    "order": 271,
     "channels": [
       "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f95tu57kj6/out/v1/ac67e0b3c82146d3a51211d40a7ca055/cenc.mpd | ClearKey=dce366b0b7bffab14be4297bda4e8d07:8fbce3270553e25a95bf281de4b5ece5",
       "Server 2 | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd | User-Agent=Mozilla/5.0&ClearKey=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
@@ -6526,7 +6611,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 267,
+    "order": 272,
     "channels": [
       "Server 1 | https://live.msnetworks.net/ptv-sports/master.m3u8"
     ]
@@ -6545,7 +6630,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 268,
+    "order": 273,
     "channels": [
       "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6lcvmivwxa/out/v1/72c6addbfbb74125868189046d1d6a33/cenc.mpd | ClearKey=2457b5c94bab1e3d7e0868faa63a26ea:f1807a849c8d12f8ca8cf33a633a62d0",
       "Server 2 | https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0&ClearKey=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
@@ -6572,7 +6657,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 269,
+    "order": 274,
     "channels": []
   },
   {
@@ -6589,7 +6674,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 270,
+    "order": 275,
     "channels": []
   },
   {
@@ -6606,7 +6691,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 271,
+    "order": 276,
     "channels": [
       "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
     ]
@@ -6625,7 +6710,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 272,
+    "order": 277,
     "channels": [
       "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
     ]
@@ -6644,7 +6729,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 273,
+    "order": 278,
     "channels": []
   },
   {
@@ -6661,7 +6746,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 274,
+    "order": 279,
     "channels": [
       "Server 1 | https://live.msnetworks.net/ptv-sports/master.m3u8"
     ]
@@ -6680,7 +6765,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 275,
+    "order": 280,
     "channels": [
       "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rfdnkkirbc/out/v1/eec7c7ea0b5a40ae8c15562a1579b5f3/cenc.mpd | ClearKey=ce9ed6327283800ba15d04f215906084:b9e0ce8befa3c427df393476f18047e1",
       "Server 2 | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rfdnkkirbc/out/v1/eec7c7ea0b5a40ae8c15562a1579b5f3/cenc.mpd | ClearKey=ce9ed6327283800ba15d04f215906084:b9e0ce8befa3c427df393476f18047e1",
@@ -6706,7 +6791,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 276,
+    "order": 281,
     "channels": [
       "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/iy9x7xrriz/out/v1/cba0daec4b7c42cd89ff6ecf35d13b66/cenc.mpd | ClearKey=83bc473661ccfec1a3c26c75a4a47a8e:b798fff6cc4c4bd53a2c815e2bb7edc8",
       "Server 2 | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/iy9x7xrriz/out/v1/cba0daec4b7c42cd89ff6ecf35d13b66/cenc.mpd | ClearKey=83bc473661ccfec1a3c26c75a4a47a8e:b798fff6cc4c4bd53a2c815e2bb7edc8",
@@ -6730,7 +6815,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 277,
+    "order": 282,
     "channels": [
       "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ktdbjdjosq/out/v1/2faadbf50b4643fab9b4ce8ae3252cf1/cenc.mpd | ClearKey=e65c393edc6df1b4cd6056284c7cc540:85ce971277f03d3216f4c98ffe724cb5",
       "Server 2 | https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&ClearKey=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
@@ -6758,7 +6843,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 278,
+    "order": 283,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ojholmdknq/out/v1/67249d64ee874420a913931d0114d163/cenc.mpd | ClearKey=7d7f1f94591670b59de6a0450bcd1366:824546cdf89b3c3da695de6ebeb6af28",
       "SKY SPORT NZ FHD | https://dice-live-oc.akamaized.net/hdntl=exp=1797151045~acl=%2fdash%2flive%2f2093790%2f219028-341187%2f*~id=6bb6c3e8-323d-4e74-b08b-8cf3e68e66f9~data=hdntl,aXA9MTgwLjE0OS4yMzEuNCZleHA9MTc5NzA2NDY3MiZzcmM9ZHZlLXBsYXllciZlaWQ9MTA2ODEzNyZvaWQ9MTE1JnR5cGU9Vk9EJnVpZD03cmpLZ0R8ZTgzZTk0MzgtZGJhNS00YThlLTkyMDEtYjg2NTU0ZTQzY2U1JmNpZD1kY2Uuc2t5bnomcHQ9bnVsbCZkYXA9MA~hmac=98a5270fe108a8555fc46b19e0f5f04f4ae4a7141bfda374bfc979d352717b88/dash/live/2093790/219028-341187/manifest-d.mpd | ClearKey=f9d42f40ac894c85a66542dccad4086f:79d1d21a37194862bb992638ca4f3981",
@@ -6781,7 +6866,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 279,
+    "order": 284,
     "channels": []
   },
   {
@@ -6798,7 +6883,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 280,
+    "order": 285,
     "channels": [
       "Server 1 | https://live.msnetworks.net/ptv-sports/master.m3u8"
     ]
@@ -6817,7 +6902,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 281,
+    "order": 286,
     "channels": [
       "WWE NXT HD | https://admin2.formaturamaxi.com.br/wwe.m3u8",
       "WWE NXT ALT | https://admin2.formaturamaxi.com.br/wwealt.m3u8",
@@ -6840,7 +6925,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 282,
+    "order": 287,
     "channels": [
       "Server 1 | https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8"
     ]
@@ -6859,7 +6944,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 283,
+    "order": 288,
     "channels": [
       "FANCODE FHD | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&ClearKey=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
       "FANCODE2 FHD | https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0&ClearKey=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
@@ -6881,7 +6966,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 284,
+    "order": 289,
     "channels": [
       "Server 1 | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd | User-Agent=Mozilla/5.0&ClearKey=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
       "Server 2 | https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797848535~acl=/*~id=17310161590269430458209749867210~hmac=2a00282aa6929e369c6d4fe09acf1dcd3ed2cdad380e1ce5d9352b3eeeacb6b0"
@@ -6901,7 +6986,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 285,
+    "order": 290,
     "channels": [
       "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yji8r9sfp5/out/v1/05d6caac07ed4883ae33402c98207f66/cenc.mpd",
       "Server 2 | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&ClearKey=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
@@ -6926,7 +7011,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 286,
+    "order": 291,
     "channels": [
       "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/edh8mvf6it/out/v1/2756383fb95e44ae83057050fa7a30ef/cenc.mpd | ClearKey=04d6eb6c9963894493d4ff6d8b00a063:2fdb5b59d9d6d8da10923494b12b7146",
       "Server 2 | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/edh8mvf6it/out/v1/2756383fb95e44ae83057050fa7a30ef/cenc.mpd | ClearKey=04d6eb6c9963894493d4ff6d8b00a063:2fdb5b59d9d6d8da10923494b12b7146",
@@ -6949,7 +7034,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 287,
+    "order": 292,
     "channels": [
       "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/upcoidmnmj/out/v1/9c946613df9a4ed8b5d3eefe1321ffb3/cenc.mpd | ClearKey=7e8e77d0aacddcd39fcc320e3a45fe1a:6de8579521b15d545b7a01c43e2a9175",
       "Server 2 | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&ClearKey=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
@@ -6975,7 +7060,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 288,
+    "order": 293,
     "channels": [
       "WWE NXT HD | https://admin2.formaturamaxi.com.br/wwe.m3u8",
       "WWE NXT ALT | https://admin2.formaturamaxi.com.br/wwealt.m3u8",
@@ -6998,7 +7083,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 289,
+    "order": 294,
     "channels": [
       "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sgealfuxqe/out/v1/07c8adab51364248b446e8724fdf1b52/cenc.mpd | ClearKey=9c38e6674312a55246c951765da95725:65d3a0d47f0dd2d49048eaa21ad339e1",
       "Server 2 | https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd | ClearKey=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9",
@@ -7021,7 +7106,7 @@
     "status": "finished",
     "hot": "no",
     "hide": "no",
-    "order": 290,
+    "order": 295,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8rydhbhfya/out/v1/c441658d13684294b45ccaf534830e75/cenc.mpd | ClearKey=4e021b785b5ffa48561069c0e68b7892:22d074d52403c3671788c9bb6bb9f473",
       "WILLOW ALT | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/8rydhbhfya/out/v1/c441658d13684294b45ccaf534830e75/cenc.mpd | ClearKey=4e021b785b5ffa48561069c0e68b7892:22d074d52403c3671788c9bb6bb9f473",
@@ -7046,7 +7131,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 291,
+    "order": 296,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ojholmdknq/out/v1/67249d64ee874420a913931d0114d163/cenc.mpd | ClearKey=7d7f1f94591670b59de6a0450bcd1366:824546cdf89b3c3da695de6ebeb6af28",
       "SKY SPORT NZ FHD | https://dice-live-oc.akamaized.net/hdntl=exp=1797151045~acl=%2fdash%2flive%2f2093790%2f219028-341187%2f*~id=6bb6c3e8-323d-4e74-b08b-8cf3e68e66f9~data=hdntl,aXA9MTgwLjE0OS4yMzEuNCZleHA9MTc5NzA2NDY3MiZzcmM9ZHZlLXBsYXllciZlaWQ9MTA2ODEzNyZvaWQ9MTE1JnR5cGU9Vk9EJnVpZD03cmpLZ0R8ZTgzZTk0MzgtZGJhNS00YThlLTkyMDEtYjg2NTU0ZTQzY2U1JmNpZD1kY2Uuc2t5bnomcHQ9bnVsbCZkYXA9MA~hmac=98a5270fe108a8555fc46b19e0f5f04f4ae4a7141bfda374bfc979d352717b88/dash/live/2093790/219028-341187/manifest-d.mpd | ClearKey=f9d42f40ac894c85a66542dccad4086f:79d1d21a37194862bb992638ca4f3981",
@@ -7069,7 +7154,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 292,
+    "order": 297,
     "channels": [
       "Server 1 | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l866ziqbm3/out/v1/cf010bf655644cd3a7dd99607027f861/cenc.mpd | ClearKey=dd6b7c95942660017a3526f38b51bc37:f7078d656d33eeecd320352259966ebc",
       "Server 2 | https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd | User-Agent=Mozilla/5.0&ClearKey=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
@@ -7097,7 +7182,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 293,
+    "order": 298,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tjkyrwyeic/out/v1/ee583f57283a4ffd86e2f315135908ce/cenc.mpd | ClearKey=70328959c4ac088a63bfe5778d130055:5aca5003d7a0a56e1cdcf140d8c9ff6c",
       "STARZPLAY FHD | https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd | ClearKey=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9",
@@ -7121,7 +7206,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 294,
+    "order": 299,
     "channels": [
       "TNT SPORTS 1 | https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd | User-Agent=Mozilla/5.0&ClearKey=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749"
     ]
@@ -7140,7 +7225,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 295,
+    "order": 300,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hpu1bfldr6/out/v1/ed48baee3ef44a018168d27b4a6412b8/cenc.mpd | ClearKey=73525c8ac3d5143ba0da9543b2c89310:af0812e2678ff842a5c68b452a227c78",
       "STARZPLAY FHD | https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd | ClearKey=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9",
@@ -7164,7 +7249,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 296,
+    "order": 301,
     "channels": [
       "FANCODE FHD | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&ClearKey=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47"
     ]
@@ -7183,7 +7268,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 297,
+    "order": 302,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hpu1bfldr6/out/v1/ed48baee3ef44a018168d27b4a6412b8/cenc.mpd | ClearKey=73525c8ac3d5143ba0da9543b2c89310:af0812e2678ff842a5c68b452a227c78",
       "STARZPLAY FHD | https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd | ClearKey=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9",
@@ -7207,7 +7292,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 298,
+    "order": 303,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hpu1bfldr6/out/v1/ed48baee3ef44a018168d27b4a6412b8/cenc.mpd | ClearKey=73525c8ac3d5143ba0da9543b2c89310:af0812e2678ff842a5c68b452a227c78",
       "STARZPLAY FHD | https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd | ClearKey=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9",
@@ -7231,7 +7316,7 @@
     "status": "finished",
     "hot": "no",
     "hide": "no",
-    "order": 299,
+    "order": 304,
     "channels": [
       "FANCODE FHD | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&ClearKey=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
       "FANCODE2 FHD | https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0&ClearKey=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
@@ -7253,7 +7338,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 300,
+    "order": 305,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hpu1bfldr6/out/v1/ed48baee3ef44a018168d27b4a6412b8/cenc.mpd | ClearKey=73525c8ac3d5143ba0da9543b2c89310:af0812e2678ff842a5c68b452a227c78",
       "STARZPLAY FHD | https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd | ClearKey=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9",
@@ -7277,7 +7362,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 301,
+    "order": 306,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ojholmdknq/out/v1/67249d64ee874420a913931d0114d163/cenc.mpd | ClearKey=7d7f1f94591670b59de6a0450bcd1366:824546cdf89b3c3da695de6ebeb6af28",
       "SKY SPORT NZ FHD | https://dice-live-oc.akamaized.net/hdntl=exp=1797151045~acl=%2fdash%2flive%2f2093790%2f219028-341187%2f*~id=6bb6c3e8-323d-4e74-b08b-8cf3e68e66f9~data=hdntl,aXA9MTgwLjE0OS4yMzEuNCZleHA9MTc5NzA2NDY3MiZzcmM9ZHZlLXBsYXllciZlaWQ9MTA2ODEzNyZvaWQ9MTE1JnR5cGU9Vk9EJnVpZD03cmpLZ0R8ZTgzZTk0MzgtZGJhNS00YThlLTkyMDEtYjg2NTU0ZTQzY2U1JmNpZD1kY2Uuc2t5bnomcHQ9bnVsbCZkYXA9MA~hmac=98a5270fe108a8555fc46b19e0f5f04f4ae4a7141bfda374bfc979d352717b88/dash/live/2093790/219028-341187/manifest-d.mpd | ClearKey=f9d42f40ac894c85a66542dccad4086f:79d1d21a37194862bb992638ca4f3981",
@@ -7300,7 +7385,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 302,
+    "order": 307,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0zhunlyffm/out/v1/39f3dcf3783f482cbcc95a2d395915a1/cenc.mpd | ClearKey=c8b0d490b13aa90e5f317e74fcdd6c74:e570f606b1839bf1e4a746d729114c74",
       "WILLOW ALT | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0zhunlyffm/out/v1/39f3dcf3783f482cbcc95a2d395915a1/cenc.mpd | ClearKey=c8b0d490b13aa90e5f317e74fcdd6c74:e570f606b1839bf1e4a746d729114c74"
@@ -7320,7 +7405,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 303,
+    "order": 308,
     "channels": [
       "WILLOW FHD | https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8rydhbhfya/out/v1/c441658d13684294b45ccaf534830e75/cenc.mpd | ClearKey=4e021b785b5ffa48561069c0e68b7892:22d074d52403c3671788c9bb6bb9f473",
       "WILLOW ALT | https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/8rydhbhfya/out/v1/c441658d13684294b45ccaf534830e75/cenc.mpd | ClearKey=4e021b785b5ffa48561069c0e68b7892:22d074d52403c3671788c9bb6bb9f473",
@@ -7345,7 +7430,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 304,
+    "order": 309,
     "channels": [
       "FANCODE FHD | https://in-mc-plive.fancode.com/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/1080p.m3u8?hdntl=Expires=1797654385~_GO=Generated~acl=/mumbai/4250960_english_hls_f92c6d849d12608_2ta-di_h264/*~SessionID=b45df5d7-3fa7-411d-9946-7f85cd943df9_jiotv_c7d326fa-7c1e-44~Signature=AWsuTo2xkWfjke5aXC4XPHBkAQ_8YukaZ0MN9bvMkv8YXDK4xhY1rcLnvAQbniQYIjaqja59i8fb30eKcpvml0XHoCsO"
     ]
@@ -7364,7 +7449,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 305,
+    "order": 310,
     "channels": [
       "TSN SPORTS FHD | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&ClearKey=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
     ]
@@ -7383,7 +7468,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 306,
+    "order": 311,
     "channels": []
   },
   {
@@ -7400,7 +7485,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "yes",
-    "order": 307,
+    "order": 312,
     "channels": []
   }
 ]
