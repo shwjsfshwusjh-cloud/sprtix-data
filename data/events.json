@@ -33,7 +33,9 @@
     "hot": "no",
     "hide": "no",
     "order": 1,
-    "channels": []
+    "channels": [
+      "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16600279",
@@ -50,7 +52,9 @@
     "hot": "no",
     "hide": "no",
     "order": 2,
-    "channels": []
+    "channels": [
+      "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16600278",
@@ -67,7 +71,9 @@
     "hot": "no",
     "hide": "no",
     "order": 3,
-    "channels": []
+    "channels": [
+      "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16600283",
@@ -84,7 +90,9 @@
     "hot": "no",
     "hide": "no",
     "order": 4,
-    "channels": []
+    "channels": [
+      "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16600282",
@@ -101,7 +109,9 @@
     "hot": "no",
     "hide": "no",
     "order": 5,
-    "channels": []
+    "channels": [
+      "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16600284",
@@ -118,7 +128,9 @@
     "hot": "no",
     "hide": "no",
     "order": 6,
-    "channels": []
+    "channels": [
+      "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16600281",
@@ -135,7 +147,9 @@
     "hot": "no",
     "hide": "no",
     "order": 7,
-    "channels": []
+    "channels": [
+      "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16600285",
@@ -228,7 +242,9 @@
     "hot": "no",
     "hide": "no",
     "order": 12,
-    "channels": []
+    "channels": [
+      "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16600892",
@@ -245,7 +261,9 @@
     "hot": "no",
     "hide": "no",
     "order": 13,
-    "channels": []
+    "channels": [
+      "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16600891",
@@ -262,7 +280,9 @@
     "hot": "no",
     "hide": "no",
     "order": 14,
-    "channels": []
+    "channels": [
+      "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16600893",
@@ -279,7 +299,9 @@
     "hot": "no",
     "hide": "no",
     "order": 15,
-    "channels": []
+    "channels": [
+      "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17846005",
