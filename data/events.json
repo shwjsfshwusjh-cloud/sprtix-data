@@ -745,7 +745,9 @@
     "hot": "no",
     "hide": "no",
     "order": 29,
-    "channels": []
+    "channels": [
+      "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16600898",
@@ -762,7 +764,9 @@
     "hot": "no",
     "hide": "no",
     "order": 30,
-    "channels": []
+    "channels": [
+      "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16600899",
@@ -779,7 +783,9 @@
     "hot": "no",
     "hide": "no",
     "order": 31,
-    "channels": []
+    "channels": [
+      "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16600896",
@@ -796,7 +802,9 @@
     "hot": "no",
     "hide": "no",
     "order": 32,
-    "channels": []
+    "channels": [
+      "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16600900",
@@ -813,7 +821,9 @@
     "hot": "no",
     "hide": "no",
     "order": 33,
-    "channels": []
+    "channels": [
+      "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16600901",
@@ -830,7 +840,9 @@
     "hot": "no",
     "hide": "no",
     "order": 34,
-    "channels": []
+    "channels": [
+      "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16600902",
@@ -847,7 +859,9 @@
     "hot": "no",
     "hide": "no",
     "order": 35,
-    "channels": []
+    "channels": [
+      "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16600903",
@@ -864,7 +878,9 @@
     "hot": "no",
     "hide": "no",
     "order": 36,
-    "channels": []
+    "channels": [
+      "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16600895",
@@ -957,7 +973,9 @@
     "hot": "no",
     "hide": "no",
     "order": 41,
-    "channels": []
+    "channels": [
+      "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16600909",
@@ -974,7 +992,9 @@
     "hot": "no",
     "hide": "no",
     "order": 42,
-    "channels": []
+    "channels": [
+      "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16600910",
@@ -991,7 +1011,9 @@
     "hot": "no",
     "hide": "no",
     "order": 43,
-    "channels": []
+    "channels": [
+      "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16600907",
@@ -1008,7 +1030,9 @@
     "hot": "no",
     "hide": "no",
     "order": 44,
-    "channels": []
+    "channels": [
+      "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17842896",
@@ -18023,7 +18047,9 @@
     "hot": "no",
     "hide": "no",
     "order": 775,
-    "channels": []
+    "channels": [
+      "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16600262",
@@ -18040,7 +18066,9 @@
     "hot": "no",
     "hide": "no",
     "order": 776,
-    "channels": []
+    "channels": [
+      "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16600267",
@@ -18095,7 +18123,9 @@
     "hot": "no",
     "hide": "no",
     "order": 779,
-    "channels": []
+    "channels": [
+      "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17791312",
