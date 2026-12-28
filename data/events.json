@@ -5099,7 +5099,10 @@
     "hot": "no",
     "hide": "no",
     "order": 207,
-    "channels": []
+    "channels": [
+      "Server 1 | https://amg00477-samsungelectron-worldpokertour-samsunguk-81igb.amagi.tv/playlist/amg00477-samsungelectron-worldpokertour-samsunguk/playlist.m3u8",
+      "Server 2 | https://cdn.rabta.stream/M-Sports/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17853690",
@@ -5116,7 +5119,10 @@
     "hot": "no",
     "hide": "no",
     "order": 208,
-    "channels": []
+    "channels": [
+      "Server 1 | https://amg00477-samsungelectron-worldpokertour-samsunguk-81igb.amagi.tv/playlist/amg00477-samsungelectron-worldpokertour-samsunguk/playlist.m3u8",
+      "Server 2 | https://cdn.rabta.stream/M-Sports/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16600280",
@@ -18820,7 +18826,10 @@
     "hot": "no",
     "hide": "no",
     "order": 812,
-    "channels": []
+    "channels": [
+      "Server 1 | https://amg00477-samsungelectron-worldpokertour-samsunguk-81igb.amagi.tv/playlist/amg00477-samsungelectron-worldpokertour-samsunguk/playlist.m3u8",
+      "Server 2 | https://cdn.rabta.stream/M-Sports/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17831209",
@@ -18837,7 +18846,10 @@
     "hot": "no",
     "hide": "no",
     "order": 813,
-    "channels": []
+    "channels": [
+      "Server 1 | https://amg00477-samsungelectron-worldpokertour-samsunguk-81igb.amagi.tv/playlist/amg00477-samsungelectron-worldpokertour-samsunguk/playlist.m3u8",
+      "Server 2 | https://cdn.rabta.stream/M-Sports/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17831210",
@@ -18854,7 +18866,10 @@
     "hot": "no",
     "hide": "no",
     "order": 814,
-    "channels": []
+    "channels": [
+      "Server 1 | https://amg00477-samsungelectron-worldpokertour-samsunguk-81igb.amagi.tv/playlist/amg00477-samsungelectron-worldpokertour-samsunguk/playlist.m3u8",
+      "Server 2 | https://cdn.rabta.stream/M-Sports/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16518171",
