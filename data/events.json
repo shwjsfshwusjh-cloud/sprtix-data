@@ -2480,7 +2480,17 @@
     "hot": "no",
     "hide": "no",
     "order": 110,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852094",
@@ -2497,7 +2507,17 @@
     "hot": "no",
     "hide": "no",
     "order": 111,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852086",
@@ -2514,7 +2534,17 @@
     "hot": "no",
     "hide": "no",
     "order": 112,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852098",
@@ -2531,7 +2561,17 @@
     "hot": "no",
     "hide": "no",
     "order": 113,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852090",
@@ -2548,7 +2588,17 @@
     "hot": "no",
     "hide": "no",
     "order": 114,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17851876",
@@ -2565,7 +2615,17 @@
     "hot": "no",
     "hide": "no",
     "order": 115,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17851874",
@@ -2582,7 +2642,17 @@
     "hot": "no",
     "hide": "no",
     "order": 116,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852087",
@@ -2599,7 +2669,17 @@
     "hot": "no",
     "hide": "no",
     "order": 117,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852091",
@@ -2616,7 +2696,17 @@
     "hot": "no",
     "hide": "no",
     "order": 118,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852095",
@@ -2633,7 +2723,17 @@
     "hot": "no",
     "hide": "no",
     "order": 119,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852520",
@@ -2650,7 +2750,17 @@
     "hot": "no",
     "hide": "no",
     "order": 120,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852439",
@@ -2667,7 +2777,17 @@
     "hot": "no",
     "hide": "no",
     "order": 121,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852474",
@@ -2684,7 +2804,17 @@
     "hot": "no",
     "hide": "no",
     "order": 122,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852441",
@@ -2701,7 +2831,17 @@
     "hot": "no",
     "hide": "no",
     "order": 123,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852448",
@@ -2718,7 +2858,17 @@
     "hot": "no",
     "hide": "no",
     "order": 124,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852443",
@@ -2735,7 +2885,17 @@
     "hot": "no",
     "hide": "no",
     "order": 125,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852438",
@@ -2752,7 +2912,17 @@
     "hot": "no",
     "hide": "no",
     "order": 126,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852449",
@@ -2769,7 +2939,17 @@
     "hot": "no",
     "hide": "no",
     "order": 127,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852446",
@@ -2786,7 +2966,17 @@
     "hot": "no",
     "hide": "no",
     "order": 128,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852088",
@@ -2803,7 +2993,17 @@
     "hot": "no",
     "hide": "no",
     "order": 129,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852096",
@@ -2820,7 +3020,17 @@
     "hot": "no",
     "hide": "no",
     "order": 130,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852092",
@@ -2837,7 +3047,17 @@
     "hot": "no",
     "hide": "no",
     "order": 131,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852099",
@@ -2854,7 +3074,17 @@
     "hot": "no",
     "hide": "no",
     "order": 132,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852442",
@@ -2871,7 +3101,17 @@
     "hot": "no",
     "hide": "no",
     "order": 133,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852475",
@@ -2888,7 +3128,17 @@
     "hot": "no",
     "hide": "no",
     "order": 134,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852450",
@@ -2905,7 +3155,17 @@
     "hot": "no",
     "hide": "no",
     "order": 135,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852445",
@@ -2922,7 +3182,17 @@
     "hot": "no",
     "hide": "no",
     "order": 136,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852444",
@@ -2939,7 +3209,17 @@
     "hot": "no",
     "hide": "no",
     "order": 137,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852447",
@@ -2956,7 +3236,17 @@
     "hot": "no",
     "hide": "no",
     "order": 138,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852440",
@@ -2973,7 +3263,17 @@
     "hot": "no",
     "hide": "no",
     "order": 139,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852473",
@@ -2990,7 +3290,17 @@
     "hot": "no",
     "hide": "no",
     "order": 140,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852555",
@@ -3007,7 +3317,17 @@
     "hot": "no",
     "hide": "no",
     "order": 141,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852564",
@@ -3024,7 +3344,17 @@
     "hot": "no",
     "hide": "no",
     "order": 142,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852562",
@@ -3041,7 +3371,17 @@
     "hot": "no",
     "hide": "no",
     "order": 143,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852559",
@@ -3058,7 +3398,17 @@
     "hot": "no",
     "hide": "no",
     "order": 144,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852557",
@@ -3075,7 +3425,17 @@
     "hot": "no",
     "hide": "no",
     "order": 145,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852552",
@@ -3092,7 +3452,17 @@
     "hot": "no",
     "hide": "no",
     "order": 146,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852472",
@@ -3109,7 +3479,17 @@
     "hot": "no",
     "hide": "no",
     "order": 147,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852436",
@@ -3126,7 +3506,17 @@
     "hot": "no",
     "hide": "no",
     "order": 148,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852425",
@@ -3143,7 +3533,17 @@
     "hot": "no",
     "hide": "no",
     "order": 149,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852431",
@@ -3160,7 +3560,17 @@
     "hot": "no",
     "hide": "no",
     "order": 150,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852434",
@@ -3177,7 +3587,17 @@
     "hot": "no",
     "hide": "no",
     "order": 151,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852437",
@@ -3194,7 +3614,17 @@
     "hot": "no",
     "hide": "no",
     "order": 152,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852427",
@@ -3211,7 +3641,17 @@
     "hot": "no",
     "hide": "no",
     "order": 153,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852429",
@@ -3228,7 +3668,17 @@
     "hot": "no",
     "hide": "no",
     "order": 154,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852553",
@@ -3245,7 +3695,17 @@
     "hot": "no",
     "hide": "no",
     "order": 155,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852560",
@@ -3262,7 +3722,17 @@
     "hot": "no",
     "hide": "no",
     "order": 156,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852556",
@@ -3279,7 +3749,17 @@
     "hot": "no",
     "hide": "no",
     "order": 157,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852563",
@@ -3296,7 +3776,17 @@
     "hot": "no",
     "hide": "no",
     "order": 158,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852558",
@@ -3313,7 +3803,17 @@
     "hot": "no",
     "hide": "no",
     "order": 159,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852430",
@@ -3330,7 +3830,17 @@
     "hot": "no",
     "hide": "no",
     "order": 160,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852432",
@@ -3347,7 +3857,17 @@
     "hot": "no",
     "hide": "no",
     "order": 161,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852435",
@@ -3364,7 +3884,17 @@
     "hot": "no",
     "hide": "no",
     "order": 162,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852433",
@@ -3381,7 +3911,17 @@
     "hot": "no",
     "hide": "no",
     "order": 163,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852428",
@@ -3398,7 +3938,17 @@
     "hot": "no",
     "hide": "no",
     "order": 164,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852426",
@@ -3415,7 +3965,17 @@
     "hot": "no",
     "hide": "no",
     "order": 165,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17853105",
@@ -3432,7 +3992,17 @@
     "hot": "no",
     "hide": "no",
     "order": 166,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852561",
@@ -3449,7 +4019,17 @@
     "hot": "no",
     "hide": "no",
     "order": 167,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17853255",
@@ -3466,7 +4046,17 @@
     "hot": "no",
     "hide": "no",
     "order": 168,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852554",
@@ -3483,7 +4073,17 @@
     "hot": "no",
     "hide": "no",
     "order": 169,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17852582",
@@ -3500,7 +4100,17 @@
     "hot": "no",
     "hide": "no",
     "order": 170,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17842222",
@@ -3517,7 +4127,17 @@
     "hot": "no",
     "hide": "no",
     "order": 171,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17842223",
@@ -3534,7 +4154,17 @@
     "hot": "no",
     "hide": "no",
     "order": 172,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17842439",
@@ -3551,7 +4181,17 @@
     "hot": "no",
     "hide": "no",
     "order": 173,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17842451",
@@ -3568,7 +4208,17 @@
     "hot": "no",
     "hide": "no",
     "order": 174,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17842457",
@@ -3585,7 +4235,17 @@
     "hot": "no",
     "hide": "no",
     "order": 175,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17842440",
@@ -3602,7 +4262,17 @@
     "hot": "no",
     "hide": "no",
     "order": 176,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17842217",
@@ -3619,7 +4289,17 @@
     "hot": "no",
     "hide": "no",
     "order": 177,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17842228",
@@ -3636,7 +4316,17 @@
     "hot": "no",
     "hide": "no",
     "order": 178,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17842231",
@@ -3653,7 +4343,17 @@
     "hot": "no",
     "hide": "no",
     "order": 179,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17853045",
@@ -3670,7 +4370,17 @@
     "hot": "no",
     "hide": "no",
     "order": 180,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17842119",
@@ -3687,7 +4397,17 @@
     "hot": "no",
     "hide": "no",
     "order": 181,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17842143",
@@ -3704,7 +4424,17 @@
     "hot": "no",
     "hide": "no",
     "order": 182,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17848075",
@@ -3721,7 +4451,17 @@
     "hot": "no",
     "hide": "no",
     "order": 183,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17842120",
@@ -3738,7 +4478,17 @@
     "hot": "no",
     "hide": "no",
     "order": 184,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17842164",
@@ -3755,7 +4505,17 @@
     "hot": "no",
     "hide": "no",
     "order": 185,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17842169",
@@ -3772,7 +4532,17 @@
     "hot": "no",
     "hide": "no",
     "order": 186,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17842163",
@@ -3789,7 +4559,17 @@
     "hot": "no",
     "hide": "no",
     "order": 187,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17842161",
@@ -3806,7 +4586,17 @@
     "hot": "no",
     "hide": "no",
     "order": 188,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17842216",
@@ -3823,7 +4613,17 @@
     "hot": "no",
     "hide": "no",
     "order": 189,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17853651",
@@ -3840,7 +4640,17 @@
     "hot": "no",
     "hide": "no",
     "order": 190,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17842456",
@@ -3857,7 +4667,17 @@
     "hot": "no",
     "hide": "no",
     "order": 191,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17842443",
@@ -3874,7 +4694,17 @@
     "hot": "no",
     "hide": "no",
     "order": 192,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17842453",
@@ -3891,7 +4721,17 @@
     "hot": "no",
     "hide": "no",
     "order": 193,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17842449",
@@ -3908,7 +4748,17 @@
     "hot": "no",
     "hide": "no",
     "order": 194,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17842118",
@@ -3925,7 +4775,17 @@
     "hot": "no",
     "hide": "no",
     "order": 195,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17842124",
@@ -3942,7 +4802,17 @@
     "hot": "no",
     "hide": "no",
     "order": 196,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17842156",
@@ -3959,7 +4829,17 @@
     "hot": "no",
     "hide": "no",
     "order": 197,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17842174",
@@ -3976,7 +4856,17 @@
     "hot": "no",
     "hide": "no",
     "order": 198,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17842712",
@@ -3993,7 +4883,17 @@
     "hot": "no",
     "hide": "no",
     "order": 199,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17842713",
@@ -4010,7 +4910,17 @@
     "hot": "no",
     "hide": "no",
     "order": 200,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17842723",
@@ -4027,7 +4937,17 @@
     "hot": "no",
     "hide": "no",
     "order": 201,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17842726",
@@ -4044,7 +4964,17 @@
     "hot": "no",
     "hide": "no",
     "order": 202,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17842218",
@@ -4061,7 +4991,17 @@
     "hot": "no",
     "hide": "no",
     "order": 203,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17842229",
@@ -4078,7 +5018,17 @@
     "hot": "no",
     "hide": "no",
     "order": 204,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17842219",
@@ -4095,7 +5045,17 @@
     "hot": "no",
     "hide": "no",
     "order": 205,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_17842139",
@@ -4112,7 +5072,17 @@
     "hot": "no",
     "hide": "no",
     "order": 206,
-    "channels": []
+    "channels": [
+      "Server 1 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 2 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 3 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 4 | https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+      "Server 5 | https://jmp2.uk/plu-681109b688b9d85d0938c6ba.m3u8",
+      "Server 6 | http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "Server 7 | http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8",
+      "Server 8 | https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8",
+      "Server 9 | http://edge02.cdn.omxx.net/live/se/se/unit/tv4_tennis/index.m3u8"
+    ]
   },
   {
     "id": "mp_sofascore_16600280",
