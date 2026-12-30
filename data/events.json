@@ -1,5 +1,570 @@
 [
   {
+    "id": "mp_sofascore_16518175",
+    "sport": "cricket",
+    "league": "Big Bash League",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11162/image",
+    "team1": "Perth Scorchers",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/187735/image",
+    "team2": "Sydney Thunder",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/187758/image",
+    "start": "2026-12-30T08:15:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 0,
+    "channels": []
+  },
+  {
+    "id": "mp_sofascore_16518176",
+    "sport": "cricket",
+    "league": "Big Bash League",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11162/image",
+    "team1": "Adelaide Strikers",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/187763/image",
+    "team2": "Melbourne Stars",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/187762/image",
+    "start": "2026-12-31T08:15:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 1,
+    "channels": [
+      "Server  1 | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&ClearKey=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
+      "Server 2 | https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https | User-Agent=Mozilla",
+      "Server 3 | https://live.msnetworks.net/ptv-sports/master.m3u8",
+      "Server 4 | https://live.msnetworks.net/ten-sports/master.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_16518178",
+    "sport": "cricket",
+    "league": "Big Bash League",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11162/image",
+    "team1": "Brisbane Heat",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/187736/image",
+    "team2": "Hobart Hurricanes",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/187759/image",
+    "start": "2027-01-01T08:15:00Z",
+    "duration": 480,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 2,
+    "channels": [
+      "Server  1 | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&ClearKey=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
+      "Server 2 | https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https | User-Agent=Mozilla",
+      "Server 3 | https://live.msnetworks.net/ptv-sports/master.m3u8",
+      "Server 4 | https://live.msnetworks.net/ten-sports/master.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_16310454",
+    "sport": "basketball",
+    "league": "NBL",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/1524/image",
+    "team1": "Brisbane Bullets",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/233139/image",
+    "team2": "Adelaide 36ers",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/3612/image",
+    "start": "2026-12-30T08:30:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 3,
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_16481280",
+    "sport": "basketball",
+    "league": "WNBL",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/1506/image",
+    "team1": "Perth Lynx",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/122108/image",
+    "team2": "Geelong Venom",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/216923/image",
+    "start": "2026-12-30T10:00:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 4,
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_17736495",
+    "sport": "basketball",
+    "league": "U16 ESKAVDE A' Paidwn - Omilos 4",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/39514/image",
+    "team1": "Thrylos Ioanninwn Paidwn U16",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/1303017/image",
+    "team2": "Atlas Ioanninwn II Paidwn U16",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/1303013/image",
+    "start": "2026-12-30T10:00:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 5,
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_17244916",
+    "sport": "basketball",
+    "league": "Korean Basketball League",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/1540/image",
+    "team1": "Ulsan Hyundai Mobis Phoebus",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/126280/image",
+    "team2": "Daegu KOGAS Pegasus",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/126290/image",
+    "start": "2026-12-30T10:00:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 6,
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_17282897",
+    "sport": "basketball",
+    "league": "WKBL",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/2334/image",
+    "team1": "Busan BNK Sum",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/210020/image",
+    "team2": "Incheon Shinhan Bank S-Birds",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/210023/image",
+    "start": "2026-12-30T10:00:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 7,
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_16480785",
+    "sport": "basketball",
+    "league": "B League Premier",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/1502/image",
+    "team1": "Nagasaki Velca",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/405014/image",
+    "team2": "Akita Northern Happinets",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/124568/image",
+    "start": "2026-12-30T10:05:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 8,
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_17184376",
+    "sport": "basketball",
+    "league": "Chinese Taipei TPBL",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/23944/image",
+    "team1": "Taipei Taishin Mars",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/496717/image",
+    "team2": "Hsinchu JKO Lioneers",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/411503/image",
+    "start": "2026-12-30T11:00:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 9,
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_17210676",
+    "sport": "basketball",
+    "league": "East Asia Super League, Group C",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/21234/image",
+    "team1": "Taoyuan Pilots",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/411504/image",
+    "team2": "Abra Weavers",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/933044/image",
+    "start": "2026-12-30T11:10:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 10,
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_17543148",
+    "sport": "basketball",
+    "league": "WCBA, Group A",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/2339/image",
+    "team1": "Guangdong Vermilion Birds",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/210446/image",
+    "team2": "Sichuan Blue Whale",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/224197/image",
+    "start": "2026-12-30T11:30:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 11,
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_17543151",
+    "sport": "basketball",
+    "league": "WCBA, Group A",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/2339/image",
+    "team1": "Hebei Win Power",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/224166/image",
+    "team2": "Jiangsu Phoenix",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/210441/image",
+    "start": "2026-12-30T11:30:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 12,
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_17543300",
+    "sport": "basketball",
+    "league": "WCBA, Group B",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/2339/image",
+    "team1": "Fujian",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/224167/image",
+    "team2": "Shaanxi Tianze",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/224169/image",
+    "start": "2026-12-30T11:30:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 13,
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_17543306",
+    "sport": "basketball",
+    "league": "WCBA, Group B",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/2339/image",
+    "team1": "Xiamen",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/495805/image",
+    "team2": "Guizhou",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/1312200/image",
+    "start": "2026-12-30T11:30:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 14,
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_17543301",
+    "sport": "basketball",
+    "league": "WCBA, Group B",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/2339/image",
+    "team1": "Zhejiang Chouzhou Bank",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/224298/image",
+    "team2": "Guangxi Jinhai",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/1312199/image",
+    "start": "2026-12-30T11:30:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 15,
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_17584880",
+    "sport": "basketball",
+    "league": "NBL",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/27568/image",
+    "team1": "Hubei Culture And Tourism",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/1101994/image",
+    "team2": "Guizhou Menglong",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/1159634/image",
+    "start": "2026-12-30T11:30:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 16,
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_17584881",
+    "sport": "basketball",
+    "league": "NBL",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/27568/image",
+    "team1": "Yantai Baiyan",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/1315373/image",
+    "team2": "Jiaozuo Culture And Tourism",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/1159635/image",
+    "start": "2026-12-30T11:30:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 17,
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_17183816",
+    "sport": "basketball",
+    "league": "China CBA",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/1566/image",
+    "team1": "Guangzhou Loong Lions",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/130100/image",
+    "team2": "Beijing Ducks",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/130124/image",
+    "start": "2026-12-30T11:35:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 18,
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_17183819",
+    "sport": "basketball",
+    "league": "China CBA",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/1566/image",
+    "team1": "Nanjing Monkey Kings",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/181740/image",
+    "team2": "Tianjin Pioneers",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/130116/image",
+    "start": "2026-12-30T11:35:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 19,
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_17183820",
+    "sport": "basketball",
+    "league": "China CBA",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/1566/image",
+    "team1": "Qingdao Eagles",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/130128/image",
+    "team2": "Shanghai Sharks",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/130122/image",
+    "start": "2026-12-30T11:35:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 20,
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_17183815",
+    "sport": "basketball",
+    "league": "China CBA",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/1566/image",
+    "team1": "Shanxi Loongs",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/130126/image",
+    "team2": "Beijing Royal Fighters",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/181738/image",
+    "start": "2026-12-30T11:35:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 21,
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_17183818",
+    "sport": "basketball",
+    "league": "China CBA",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/1566/image",
+    "team1": "Sichuan Blue Whales",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/130094/image",
+    "team2": "Shandong Heroes",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/130120/image",
+    "start": "2026-12-30T11:35:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 22,
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_17183948",
+    "sport": "basketball",
+    "league": "China CBA",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/1566/image",
+    "team1": "Tianjin Pioneers",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/130116/image",
+    "team2": "Nanjing Monkey Kings",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/181740/image",
+    "start": "2026-12-30T11:35:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 23,
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_17183817",
+    "sport": "basketball",
+    "league": "China CBA",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/1566/image",
+    "team1": "Zhejiang Guangsha Lions",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/130104/image",
+    "team2": "Jilin Northeast Tigers",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/130118/image",
+    "start": "2026-12-30T11:35:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 24,
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_17543153",
+    "sport": "basketball",
+    "league": "WCBA, Group A",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/2339/image",
+    "team1": "Xinjiang Wojiang",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/210447/image",
+    "team2": "Shandong Six Stars",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/210443/image",
+    "start": "2026-12-30T12:00:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 25,
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "mp_sofascore_17584882",
+    "sport": "basketball",
+    "league": "NBL",
+    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/27568/image",
+    "team1": "Hangzhou Jingwei",
+    "team1Logo": "https://api.sofascore.app/api/v1/team/1159636/image",
+    "team2": "Hefei Kuangfeng",
+    "team2Logo": "https://api.sofascore.app/api/v1/team/1091860/image",
+    "start": "2026-12-30T12:00:00Z",
+    "duration": 180,
+    "status": "auto",
+    "hot": "no",
+    "hide": "no",
+    "order": 26,
+    "channels": [
+      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
+      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
+    ]
+  },
+  {
     "id": "mp_sofascore_16600897",
     "sport": "cricket",
     "league": "Vijay Hazare Trophy, Elite A",
@@ -13,7 +578,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 0,
+    "order": 27,
     "channels": [
       "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
     ]
@@ -32,7 +597,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 1,
+    "order": 28,
     "channels": [
       "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
     ]
@@ -51,7 +616,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 2,
+    "order": 29,
     "channels": [
       "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
     ]
@@ -70,7 +635,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 3,
+    "order": 30,
     "channels": [
       "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
     ]
@@ -89,7 +654,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 4,
+    "order": 31,
     "channels": [
       "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
     ]
@@ -108,7 +673,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 5,
+    "order": 32,
     "channels": [
       "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
     ]
@@ -127,7 +692,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 6,
+    "order": 33,
     "channels": [
       "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
     ]
@@ -146,7 +711,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 7,
+    "order": 34,
     "channels": [
       "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
     ]
@@ -165,7 +730,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 8,
+    "order": 35,
     "channels": [
       "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
     ]
@@ -184,7 +749,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 9,
+    "order": 36,
     "channels": [
       "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
     ]
@@ -203,7 +768,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 10,
+    "order": 37,
     "channels": [
       "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
     ]
@@ -222,7 +787,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 11,
+    "order": 38,
     "channels": [
       "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
     ]
@@ -241,7 +806,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 12,
+    "order": 39,
     "channels": [
       "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
     ]
@@ -260,7 +825,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 13,
+    "order": 40,
     "channels": [
       "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
     ]
@@ -279,7 +844,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 14,
+    "order": 41,
     "channels": [
       "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
     ]
@@ -298,7 +863,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 15,
+    "order": 42,
     "channels": [
       "Server 1 | http://103.175.73.12:8080/live/151/151_0.m3u8"
     ]
@@ -317,7 +882,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 16,
+    "order": 43,
     "channels": [
       "Server  1 | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&ClearKey=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
       "Server 2 | https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https | User-Agent=Mozilla",
@@ -339,7 +904,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 17,
+    "order": 44,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -360,7 +925,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 18,
+    "order": 45,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -381,7 +946,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 19,
+    "order": 46,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -402,7 +967,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 20,
+    "order": 47,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -423,7 +988,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 21,
+    "order": 48,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -444,7 +1009,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 22,
+    "order": 49,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -465,7 +1030,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 23,
+    "order": 50,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -486,7 +1051,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 24,
+    "order": 51,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -507,7 +1072,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 25,
+    "order": 52,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -528,7 +1093,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 26,
+    "order": 53,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -549,7 +1114,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 27,
+    "order": 54,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -570,7 +1135,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 28,
+    "order": 55,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -591,7 +1156,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 29,
+    "order": 56,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -612,7 +1177,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 30,
+    "order": 57,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -633,7 +1198,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 31,
+    "order": 58,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -654,7 +1219,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 32,
+    "order": 59,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -675,7 +1240,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 33,
+    "order": 60,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -696,67 +1261,11 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 34,
+    "order": 61,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
       "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_16518175",
-    "sport": "cricket",
-    "league": "Big Bash League",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11162/image",
-    "team1": "Perth Scorchers",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/187735/image",
-    "team2": "Sydney Thunder",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/187758/image",
-    "start": "2026-12-30T08:15:00Z",
-    "duration": 480,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 35,
-    "channels": []
-  },
-  {
-    "id": "mp_sofascore_16518176",
-    "sport": "cricket",
-    "league": "Big Bash League",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11162/image",
-    "team1": "Adelaide Strikers",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/187763/image",
-    "team2": "Melbourne Stars",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/187762/image",
-    "start": "2026-12-31T08:15:00Z",
-    "duration": 480,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 36,
-    "channels": []
-  },
-  {
-    "id": "mp_sofascore_16518178",
-    "sport": "cricket",
-    "league": "Big Bash League",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/11162/image",
-    "team1": "Brisbane Heat",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/187736/image",
-    "team2": "Hobart Hurricanes",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/187759/image",
-    "start": "2027-01-01T08:15:00Z",
-    "duration": 480,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 37,
-    "channels": [
-      "Server  1 | https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd | User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36&ClearKey=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
-      "Server 2 | https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https | User-Agent=Mozilla",
-      "Server 3 | https://live.msnetworks.net/ptv-sports/master.m3u8",
-      "Server 4 | https://live.msnetworks.net/ten-sports/master.m3u8"
     ]
   },
   {
@@ -773,7 +1282,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 38,
+    "order": 62,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -794,7 +1303,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 39,
+    "order": 63,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -815,7 +1324,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 40,
+    "order": 64,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -836,7 +1345,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 41,
+    "order": 65,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -857,7 +1366,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 42,
+    "order": 66,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -878,7 +1387,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 43,
+    "order": 67,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -899,7 +1408,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 44,
+    "order": 68,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -920,7 +1429,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 45,
+    "order": 69,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -941,7 +1450,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 46,
+    "order": 70,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -962,7 +1471,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 47,
+    "order": 71,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -983,7 +1492,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 48,
+    "order": 72,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1004,7 +1513,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 49,
+    "order": 73,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1025,7 +1534,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 50,
+    "order": 74,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1046,7 +1555,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 51,
+    "order": 75,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1067,7 +1576,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 52,
+    "order": 76,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1088,7 +1597,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 53,
+    "order": 77,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1109,7 +1618,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 54,
+    "order": 78,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1130,7 +1639,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 55,
+    "order": 79,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1151,7 +1660,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 56,
+    "order": 80,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1172,7 +1681,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 57,
+    "order": 81,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1193,7 +1702,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 58,
+    "order": 82,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1214,7 +1723,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 59,
+    "order": 83,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1235,7 +1744,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 60,
+    "order": 84,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1256,7 +1765,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 61,
+    "order": 85,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1277,7 +1786,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 62,
+    "order": 86,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1298,7 +1807,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 63,
+    "order": 87,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1319,7 +1828,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 64,
+    "order": 88,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1340,7 +1849,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 65,
+    "order": 89,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1361,7 +1870,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 66,
+    "order": 90,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1382,7 +1891,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 67,
+    "order": 91,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1403,7 +1912,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 68,
+    "order": 92,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1424,7 +1933,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 69,
+    "order": 93,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1445,7 +1954,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 70,
+    "order": 94,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1466,7 +1975,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 71,
+    "order": 95,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1487,7 +1996,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 72,
+    "order": 96,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1508,7 +2017,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 73,
+    "order": 97,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1529,7 +2038,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 74,
+    "order": 98,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1550,7 +2059,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 75,
+    "order": 99,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1571,7 +2080,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 76,
+    "order": 100,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1592,7 +2101,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 77,
+    "order": 101,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1613,7 +2122,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 78,
+    "order": 102,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1634,7 +2143,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 79,
+    "order": 103,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1655,7 +2164,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 80,
+    "order": 104,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1676,7 +2185,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 81,
+    "order": 105,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1697,7 +2206,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 82,
+    "order": 106,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1718,7 +2227,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 83,
+    "order": 107,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1739,7 +2248,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 84,
+    "order": 108,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1760,7 +2269,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 85,
+    "order": 109,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1781,7 +2290,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 86,
+    "order": 110,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1802,7 +2311,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 87,
+    "order": 111,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1823,7 +2332,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 88,
+    "order": 112,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1844,7 +2353,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 89,
+    "order": 113,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1865,7 +2374,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 90,
+    "order": 114,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1886,7 +2395,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 91,
+    "order": 115,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1907,7 +2416,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 92,
+    "order": 116,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1928,7 +2437,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 93,
+    "order": 117,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1949,7 +2458,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 94,
+    "order": 118,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1970,7 +2479,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 95,
+    "order": 119,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -1991,7 +2500,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 96,
+    "order": 120,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2012,7 +2521,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 97,
+    "order": 121,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2033,7 +2542,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 98,
+    "order": 122,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2054,7 +2563,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 99,
+    "order": 123,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2075,7 +2584,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 100,
+    "order": 124,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2096,7 +2605,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 101,
+    "order": 125,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2117,7 +2626,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 102,
+    "order": 126,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2138,7 +2647,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 103,
+    "order": 127,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2159,7 +2668,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 104,
+    "order": 128,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2180,7 +2689,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 105,
+    "order": 129,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2201,7 +2710,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 106,
+    "order": 130,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2222,7 +2731,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 107,
+    "order": 131,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2243,7 +2752,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 108,
+    "order": 132,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2264,7 +2773,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 109,
+    "order": 133,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2285,7 +2794,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 110,
+    "order": 134,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2306,7 +2815,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 111,
+    "order": 135,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2327,7 +2836,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 112,
+    "order": 136,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2348,7 +2857,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 113,
+    "order": 137,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2369,7 +2878,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 114,
+    "order": 138,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2390,7 +2899,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 115,
+    "order": 139,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2411,7 +2920,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 116,
+    "order": 140,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2432,7 +2941,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 117,
+    "order": 141,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2453,7 +2962,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 118,
+    "order": 142,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2474,7 +2983,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 119,
+    "order": 143,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2495,7 +3004,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 120,
+    "order": 144,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2516,7 +3025,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 121,
+    "order": 145,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2537,7 +3046,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 122,
+    "order": 146,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2558,7 +3067,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 123,
+    "order": 147,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2579,7 +3088,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 124,
+    "order": 148,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2600,7 +3109,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 125,
+    "order": 149,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2621,7 +3130,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 126,
+    "order": 150,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2642,7 +3151,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 127,
+    "order": 151,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2663,7 +3172,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 128,
+    "order": 152,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2684,7 +3193,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 129,
+    "order": 153,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2705,7 +3214,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 130,
+    "order": 154,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2726,7 +3235,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 131,
+    "order": 155,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2747,7 +3256,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 132,
+    "order": 156,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2768,7 +3277,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 133,
+    "order": 157,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2789,7 +3298,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 134,
+    "order": 158,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2810,7 +3319,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 135,
+    "order": 159,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2831,7 +3340,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 136,
+    "order": 160,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2852,7 +3361,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 137,
+    "order": 161,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2873,7 +3382,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 138,
+    "order": 162,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2894,7 +3403,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 139,
+    "order": 163,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2915,7 +3424,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 140,
+    "order": 164,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2936,7 +3445,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 141,
+    "order": 165,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2957,7 +3466,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 142,
+    "order": 166,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2978,7 +3487,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 143,
+    "order": 167,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -2999,7 +3508,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 144,
+    "order": 168,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3020,7 +3529,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 145,
+    "order": 169,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3041,7 +3550,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 146,
+    "order": 170,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3062,7 +3571,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 147,
+    "order": 171,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3083,7 +3592,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 148,
+    "order": 172,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3104,7 +3613,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 149,
+    "order": 173,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3125,7 +3634,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 150,
+    "order": 174,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3146,7 +3655,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 151,
+    "order": 175,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3167,7 +3676,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 152,
+    "order": 176,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3188,7 +3697,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 153,
+    "order": 177,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3209,7 +3718,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 154,
+    "order": 178,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3230,7 +3739,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 155,
+    "order": 179,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3251,7 +3760,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 156,
+    "order": 180,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3272,7 +3781,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 157,
+    "order": 181,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3293,7 +3802,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 158,
+    "order": 182,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3314,7 +3823,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 159,
+    "order": 183,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3335,7 +3844,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 160,
+    "order": 184,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3356,7 +3865,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 161,
+    "order": 185,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3377,7 +3886,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 162,
+    "order": 186,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3398,7 +3907,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 163,
+    "order": 187,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3419,7 +3928,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 164,
+    "order": 188,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3440,7 +3949,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 165,
+    "order": 189,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3461,7 +3970,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 166,
+    "order": 190,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3482,7 +3991,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 167,
+    "order": 191,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3503,7 +4012,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 168,
+    "order": 192,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3524,7 +4033,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 169,
+    "order": 193,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3545,7 +4054,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 170,
+    "order": 194,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3566,7 +4075,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 171,
+    "order": 195,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3587,7 +4096,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 172,
+    "order": 196,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3608,7 +4117,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 173,
+    "order": 197,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3629,7 +4138,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 174,
+    "order": 198,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3650,7 +4159,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 175,
+    "order": 199,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3671,7 +4180,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 176,
+    "order": 200,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3692,7 +4201,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 177,
+    "order": 201,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3713,7 +4222,7 @@
     "status": "auto",
     "hot": "no",
     "hide": "no",
-    "order": 178,
+    "order": 202,
     "channels": [
       "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
       "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
@@ -3730,510 +4239,6 @@
     "team2": "San-en NeoPhoenix",
     "team2Logo": "https://api.sofascore.app/api/v1/team/124590/image",
     "start": "2026-12-30T05:05:00Z",
-    "duration": 180,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 179,
-    "channels": [
-      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
-      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_16310454",
-    "sport": "basketball",
-    "league": "NBL",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/1524/image",
-    "team1": "Brisbane Bullets",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/233139/image",
-    "team2": "Adelaide 36ers",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/3612/image",
-    "start": "2026-12-30T08:30:00Z",
-    "duration": 180,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 180,
-    "channels": [
-      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
-      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_16481280",
-    "sport": "basketball",
-    "league": "WNBL",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/1506/image",
-    "team1": "Perth Lynx",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/122108/image",
-    "team2": "Geelong Venom",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/216923/image",
-    "start": "2026-12-30T10:00:00Z",
-    "duration": 180,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 181,
-    "channels": [
-      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
-      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_17736495",
-    "sport": "basketball",
-    "league": "U16 ESKAVDE A' Paidwn - Omilos 4",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/39514/image",
-    "team1": "Thrylos Ioanninwn Paidwn U16",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/1303017/image",
-    "team2": "Atlas Ioanninwn II Paidwn U16",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/1303013/image",
-    "start": "2026-12-30T10:00:00Z",
-    "duration": 180,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 182,
-    "channels": [
-      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
-      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_17244916",
-    "sport": "basketball",
-    "league": "Korean Basketball League",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/1540/image",
-    "team1": "Ulsan Hyundai Mobis Phoebus",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/126280/image",
-    "team2": "Daegu KOGAS Pegasus",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/126290/image",
-    "start": "2026-12-30T10:00:00Z",
-    "duration": 180,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 183,
-    "channels": [
-      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
-      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_17282897",
-    "sport": "basketball",
-    "league": "WKBL",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/2334/image",
-    "team1": "Busan BNK Sum",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/210020/image",
-    "team2": "Incheon Shinhan Bank S-Birds",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/210023/image",
-    "start": "2026-12-30T10:00:00Z",
-    "duration": 180,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 184,
-    "channels": [
-      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
-      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_16480785",
-    "sport": "basketball",
-    "league": "B League Premier",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/1502/image",
-    "team1": "Nagasaki Velca",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/405014/image",
-    "team2": "Akita Northern Happinets",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/124568/image",
-    "start": "2026-12-30T10:05:00Z",
-    "duration": 180,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 185,
-    "channels": [
-      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
-      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_17184376",
-    "sport": "basketball",
-    "league": "Chinese Taipei TPBL",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/23944/image",
-    "team1": "Taipei Taishin Mars",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/496717/image",
-    "team2": "Hsinchu JKO Lioneers",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/411503/image",
-    "start": "2026-12-30T11:00:00Z",
-    "duration": 180,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 186,
-    "channels": [
-      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
-      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_17210676",
-    "sport": "basketball",
-    "league": "East Asia Super League, Group C",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/21234/image",
-    "team1": "Taoyuan Pilots",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/411504/image",
-    "team2": "Abra Weavers",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/933044/image",
-    "start": "2026-12-30T11:10:00Z",
-    "duration": 180,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 187,
-    "channels": [
-      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
-      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_17543148",
-    "sport": "basketball",
-    "league": "WCBA, Group A",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/2339/image",
-    "team1": "Guangdong Vermilion Birds",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/210446/image",
-    "team2": "Sichuan Blue Whale",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/224197/image",
-    "start": "2026-12-30T11:30:00Z",
-    "duration": 180,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 188,
-    "channels": [
-      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
-      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_17543151",
-    "sport": "basketball",
-    "league": "WCBA, Group A",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/2339/image",
-    "team1": "Hebei Win Power",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/224166/image",
-    "team2": "Jiangsu Phoenix",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/210441/image",
-    "start": "2026-12-30T11:30:00Z",
-    "duration": 180,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 189,
-    "channels": [
-      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
-      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_17543300",
-    "sport": "basketball",
-    "league": "WCBA, Group B",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/2339/image",
-    "team1": "Fujian",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/224167/image",
-    "team2": "Shaanxi Tianze",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/224169/image",
-    "start": "2026-12-30T11:30:00Z",
-    "duration": 180,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 190,
-    "channels": [
-      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
-      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_17543306",
-    "sport": "basketball",
-    "league": "WCBA, Group B",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/2339/image",
-    "team1": "Xiamen",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/495805/image",
-    "team2": "Guizhou",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/1312200/image",
-    "start": "2026-12-30T11:30:00Z",
-    "duration": 180,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 191,
-    "channels": [
-      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
-      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_17543301",
-    "sport": "basketball",
-    "league": "WCBA, Group B",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/2339/image",
-    "team1": "Zhejiang Chouzhou Bank",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/224298/image",
-    "team2": "Guangxi Jinhai",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/1312199/image",
-    "start": "2026-12-30T11:30:00Z",
-    "duration": 180,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 192,
-    "channels": [
-      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
-      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_17584880",
-    "sport": "basketball",
-    "league": "NBL",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/27568/image",
-    "team1": "Hubei Culture And Tourism",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/1101994/image",
-    "team2": "Guizhou Menglong",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/1159634/image",
-    "start": "2026-12-30T11:30:00Z",
-    "duration": 180,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 193,
-    "channels": [
-      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
-      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_17584881",
-    "sport": "basketball",
-    "league": "NBL",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/27568/image",
-    "team1": "Yantai Baiyan",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/1315373/image",
-    "team2": "Jiaozuo Culture And Tourism",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/1159635/image",
-    "start": "2026-12-30T11:30:00Z",
-    "duration": 180,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 194,
-    "channels": [
-      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
-      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_17183816",
-    "sport": "basketball",
-    "league": "China CBA",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/1566/image",
-    "team1": "Guangzhou Loong Lions",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/130100/image",
-    "team2": "Beijing Ducks",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/130124/image",
-    "start": "2026-12-30T11:35:00Z",
-    "duration": 180,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 195,
-    "channels": [
-      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
-      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_17183819",
-    "sport": "basketball",
-    "league": "China CBA",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/1566/image",
-    "team1": "Nanjing Monkey Kings",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/181740/image",
-    "team2": "Tianjin Pioneers",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/130116/image",
-    "start": "2026-12-30T11:35:00Z",
-    "duration": 180,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 196,
-    "channels": [
-      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
-      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_17183820",
-    "sport": "basketball",
-    "league": "China CBA",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/1566/image",
-    "team1": "Qingdao Eagles",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/130128/image",
-    "team2": "Shanghai Sharks",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/130122/image",
-    "start": "2026-12-30T11:35:00Z",
-    "duration": 180,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 197,
-    "channels": [
-      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
-      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_17183815",
-    "sport": "basketball",
-    "league": "China CBA",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/1566/image",
-    "team1": "Shanxi Loongs",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/130126/image",
-    "team2": "Beijing Royal Fighters",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/181738/image",
-    "start": "2026-12-30T11:35:00Z",
-    "duration": 180,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 198,
-    "channels": [
-      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
-      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_17183818",
-    "sport": "basketball",
-    "league": "China CBA",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/1566/image",
-    "team1": "Sichuan Blue Whales",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/130094/image",
-    "team2": "Shandong Heroes",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/130120/image",
-    "start": "2026-12-30T11:35:00Z",
-    "duration": 180,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 199,
-    "channels": [
-      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
-      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_17183948",
-    "sport": "basketball",
-    "league": "China CBA",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/1566/image",
-    "team1": "Tianjin Pioneers",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/130116/image",
-    "team2": "Nanjing Monkey Kings",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/181740/image",
-    "start": "2026-12-30T11:35:00Z",
-    "duration": 180,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 200,
-    "channels": [
-      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
-      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_17183817",
-    "sport": "basketball",
-    "league": "China CBA",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/1566/image",
-    "team1": "Zhejiang Guangsha Lions",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/130104/image",
-    "team2": "Jilin Northeast Tigers",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/130118/image",
-    "start": "2026-12-30T11:35:00Z",
-    "duration": 180,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 201,
-    "channels": [
-      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
-      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_17543153",
-    "sport": "basketball",
-    "league": "WCBA, Group A",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/2339/image",
-    "team1": "Xinjiang Wojiang",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/210447/image",
-    "team2": "Shandong Six Stars",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/210443/image",
-    "start": "2026-12-30T12:00:00Z",
-    "duration": 180,
-    "status": "auto",
-    "hot": "no",
-    "hide": "no",
-    "order": 202,
-    "channels": [
-      "Server 1 | http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
-      "Server 2 | http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "Server 3 | https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8"
-    ]
-  },
-  {
-    "id": "mp_sofascore_17584882",
-    "sport": "basketball",
-    "league": "NBL",
-    "leagueLogo": "https://api.sofascore.app/api/v1/unique-tournament/27568/image",
-    "team1": "Hangzhou Jingwei",
-    "team1Logo": "https://api.sofascore.app/api/v1/team/1159636/image",
-    "team2": "Hefei Kuangfeng",
-    "team2Logo": "https://api.sofascore.app/api/v1/team/1091860/image",
-    "start": "2026-12-30T12:00:00Z",
     "duration": 180,
     "status": "auto",
     "hot": "no",
